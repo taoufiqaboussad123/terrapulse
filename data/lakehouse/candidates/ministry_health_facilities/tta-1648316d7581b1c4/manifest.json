@@ -1,0 +1,53 @@
+{
+  "version": "tta-1648316d7581b1c4",
+  "inputs": {
+    "data/raw/carte_sanitaire_2025/ws_etab_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_etab_csv.ashx",
+      "sha256": "261c967a7335b4280122ff77be051fd47ce168e521ac5483cf467c4702b974d6"
+    },
+    "data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx",
+      "sha256": "21f8e85f6a052fe4c51b9126cd0b6d53dad658b74f43ae56204867a2e2377367"
+    },
+    "contract": {
+      "path": "data/contracts-new/ministry_health_facilities.yaml",
+      "sha256": "8eb85966f495622557c4c42dfc7791bf5941c5e580c1931f94ac1653e67ccc57"
+    },
+    "view": {
+      "path": "data/sql/views/health/ministry_health_facilities.sql",
+      "sha256": "1a28e0663a34629bceb06d5ff300d1704ab5c5211e61ae3f1bf0a318970d7332"
+    },
+    "builder": {
+      "path": "data-acquisition/research/shared/hospital_facilities/build.py",
+      "sha256": "1c0be1e15c064c02e4403f08467f92429afdf582eb3e86a5f61b313d0455cccc"
+    }
+  },
+  "provenance": {
+    "coverage": "Tanger\u2013T\u00e9touan\u2013Al Hoce\u00efma",
+    "sources": {
+      "carte_sanitaire": {
+        "publisher": "Morocco Ministry of Health and Social Protection",
+        "source": "data/raw/carte_sanitaire_2025/ws_etab_csv.ashx",
+        "locality_reference": "data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx",
+        "observation_period": "2025-03",
+        "release_date": null,
+        "selection": "All regional listings across all networks."
+      }
+    }
+  },
+  "output_sha256": "449135304234591d1a5340d414d08308c950e0d8eccfed5d13a8001df85f05cf",
+  "validation": {
+    "source_counts": {
+      "carte_sanitaire": 365
+    },
+    "missing_geometry": 1,
+    "unresolved_geography": 365,
+    "duckdb_view": "health.ministry_health_facilities",
+    "network_counts": {
+      "RESSP": 299,
+      "RH": 46,
+      "REMS": 19,
+      "RISUM": 1
+    }
+  }
+}

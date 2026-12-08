@@ -1,0 +1,67 @@
+dataset: water_agriculture_fact_water_stock
+status: draft
+layer: gold
+file: fact_water_stock.parquet
+path: data/lakehouse/gold/water_agriculture/fact_water_stock.parquet
+grain: One basin agency or dam and bulletin date.
+key:
+- scope_id
+- date
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: Official bulletin read by OCR, pending visual review
+columns:
+  scope_type:
+    type: string
+    description: basin_agency or dam
+  scope_id:
+    type: string
+    description: Scope of the bulletin line
+  scope_name:
+    type: string
+    description: Name
+  date:
+    type: date32[day]
+    description: UTC day
+  stock_mm3:
+    type: double
+    description: Stored volume, million m3, read by OCR
+  capacity_mm3:
+    type: double
+    description: Published capacity of the same scope
+  fill_rate_pct:
+    type: double
+    description: 100 x stock / capacity
+  previous_year_fill_rate_pct:
+    type: double
+    description: Published rate at the same date one year earlier
+  fill_rate_origin:
+    type: string
+    description: 'derived: computed from stock and capacity'
+  quality_status:
+    type: string
+    description: valid, partial_coverage (0.5 to 0.9), insufficient_coverage (below 0.5, value withheld) or pending_visual_review (scanned bulletin)
+  source_url:
+    type: string
+    description: Bulletin
+  source_sha256:
+    type: string
+    description: Hash of the bulletin
+  source_id:
+    type: string
+    description: Source, key to fact_source_health
+  observation_type:
+    type: string
+    description: official, official_candidate, satellite_estimate, reanalysis, simulation or derived
+  source_release_id:
+    type: string
+    description: sha256 over the list of input file hashes of the source
+  method_version:
+    type: string
+    description: Version of the calculation
+  run_id:
+    type: string
+    description: Build time, UTC

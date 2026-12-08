@@ -1,0 +1,183 @@
+{
+  "dataset_id": "anp_port_passengers",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "Agence Nationale des Ports",
+  "grain": "One passenger measure per ANP port, reporting window and bulletin vintage.",
+  "geography": "Keep ports distinct from cities and from the Tanger Med Port Complex.",
+  "frequency": "YTD/annual",
+  "unique_key": [
+    "geo_type",
+    "geo_code",
+    "indicator",
+    "period_start",
+    "period_end",
+    "aggregation",
+    "publication_vintage",
+    "unit"
+  ],
+  "columns": {
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Publisher of the source measure."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source reporting geography type."
+    },
+    "geo_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source-scoped identifier for the reporting geography."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Metric code from the indicator unit registry."
+    },
+    "period": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized reference period."
+    },
+    "period_start": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive start of the observation window."
+    },
+    "period_end": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive end of the observation window."
+    },
+    "aggregation": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Reporting window or aggregation as recorded by the source."
+    },
+    "value": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Value in the registered unit."
+    },
+    "raw_value": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Original value token retained by the extraction."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized unit from the indicator unit registry."
+    },
+    "publication_vintage": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source bulletin or annual report vintage, distinct from the observation period."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the source document."
+    },
+    "source_url": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "URL of the original source document when available."
+    },
+    "source_page": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Page locator in the primary source document."
+    },
+    "source_line": {
+      "type": "double",
+      "nullable": true,
+      "description": "Line locator when retained by the extraction."
+    },
+    "published_at": {
+      "type": "null",
+      "nullable": true,
+      "description": "Exact publication date when verified."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Classification of the value as reported, extracted or derived."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review or quality status retained by the delivery."
+    },
+    "extraction_method": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Method used to recover the source value."
+    }
+  },
+  "indicator_units": {
+    "total_passengers_including_cruise": "count",
+    "cruise_passengers": "count",
+    "passenger_entries": "count",
+    "passenger_exits": "count"
+  },
+  "missing_values": {
+    "value": "Preserve unavailable and suppressed values as null when present. Leave missing source periods absent.",
+    "metadata": "Leave unknown publication dates and unavailable source locators null."
+  },
+  "versioning": {
+    "contract_version": "Version of schema and semantics.",
+    "snapshot_id": "Identify each delivery separately. Preserve source hashes and vintages."
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/silver/anp/anp_port_passengers/anp_complement_candidates.parquet",
+    "rows": 70,
+    "sha256": "0d24dc44da3a13059dc583e8cdb09798d70feacfdc155600c150b7b6a3c67b7d",
+    "snapshot_id": "initiative03-2026-11-26",
+    "status": "research_candidate",
+    "observation_provenance": {
+      "path": "data/lakehouse/silver/anp/anp_port_passengers/anp_complement_provenance.parquet",
+      "rows": 84,
+      "sha256": "00a0bbeec123b89a5f0099b1c43a247fc1bb715a5a752cef67076ce5ca1c4418",
+      "reconciliation": "Use the fact business key. Preserve competing source records and conflict markers.",
+      "research_path": "data-acquisition/research/shared/initiative03/staging/anp/anp_complement_provenance.parquet"
+    },
+    "research_path": "data-acquisition/research/shared/initiative03/staging/anp/anp_complement_candidates.parquet"
+  },
+  "validation": [
+    "Require unique non-null keys and correct indicator units.",
+    "Preserve vintage and aggregation; no equivalence to province; OCR pending visual review.",
+    "Keep total passengers including cruises distinct from cruise passengers, entries and exits. Require non-negative integer counts and verify source window and OCR."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "publisher": "Agence Nationale des Ports",
+        "geo_type": "port",
+        "geo_code": "TANGER_VILLE",
+        "indicator": "total_passengers_including_cruise",
+        "period": "2024-12",
+        "period_start": "2024-01-01",
+        "period_end": "2024-12-31",
+        "aggregation": "annual",
+        "value": 1430780,
+        "raw_value": "1 430 780",
+        "unit": "count",
+        "publication_vintage": "2025-12",
+        "sha256": "35b6f333103a19f53249f96f18e4aa065ece123e56bf90e508b1a6fabdbc92d0",
+        "source_url": "https://www.anp.org.ma/fra/Statistiques/Tableau de Bord Activité Portuaire - Fin Décembre 2025.pdf",
+        "source_page": 11,
+        "source_line": 6.0,
+        "published_at": null,
+        "observation_type": "official_candidate",
+        "quality_status": "pending_visual_review",
+        "extraction_method": "pdf_layout_text"
+      }
+    }
+  ]
+}

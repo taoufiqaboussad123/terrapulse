@@ -1,0 +1,157 @@
+{
+  "dataset_id": "era5",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "ECMWF",
+  "grain": "One monthly ERA5-Land reanalysis aggregate per candidate province and boundary version.",
+  "geography": "Eight candidate TTA province boundaries. Verify polygon compatibility before joining to other sources.",
+  "unique_key": [
+    "province_code",
+    "period",
+    "boundary_sha256"
+  ],
+  "columns": {
+    "province_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Candidate province identifier tied to the boundary file."
+    },
+    "province_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Candidate province name retained by the extraction."
+    },
+    "dataset": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Short identifier for the acquisition adapter output."
+    },
+    "collection_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source Earth Engine collection identifier."
+    },
+    "year": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Calendar year of the aggregate."
+    },
+    "month": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Calendar month number."
+    },
+    "period": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Calendar month identifier in YYYY-MM format."
+    },
+    "source_image_count": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Number of source images selected for the month."
+    },
+    "spatial_scale_m": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Nominal reduction scale in metres."
+    },
+    "boundary_sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the exact GeoJSON used to reduce source pixels."
+    },
+    "method_version": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Version of the spatial and temporal aggregation method."
+    },
+    "retrieved_at": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Recorded retrieval timestamp in ISO 8601 format."
+    },
+    "source_available_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Verified source availability timestamp in ISO 8601 format."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review status of the candidate aggregate."
+    },
+    "temperature_mean_c": {
+      "type": "double",
+      "nullable": true,
+      "description": "Province spatial mean of monthly mean air temperature at 2 m."
+    },
+    "temperature_min_c": {
+      "type": "double",
+      "nullable": true,
+      "description": "Province spatial mean of grid-cell monthly minimum air temperature at 2 m."
+    },
+    "temperature_max_c": {
+      "type": "double",
+      "nullable": true,
+      "description": "Province spatial mean of grid-cell monthly maximum air temperature at 2 m."
+    },
+    "soil_moisture_0_7cm": {
+      "type": "double",
+      "nullable": true,
+      "description": "Mean volumetric soil moisture at 0 to 7 cm."
+    },
+    "soil_moisture_7_28cm": {
+      "type": "double",
+      "nullable": true,
+      "description": "Mean volumetric soil moisture at 7 to 28 cm."
+    },
+    "soil_moisture_28_100cm": {
+      "type": "double",
+      "nullable": true,
+      "description": "Mean volumetric soil moisture at 28 to 100 cm."
+    },
+    "precipitation_mm": {
+      "type": "double",
+      "nullable": true,
+      "description": "Spatial mean of the monthly accumulated precipitation converted to millimetres."
+    }
+  },
+  "field_units": {
+    "temperature_mean_c": "degC",
+    "temperature_min_c": "degC",
+    "temperature_max_c": "degC",
+    "soil_moisture_0_7cm": "m3/m3",
+    "soil_moisture_7_28cm": "m3/m3",
+    "soil_moisture_28_100cm": "m3/m3",
+    "precipitation_mm": "mm"
+  },
+  "missing_values": {
+    "metrics": "Keep unavailable aggregates null. Leave missing dates absent and preserve reported zeros.",
+    "metadata": "Leave unknown source availability null. Retrieval time records acquisition."
+  },
+  "versioning": {
+    "contract_version": "Version of the schema and its semantics.",
+    "snapshot_id": "Identifier of the packaged data delivery. Record the contract version alongside it.",
+    "source_release_id": "Use the collection ID and method version to identify the input product and aggregation. Record input image IDs and upstream release details when available.",
+    "revision_policy": "Keep geography and method versions explicit. Review changes before comparing or joining snapshots."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-2026-11-26",
+    "path": "data/lakehouse/silver/ecmwf/era5/era5_2001_2025_candidates.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "boundaries": "data-acquisition/research/shared/initiative02/staging/geography/tta_provinces_candidates.geojson",
+    "boundary_manifest": "data-acquisition/research/shared/initiative02/reports/geography_manifest.json",
+    "collection": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_MONTHLY_AGGR",
+    "physical_type_exceptions": {
+      "source_available_at": "null"
+    }
+  },
+  "validation": [
+    "Require non-null unique keys and declared field types.",
+    "Verify the boundary file hash, calendar fields and the collection and method version. Evaluate geographic compatibility before approval.",
+    "Use ECMWF/ERA5_LAND/MONTHLY_AGGR and one image per month at the reference method scale of 11132 m. Apply a spatial mean at the source projection.",
+    "Require finite metrics where present, non-negative precipitation, soil moisture in [0,1] and minimum <= mean <= maximum temperature when all three are available."
+  ]
+}

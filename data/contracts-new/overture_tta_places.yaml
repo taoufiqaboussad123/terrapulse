@@ -1,0 +1,148 @@
+dataset: overture_tta_places
+status: draft
+file: tta_place.parquet
+path: data/lakehouse/silver/overture_maps/manual-ee16f00e790dc5db/tta_place.parquet
+grain: One Overture place feature per imported manual snapshot.
+key:
+- id
+snapshot_id: manual-ee16f00e790dc5db
+provenance:
+  publisher: Overture Maps Foundation
+  source_document: https://docs.overturemaps.org/guides/places/
+  source_release: null
+  release_date: null
+  observation_period: null
+  upstream_retrieved_at: null
+  delivery: Manual extract shared by teammate
+  original_local_path: data-acquisition/research/local/buildings/overture/tta_place.parquet
+  source_sha256: ecf2a12de89ca4a9e04c04aab09e7fa629ca731424cced395f4c8799a27e67c5
+  license: Retain sources[].license and provider attribution; consult the selected
+    release attribution requirements.
+  selection: Teammate-provided TTA extract; exact extraction command and boundary
+    vintage unknown.
+columns:
+  id:
+    type: string
+    nullable: false
+    description: Original Overture feature ID; unique within this imported snapshot.
+  geometry:
+    type: binary
+    nullable: false
+    description: Original WKB geometry, longitude/latitude degrees; retained without
+      clipping.
+  confidence:
+    type: double
+    nullable: true
+    description: Upstream place confidence score, dimensionless fraction in [0,1].
+  websites:
+    type: 'list<element: string>'
+    nullable: true
+    description: Original Overture websites attribute; preserve source nulls and nested
+      structure.
+  emails:
+    type: 'list<element: string>'
+    nullable: true
+    description: Original Overture emails attribute; preserve source nulls and nested
+      structure.
+  socials:
+    type: 'list<element: string>'
+    nullable: true
+    description: Original Overture socials attribute; preserve source nulls and nested
+      structure.
+  phones:
+    type: 'list<element: string>'
+    nullable: true
+    description: Original Overture phones attribute; preserve source nulls and nested
+      structure.
+  brand:
+    type: 'struct<names: struct<common: null, primary: string, rules: list<element:
+      struct<between: null, language: string, perspectives: null, side: null, value:
+      string, variant: string>>>, wikidata: string>'
+    nullable: true
+    description: Original Overture brand attribute; preserve source nulls and nested
+      structure.
+  addresses:
+    type: 'list<element: struct<country: string, freeform: string, locality: string,
+      postcode: string, region: string>>'
+    nullable: true
+    description: Original nested address records; not canonical administrative assignments.
+  names:
+    type: 'struct<common: null, primary: string, rules: list<element: struct<between:
+      null, language: string, perspectives: null, side: null, value: string, variant:
+      string>>>'
+    nullable: true
+    description: Original nested names, including primary and language-specific values.
+  sources:
+    type: 'list<element: struct<between: null, confidence: double, dataset: string,
+      license: string, property: string, provider: string, record_id: string, resource:
+      string, update_time: string, version: string>>'
+    nullable: false
+    description: Original per-feature provider, dataset, license, identifiers and
+      timestamps; retain attribution.
+  operating_status:
+    type: string
+    nullable: true
+    description: Original Overture operating_status attribute; preserve source nulls
+      and nested structure.
+  basic_category:
+    type: string
+    nullable: true
+    description: Original Overture basic_category attribute; preserve source nulls
+      and nested structure.
+  taxonomy:
+    type: 'struct<alternates: list<element: string>, hierarchy: list<element: string>,
+      primary: string>'
+    nullable: true
+    description: Original Overture taxonomy attribute; preserve source nulls and nested
+      structure.
+  version:
+    type: int32
+    nullable: false
+    description: Per-feature revision number; not the Overture dataset release.
+geometry:
+  column: geometry
+  encoding: WKB
+  types:
+  - Point
+  crs: EPSG:4326
+  coordinate_order:
+  - longitude
+  - latitude
+missing_values: Preserve source nulls. No height/floor values are inferred. Missing
+  features do not establish absence.
+checks:
+- Require non-null unique IDs and valid nonempty geometry of the declared type.
+- Require schema and row count matching the reference snapshot.
+- Preserve all original attributes and nulls; do not infer release from feature version.
+- Review geographic completeness before regional comparisons.
+reference_snapshot:
+  rows: 16444
+  unique_ids: 16444
+  invalid_geometries: 0
+  invalid_confidence: 0
+  null_counts:
+    id: 0
+    geometry: 0
+    confidence: 0
+    websites: 11591
+    emails: 9440
+    socials: 348
+    phones: 5130
+    brand: 553
+    addresses: 0
+    names: 0
+    sources: 0
+    operating_status: 16121
+    basic_category: 684
+    taxonomy: 684
+    version: 0
+  bbox:
+  - -6.2275
+  - 34.513333333333
+  - -3.81833034
+  - 35.92018445
+limitations:
+- Unknown Overture release and observation dates.
+- Places are points of interest, not building footprints; do not add place and building
+  counts.
+- No canonical geo_id assignments in this preserved extract.

@@ -1,0 +1,27 @@
+dataset: admin_boundaries
+status: draft
+file: admin_boundaries.geoparquet
+grain: One administrative boundary feature per area and boundary version.
+key: [boundary_version, geo_id]
+
+columns:
+  geo_id: {type: string}
+  boundary_version: {type: string, description: Geography vintage of the matching admin_areas release.}
+  source_ref: {type: string, description: Local source filename and feature selector.}
+  source_sha256: {type: string, description: SHA-256 checksum of the archived source file.}
+  source_feature_code: {type: string, nullable: true}
+  boundary_method: {type: string, allowed: [source_polygon, dissolved_provinces]}
+  geometry: {type: binary, description: WKB polygon stored in a GeoParquet geometry column.}
+
+geometry:
+  column: geometry
+  encoding: WKB
+  types: [Polygon, MultiPolygon]
+  crs: OGC:CRS84
+  coordinate_order: [longitude, latitude]
+
+checks:
+  - Each boundary joins to admin_areas on geo_id and boundary_version equal to geography_vintage.
+  - Geometry is valid, nonempty, and two-dimensional.
+  - Source polygons retain their source feature code. The dissolved regional outline has no source feature code.
+  - Review and report child boundaries extending beyond their mapped parent before approval.

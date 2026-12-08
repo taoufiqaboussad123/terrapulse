@@ -1,0 +1,146 @@
+{
+  "dataset_id": "fact_monthly_nightlights",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "scope": "Existing Silver snapshot",
+  "source": "NASA Black Marble / World Bank Space2Stats",
+  "grain": "One monthly radiance aggregate per World Bank ADM2 territory and calendar month.",
+  "geography": "Eight World Bank ADM2 territories mapped to TTA labels. Polygon equivalence with CHIRPS remains unverified.",
+  "unique_key": [
+    "territory_id",
+    "period_month"
+  ],
+  "columns": {
+    "territory_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Internal TTA territory identifier. Interpret using the source geography and boundary metadata."
+    },
+    "wb_adm2_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source World Bank ADM2 identifier."
+    },
+    "period_month": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "First day of the represented calendar month, YYYY-MM-01."
+    },
+    "year": {
+      "type": "int32",
+      "nullable": false,
+      "description": "Calendar year of period_month."
+    },
+    "month": {
+      "type": "int16",
+      "nullable": false,
+      "description": "Calendar month number of period_month (1 to 12)."
+    },
+    "ntl_mean": {
+      "type": "double",
+      "nullable": false,
+      "description": "Unscreened monthly mean radiance from the source export."
+    },
+    "ntl_mean_screened": {
+      "type": "double",
+      "nullable": true,
+      "description": "Monthly mean radiance retained when quality_screen passes."
+    },
+    "quality_screen": {
+      "type": "bool",
+      "nullable": false,
+      "description": "Screening result. The reference snapshot matches a minimum good-pixel share of 0.80."
+    },
+    "ntl_quality_prop_0_good": {
+      "type": "double",
+      "nullable": false,
+      "description": "Fraction of pixels in the source good quality category."
+    },
+    "geometry_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Status of the source geometry mapping. The current mapping uses a label crosswalk."
+    },
+    "source_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source product and distribution path."
+    },
+    "source_unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Recorded source radiance unit label."
+    },
+    "source_available_at": {
+      "type": "timestamp[ms, tz=UTC]",
+      "nullable": true,
+      "description": "Verified source availability timestamp in UTC. Historical availability is unknown in this snapshot."
+    },
+    "ntl_yoy_diff": {
+      "type": "double",
+      "nullable": true,
+      "description": "Current unscreened radiance minus same-month radiance one year earlier."
+    },
+    "ntl_3m_trailing_mean": {
+      "type": "double",
+      "nullable": true,
+      "description": "Mean of unscreened radiance over the current and preceding two months."
+    },
+    "ntl_screened_yoy_diff": {
+      "type": "double",
+      "nullable": true,
+      "description": "Difference from the same month a year earlier when both months pass the screen."
+    }
+  },
+  "field_units": {
+    "ntl_mean": "nW/cm2/sr",
+    "ntl_mean_screened": "nW/cm2/sr",
+    "ntl_yoy_diff": "nW/cm2/sr",
+    "ntl_3m_trailing_mean": "nW/cm2/sr",
+    "ntl_screened_yoy_diff": "nW/cm2/sr",
+    "ntl_quality_prop_0_good": "fraction"
+  },
+  "missing_values": "Keep the unscreened value when screening rejects a row. Leave screened values and derivatives null when their required inputs are unavailable.",
+  "provenance": {
+    "documentation": "data/README.md",
+    "upstream_archive_status": "Recover the original derived source export and delivery manifest to establish source-file hashes and historical availability."
+  },
+  "versioning": {
+    "contract_version": "Version of the schema and its semantics.",
+    "snapshot_sha256": "Reference file fingerprint. Record upstream release and geometry versions when regenerating."
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/gold/nightlights_analytics/fact_monthly_nightlights.parquet",
+    "sha256": "8983985bf260cc58227aef4d8c8503573e40ad54fca0261105c73279c4941117",
+    "rows": 1344
+  },
+  "validation": [
+    "Require unique non-null keys and the declared fields and types.",
+    "Require good-pixel shares in [0,1] and verify the recorded quality screen and screened nulls.",
+    "Recompute temporal derivatives within each territory using exact calendar months.",
+    "Recover the upstream manifest and confirm the screening rule before regenerating the output."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "territory_id": "TTA-AH",
+        "wb_adm2_code": "MAR011001",
+        "period_month": "2012-01-01",
+        "year": 2012,
+        "month": 1,
+        "ntl_mean": 0.4781408906,
+        "ntl_mean_screened": null,
+        "quality_screen": false,
+        "ntl_quality_prop_0_good": 0.0,
+        "geometry_status": "WB_ADM2_label_crosswalk_only_geometry_not_compared",
+        "source_name": "NASA Black Marble / World Bank Space2Stats",
+        "source_unit": "nW/cm2/sr_as_documented_BlackMarble",
+        "source_available_at": null,
+        "ntl_yoy_diff": null,
+        "ntl_3m_trailing_mean": null,
+        "ntl_screened_yoy_diff": null
+      }
+    }
+  ]
+}

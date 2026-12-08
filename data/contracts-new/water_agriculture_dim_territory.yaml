@@ -1,0 +1,72 @@
+dataset: water_agriculture_dim_territory
+status: draft
+layer: gold
+file: dim_territory.parquet
+path: data/lakehouse/gold/water_agriculture/dim_territory.parquet
+grain: One territory, river point or basin agency.
+key:
+- geo_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: Reference
+columns:
+  geo_id:
+    type: string
+    description: Territory, key to dim_territory
+  geo_type:
+    type: string
+    description: Administrative type, hydrobasin_l08, glofas_point or basin_agency
+  official_code:
+    type: string
+    description: HCP code
+  name_fr:
+    type: string
+    description: Name; basins have no official name here
+  name_ar:
+    type: string
+    description: Arabic name
+  parent_geo_id:
+    type: string
+    description: Parent unit; for a river point, the basin it lies in (not its catchment)
+  parent_status:
+    type: string
+    description: How the parent was set
+  level:
+    type: string
+    description: region, province, commune, basin, river_point or basin_agency
+  geometry_version:
+    type: string
+    description: Boundary release used
+  upstream_area_km2:
+    type: double
+    description: HydroSHEDS upstream area
+  downstream_geo_id:
+    type: string
+    description: Next basin downstream (may lie outside the table)
+  area_km2:
+    type: double
+    description: Equal-area surface
+  share_in_region:
+    type: double
+    description: Share of the territory inside the region
+  cells_chirps:
+    type: double
+    description: Surface in CHIRPS cells (0.05 deg)
+  cells_era5:
+    type: double
+    description: Surface in ERA5-Land cells (0.1 deg)
+  climate_support:
+    type: string
+    description: 'resolved, smaller_than_era5_cell or smaller_than_chirps_cell: the value is then that of a wider area'
+  geometry_ref:
+    type: string
+    description: File holding the geometry
+  kpi_catalog_geo_id:
+    type: string
+    description: ID used in KPI_CATALOG_GOLD.md
+  method_version:
+    type: string
+    description: Version of the calculation

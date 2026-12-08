@@ -1,0 +1,166 @@
+{
+  "dataset_id": "public_investment",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "Ministere de l'Economie et des Finances",
+  "grain": "One project or public enterprise programme transcribed from the regional investment note for one budget vintage.",
+  "geography": "Regional scope as published for Tanger-Tetouan-Al Hoceima. The extract does not assign projects to provinces.",
+  "unique_key": [
+    "project_id",
+    "budget_vintage"
+  ],
+  "columns": {
+    "project_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Local project or programme identifier assigned by the extraction."
+    },
+    "project_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Project or programme name retained from the source."
+    },
+    "sector": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Analytical sector assigned during extraction."
+    },
+    "project_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Status category based on the source table."
+    },
+    "total_cost_mdh": {
+      "type": "double",
+      "nullable": true,
+      "description": "Total project cost on the basis stated in the source and notes."
+    },
+    "cp_2026_mdh": {
+      "type": "double",
+      "nullable": true,
+      "description": "Payment appropriations for 2026."
+    },
+    "cp_2027_mdh": {
+      "type": "double",
+      "nullable": true,
+      "description": "Payment appropriations for 2027."
+    },
+    "cp_2028_mdh": {
+      "type": "double",
+      "nullable": true,
+      "description": "Payment appropriations for 2028."
+    },
+    "cp_2029_mdh": {
+      "type": "double",
+      "nullable": true,
+      "description": "Payment appropriations for 2029."
+    },
+    "tefc_pct": {
+      "type": "double",
+      "nullable": true,
+      "description": "Execution rate transcribed under TEFC. Definition and denominator pending verification."
+    },
+    "tepc_pct": {
+      "type": "double",
+      "nullable": true,
+      "description": "Execution rate transcribed under TEPC. Definition and denominator pending verification."
+    },
+    "source_page": {
+      "type": "int64",
+      "nullable": false,
+      "description": "One-based PDF page of the source table."
+    },
+    "notes": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source or extraction notes, including exclusions from reported costs."
+    },
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Publisher label retained by the extraction."
+    },
+    "source_document": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Original source PDF filename."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the source PDF."
+    },
+    "budget_vintage": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Finance bill year. The reference snapshot uses PLF 2027."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source geography level, region."
+    },
+    "geography": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Published regional scope, Tanger-Tetouan-Al Hoceima."
+    },
+    "execution_reference_date": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Reference date of the execution figures in YYYY-MM-DD format when available."
+    },
+    "published_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Verified release date in ISO 8601 format when available."
+    },
+    "extraction_method": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "How the source row was recorded."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review status of the transcription."
+    }
+  },
+  "field_units": {
+    "total_cost_mdh": "MDH",
+    "cp_2026_mdh": "MDH",
+    "cp_2027_mdh": "MDH",
+    "cp_2028_mdh": "MDH",
+    "cp_2029_mdh": "MDH",
+    "tefc_pct": "%",
+    "tepc_pct": "%"
+  },
+  "missing_values": {
+    "financial_fields": "Keep unavailable amounts and execution rates null. Keep explicit source zeros.",
+    "absent_rows": "This extract is a sample. Leave projects and programmes outside the extracted tables absent.",
+    "metadata": "Keep unknown execution reference dates and release dates null."
+  },
+  "versioning": {
+    "contract_version": "Version of this schema and its semantics.",
+    "source_release_id": "Proposed identifier for a distinct budget note release. Retain budget vintage and PDF hash and reconcile revisions before assigning release IDs.",
+    "snapshot_id": "Identifier for a packaged Parquet delivery. Record it with the contract version in future delivery manifests.",
+    "release_selection": "Project IDs are local to the extraction. Verify project identities before joining between vintages."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-2026-11-26",
+    "path": "data/lakehouse/silver/mef/public_investment/investment_projects_candidates.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_manifest": "data-acquisition/research/shared/initiative02/staging/investment/source_manifest.json",
+    "source_document": "data-acquisition/research/shared/economics/Note-Repartition-Regionale-investissement_Fr.pdf",
+    "physical_type_exceptions": {
+      "published_at": "null"
+    }
+  },
+  "validation": [
+    "Require unique, non-null keys and a source document hash and page for each row.",
+    "Require finite, non-negative monetary values and execution percentages within 0 to 100 when present.",
+    "Treat payment appropriations as budgeted credits. Verify TEFC and TEPC meanings before using them in any execution measure.",
+    "Before approval, verify the transcription and cost exclusions against PDF pages 14 to 18 and check for overlap between projects and umbrella programmes before aggregation."
+  ]
+}

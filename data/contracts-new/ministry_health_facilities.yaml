@@ -1,0 +1,135 @@
+dataset: ministry_health_facilities
+status: draft
+file: ministry_health_facilities.geoparquet
+grain: One Ministry health facility registry listing per source release.
+key: [source_dataset, source_release_id, source_facility_id]
+
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  sources:
+    carte_sanitaire:
+      publisher: Morocco Ministry of Health and Social Protection
+      source: data/raw/carte_sanitaire_2025/ws_etab_csv.ashx
+      locality_reference: data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx
+      observation_period: "2025-03"
+      release_date: null
+      selection: All regional listings across all networks.
+
+columns:
+  source_dataset: {type: string}
+  source_release_id: {type: string}
+  source_facility_id: {type: string}
+  source_row_ref: {type: string}
+  observation_period: {type: string}
+  facility_name: {type: string, nullable: true}
+  source_category: {type: string}
+  source_category_code: {type: string, nullable: true}
+  source_network: {type: string}
+  source_network_code: {type: string}
+  source_region: {type: string, nullable: true}
+  source_province: {type: string, nullable: true}
+  source_delegation: {type: string, nullable: true}
+  source_commune: {type: string, nullable: true}
+  source_health_district: {type: string, nullable: true}
+  source_region_code: {type: string, nullable: true}
+  source_province_code: {type: string, nullable: true}
+  source_commune_code: {type: string, nullable: true}
+  source_health_district_code: {type: string, nullable: true}
+  longitude: {type: float64, nullable: true}
+  latitude: {type: float64, nullable: true}
+  geometry: {type: binary, nullable: true}
+  coordinate_method: {type: string}
+  geo_id: {type: string, nullable: true}
+  geography_vintage: {type: string, nullable: true}
+  geo_match_method: {type: string}
+  milieu: {type: string, nullable: true, description: Ministry urban or rural setting.}
+  id_categorie: {type: string, nullable: true, description: Original Ministry category ID.}
+  id_reseau: {type: string, nullable: true, description: Original Ministry network ID.}
+  nombre: {type: int64, nullable: true, description: Original registry count.}
+  primary_care:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_etab_ressp.ashx
+    expected_rows: 227
+    fields:
+      source_row_ref: {type: string}
+      idtableau: {type: string, nullable: true}
+      tableau: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+  technical_services:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_etab_plat_tech.ashx
+    expected_rows: 202
+    fields:
+      source_row_ref: {type: string}
+      idtableau: {type: string, nullable: true}
+      tableau: {type: string, nullable: true}
+      variable: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+  biomedical_equipment:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_equip_biom.ashx
+    expected_rows: 178
+    fields:
+      source_row_ref: {type: string}
+      equipement: {type: string, nullable: true}
+      nature: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+  mobility_resources:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_moy_mob.ashx
+    expected_rows: 86
+    fields:
+      source_row_ref: {type: string}
+      nature: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+  medical_staff:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_rh_med_csv.ashx
+    expected_rows: 568
+    fields:
+      source_row_ref: {type: string}
+      cat_specialite: {type: string, nullable: true}
+      specialite: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+  paramedical_staff:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_rh_paramed_csv.ashx
+    expected_rows: 958
+    fields:
+      source_row_ref: {type: string}
+      cat_specialite: {type: string, nullable: true}
+      specialite: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+  administrative_staff:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_rh_administratif_csv.ashx
+    expected_rows: 52
+    fields:
+      source_row_ref: {type: string}
+      cat_specialite: {type: string, nullable: true}
+      specialite: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+  technical_staff:
+    type: list_struct
+    source: data/raw/carte_sanitaire_2025/ws_rh_technique_csv.ashx
+    expected_rows: 127
+    fields:
+      source_row_ref: {type: string}
+      cat_specialite: {type: string, nullable: true}
+      specialite: {type: string, nullable: true}
+      nombre: {type: int64, nullable: true}
+
+geometry:
+  column: geometry
+  encoding: WKB
+  types: [Point]
+  crs: OGC:CRS84
+  coordinate_order: [longitude, latitude]
+
+checks:
+  - Require unique source keys and 365 listings across the four Ministry networks.
+  - Preserve the listing with missing coordinates as null geometry.
+  - Require valid paired coordinates and matching WKB for located listings.
+  - Preserve Ministry codes as text and leave project geography unresolved pending verification.
+  - Attach facility details by Ministry code from the same snapshot and fail if any regional detail row is unmatched.
+  - Preserve each detail row with its archive locator. An empty list means no detail rows and a null quantity means no reported value.

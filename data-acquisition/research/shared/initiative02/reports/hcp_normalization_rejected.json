@@ -1,0 +1,2579 @@
+[
+  {
+    "table_id": "50a8f35e567b2d34_document_1",
+    "family": "GROWTH",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 6,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 7,
+        "region": "Oriental",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 8,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 9,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 10,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 11,
+        "region": "Casablanca-Settat",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 12,
+        "region": "Marrakech-Safi",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 13,
+        "region": "Draa-Tafilalet",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 14,
+        "region": "Souss-Massa",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 15,
+        "region": "Guelmim-Oued Noun",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 16,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 17,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      }
+    ]
+  },
+  {
+    "table_id": "658499c584444e6f_document_1",
+    "family": "GROWTH",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 6,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 7,
+        "region": "Oriental",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 8,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 9,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 10,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 11,
+        "region": "Casablanca-Settat",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 12,
+        "region": "Marrakech-Safi",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 13,
+        "region": "Draa-Tafilalet",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 14,
+        "region": "Souss-Massa",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 15,
+        "region": "Guelmim-Oued Noun",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 16,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 17,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      }
+    ]
+  },
+  {
+    "table_id": "db86307938a80bfb_document_1",
+    "family": "GROWTH",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 6,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 7,
+        "region": "Oriental",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 8,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 9,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 10,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 11,
+        "region": "Casablanca-Settat",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 12,
+        "region": "Marrakech-Safi",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 13,
+        "region": "Draa-Tafilalet",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 14,
+        "region": "Souss-Massa",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 15,
+        "region": "Guelmim-Oued Noun",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 16,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 17,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      }
+    ]
+  },
+  {
+    "table_id": "b8cf087ccfe4b368_document_1",
+    "family": "GROWTH",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 7,
+        "region": "Oriental",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 8,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 9,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 11,
+        "region": "Casablanca-Settat",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 12,
+        "region": "Marrakech-Safi",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 13,
+        "region": "Draa-Tafilalet",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 14,
+        "region": "Souss-Massa",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 15,
+        "region": "Guelmim-Oued Noun",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 17,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      }
+    ]
+  },
+  {
+    "table_id": "45d2f54e81aba66d_page_7_1",
+    "family": "GROWTH",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 16
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "45d2f54e81aba66d_page_8_1",
+    "family": "GDP",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 6,
+        "actual": 18
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "45d2f54e81aba66d_page_9_1",
+    "family": "DCFM",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 5,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "45d2f54e81aba66d_page_10_1",
+    "family": "SECTOR_VALUE",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 8,
+        "actual": 24
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "45d2f54e81aba66d_page_11_1",
+    "family": "SECTOR_CONTRIBUTION",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 8,
+        "actual": 24
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "45d2f54e81aba66d_page_12_1",
+    "family": "SECTOR_STRUCTURE",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 8,
+        "actual": 24
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "6578171960bc5aeb_page_9_1",
+    "family": "GROWTH",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "6578171960bc5aeb_page_10_1",
+    "family": "GDP",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "6578171960bc5aeb_page_11_1",
+    "family": "DCFM",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 5,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "6578171960bc5aeb_page_12_1",
+    "family": "SECTOR_VALUE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "6578171960bc5aeb_page_13_1",
+    "family": "SECTOR_CONTRIBUTION",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "6578171960bc5aeb_page_14_1",
+    "family": "SECTOR_STRUCTURE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "26092bebd9211c26_page_9_1",
+    "family": "GROWTH",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "26092bebd9211c26_page_10_1",
+    "family": "GDP",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "26092bebd9211c26_page_11_1",
+    "family": "DCFM",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "26092bebd9211c26_page_12_1",
+    "family": "SECTOR_VALUE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "26092bebd9211c26_page_13_1",
+    "family": "SECTOR_CONTRIBUTION",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 8,
+        "actual": 24
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "26092bebd9211c26_page_14_1",
+    "family": "SECTOR_STRUCTURE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 3,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 4,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "7c0f9dccad09e210_page_9_1",
+    "family": "GROWTH",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 4,
+        "actual": 6
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "7c0f9dccad09e210_page_10_1",
+    "family": "GDP",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "7c0f9dccad09e210_page_11_1",
+    "family": "DCFM",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "7c0f9dccad09e210_page_12_1",
+    "family": "SECTOR_VALUE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "7c0f9dccad09e210_page_13_1",
+    "family": "SECTOR_CONTRIBUTION",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unexpected_column_count",
+        "expected": 8,
+        "actual": 24
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "7c0f9dccad09e210_page_14_1",
+    "family": "SECTOR_STRUCTURE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 3,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 4,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "0ae1afbb12f9d760_page_7_1",
+    "family": "GDP",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "0ae1afbb12f9d760_page_8_1",
+    "family": "DCFM",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 5,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "0ae1afbb12f9d760_page_9_1",
+    "family": "SECTOR_VALUE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "0ae1afbb12f9d760_page_10_1",
+    "family": "SECTOR_CONTRIBUTION",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "0ae1afbb12f9d760_page_11_1",
+    "family": "SECTOR_STRUCTURE",
+    "regions_parsed": 1,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 8,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "64dc8be42fcef05d_page_4_1",
+    "family": "GDP",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 5,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Fes-Meknes",
+        "reason": "unparsed_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 17,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 18,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "64dc8be42fcef05d_page_5_1",
+    "family": "DCFM",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 5,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 7,
+        "region": "Fes-Meknes",
+        "reason": "unparsed_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 17,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 18,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "64dc8be42fcef05d_page_6_1",
+    "family": "SECTOR_VALUE",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unparsed_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 17,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "64dc8be42fcef05d_page_7_1",
+    "family": "SECTOR_CONTRIBUTION",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unparsed_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 17,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  },
+  {
+    "table_id": "64dc8be42fcef05d_page_8_1",
+    "family": "SECTOR_STRUCTURE",
+    "regions_parsed": 0,
+    "reason": "incomplete_or_ambiguous_table",
+    "issues": [
+      {
+        "row": 4,
+        "region": "Tanger-Tetouan-Al Hoceima",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 5,
+        "region": "Oriental",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 6,
+        "region": "Fes-Meknes",
+        "reason": "unparsed_numeric_cell"
+      },
+      {
+        "row": 9,
+        "region": "Rabat-Sale-Kenitra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 10,
+        "region": "Beni Mellal-Khenifra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 11,
+        "region": "Casablanca-Settat",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 12,
+        "region": "Marrakech-Safi",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 13,
+        "region": "Draa-Tafilalet",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 14,
+        "region": "Souss-Massa",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 15,
+        "region": "Guelmim-Oued Noun",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 16,
+        "region": "Laayoune-Sakia El Hamra",
+        "reason": "combined_region_numeric_cell"
+      },
+      {
+        "row": 17,
+        "region": "Dakhla-Oued Ed Dahab",
+        "reason": "combined_region_numeric_cell"
+      }
+    ]
+  }
+]

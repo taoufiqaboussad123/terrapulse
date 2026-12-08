@@ -1,0 +1,119 @@
+{
+ "method_version": "water_needs_v0.1.0",
+ "run_id": "20261203T012421Z",
+ "status": "experimental",
+ "base_year": 2021,
+ "last_year": 2030,
+ "scenarios": [
+  {
+   "id": "trend",
+   "label_fr": "Tendance",
+   "definition_fr": "La population augmente chaque année du même nombre d’habitants qu’entre 2014 et 2024. Chaque habitant utilise autant d’eau qu’en 2021."
+  },
+  {
+   "id": "hcp_growth",
+   "label_fr": "Croissance prévue par le HCP",
+   "definition_fr": "La population part du recensement 2024 et suit la croissance prévue par le HCP. Chaque habitant utilise autant d’eau qu’en 2021."
+  },
+  {
+   "id": "rising_use",
+   "label_fr": "Usage en hausse",
+   "definition_fr": "Même population que la tendance. L’eau livrée par habitant continue d’augmenter au rythme régional de 2016–2021."
+  },
+  {
+   "id": "fewer_losses",
+   "label_fr": "Moins de pertes",
+   "definition_fr": "Même besoin que la tendance, mais la part de l’eau produite qui est livrée monte peu à peu à 90 % en 2030. C’est une hypothèse, pas un objectif officiel."
+  }
+ ],
+ "derived": {
+  "use_growth_pct_per_year": 1.5903562646700342,
+  "efficiency_2021_pct": 83.48934700537116,
+  "target_efficiency_pct": 90.0
+ },
+ "past_test": {
+  "constant_use_error_pct": {
+   "2020": -5.116051993569215,
+   "2021": -7.095734365657447
+  },
+  "hcp_projection_vs_census_2024_pct": {
+   "ma:01.051": 5.9,
+   "ma:01.151": 19.9,
+   "ma:01.227": -13.0,
+   "ma:01.331": 1.0,
+   "ma:01.405": 7.2,
+   "ma:01.511": -11.5,
+   "ma:01.571": -2.8,
+   "ma:01.573": 13.4
+  },
+  "hcp_projection_vs_census_2024_region_pct": -0.976046315397272
+ },
+ "inputs": {
+  "hcp_maroc_regions_2018": {
+   "path": "silver/hcp/maroc_regions_2018.xlsx",
+   "sha256": "e352c4291e1382cd848411b429c12f01895aeb7ba01bc56357b92f7633c555b1"
+  },
+  "hcp_annuaire_maroc_2022": {
+   "path": "silver/hcp/annuaire_maroc_2022_pdf.pdf",
+   "sha256": "9633b3be48fa0cae7d0d2df95e57657d9dc7b415bfc8dbd52272ac00f64bcd58"
+  },
+  "hcp_rgph_2014": {
+   "path": "silver/hcp/rgph2014_population_legale_communes.xlsx",
+   "sha256": "e0a7e308c0c1e185e5bec0c080d10635b19e83216d0bf91656554c707bbf0709"
+  },
+  "hcp_rgph_2024": {
+   "path": "silver/hcp/rgph2024_population_legale.xlsx",
+   "sha256": "7e9d3d402cc2fd0d9c4fc941c4f23c6a5e5ddcbefbba80b7540267f8e2728dca"
+  },
+  "hcp_bds_i2782": {
+   "path": "candidates/bds_hcp_api-62f81d0a1a864ff0/hcp_bds_population_projection.parquet",
+   "sha256": "3d7f78931e7a13572a28ae97ff5fee697da260171591c0cc5999ea9dd831c8ea"
+  },
+  "water_agriculture_fact_kpi": {
+   "path": "gold/water_agriculture/fact_kpi.parquet",
+   "sha256": "38702fb486778b047a95e1c60935843a1385fb717c2c799410775a1157687eb8"
+  }
+ },
+ "tables": {
+  "fact_water_volume": {
+   "rows": 18,
+   "key": [
+    "zone_id",
+    "year"
+   ],
+   "sha256": "3e7736bda63f8b4e496a24a07fd9f149322497139cb49191f792fe239e63deb9"
+  },
+  "fact_population": {
+   "rows": 2499,
+   "key": [
+    "geo_id",
+    "year",
+    "variant"
+   ],
+   "sha256": "45a09acb9cf964357feda8869a818af2b2a44de4dbe39ce7fb22676a6e06106c"
+  },
+  "fact_commune": {
+   "rows": 146,
+   "key": [
+    "geo_id"
+   ],
+   "sha256": "5f34614241dcb04af7342c543b482dd9beaa8769c3cf74605102911966c4fa56"
+  },
+  "fact_water_need": {
+   "rows": 320,
+   "key": [
+    "zone_id",
+    "year",
+    "scenario"
+   ],
+   "sha256": "e62af23a5f180152bd30e3c660f41dac27a777b1d3cdee99eaab0133fb34ba79"
+  },
+  "dim_zone": {
+   "rows": 9,
+   "key": [
+    "geo_id"
+   ],
+   "sha256": "981c4e5298bb86fcbf5724c8127e4329ab2a295ecd6b719a20a87e08b1b2b482"
+  }
+ }
+}

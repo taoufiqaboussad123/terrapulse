@@ -1,0 +1,88 @@
+dataset: growth_outlook
+status: draft
+layer: gold
+file: growth_outlook.parquet
+path: data/lakehouse/gold/urban_growth_outlook/growth_outlook.parquet
+grain: One commune, province or region and one scenario.
+key:
+- geo_id
+- scenario
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  publisher: European Commission, Joint Research Centre (GHSL R2023A); ESA WorldCover consortium; Overture Maps Foundation
+  built_by: data-acquisition/research/shared/urban_expansion/build_growth_outlook.py
+  method_version: urban_growth_outlook_v0.2.0
+  inputs:
+  - GHS-BUILT-S R2023A, 100 m, Mollweide, tile R5_C18
+  - ESA WorldCover 2021 v200, 10 m
+  - Copernicus DEM GLO-30, 30 m
+  - overture_tta_buildings
+  - admin_areas
+  - admin_boundaries
+  observation_period: 2000-2020 (directions); projections to 2030 and 2040; land cover 2021
+  run_manifest: data/lakehouse/gold/urban_growth_outlook/manifest.json
+observation_kind: Scenario, not an observation or an official forecast
+columns:
+  geo_id:
+    type: string
+  name:
+    type: string
+  scenario:
+    type: string
+    description: ghsl_2030, trend_2030 or trend_2040
+  new_urban_ha:
+    type: float64
+    description: Projected urban cells with few or no buildings today
+  already_built_ha:
+    type: float64
+    description: Projected cells where Overture footprints already cover at least 10%; not counted as future or as a loss
+  trees_at_risk_ha:
+    type: float64
+    description: WorldCover 2021 class inside new_urban_ha
+  trees_today_ha:
+    type: float64
+    description: WorldCover 2021 class in the whole unit
+  shrubland_at_risk_ha:
+    type: float64
+    description: WorldCover 2021 class inside new_urban_ha
+  shrubland_today_ha:
+    type: float64
+    description: WorldCover 2021 class in the whole unit
+  grassland_at_risk_ha:
+    type: float64
+    description: WorldCover 2021 class inside new_urban_ha
+  grassland_today_ha:
+    type: float64
+    description: WorldCover 2021 class in the whole unit
+  cropland_at_risk_ha:
+    type: float64
+    description: WorldCover 2021 class inside new_urban_ha
+  cropland_today_ha:
+    type: float64
+    description: WorldCover 2021 class in the whole unit
+  wetland_at_risk_ha:
+    type: float64
+    description: WorldCover 2021 class inside new_urban_ha
+  wetland_today_ha:
+    type: float64
+    description: WorldCover 2021 class in the whole unit
+  green_at_risk_ha:
+    type: float64
+    description: 'Sum of the five green classes inside new_urban_ha: upper estimate, the whole cell is converted'
+  green_today_ha:
+    type: float64
+    description: Sum of the five green classes in 2021
+  green_sealed_low_ha:
+    type: float64
+    description: 'green_at_risk_ha times the typical built-up share of a newly urban cell: lower estimate, only buildings count'
+  geo_type:
+    type: string
+    description: commune, province or region
+  geography_vintage:
+    type: string
+  method_version:
+    type: string
+checks:
+- Keys are unique.
+- Commune, province and region totals agree for every scenario.
+- trend_2040 contains trend_2030.

@@ -1,0 +1,128 @@
+{
+  "dataset_id": "hcp_bds_cereal_production",
+  "contract_version": "1.0.0",
+  "status": "approved",
+  "publication_allowed": true,
+  "schema_status": "approved_normalized_output",
+  "publisher": "Haut-Commissariat au Plan (HCP)",
+  "source_producer": "Ministère de l'Agriculture, de la Pêche Maritime, du Développent Rural et des Eaux et Forêts",
+  "source_indicator_id": "I4341",
+  "description": "Production of the principal cereals.",
+  "grain": "One production of the principal cereals per reference period, source dimension combination and release.",
+  "frequency": "crop_campaign",
+  "geography": "Published region, province or prefecture. The audit covers eight TTA provinces and prefectures.",
+  "observation_type": "official_observation",
+  "unit": "thousand_quintals",
+  "source_unit": "En milliers de quintaux",
+  "unique_key": [
+    "campaign",
+    "territory_id",
+    "cereal_id",
+    "source_release_id"
+  ],
+  "columns": {
+    "campaign": {
+      "type": "string",
+      "description": "Crop campaign, YYYY-YYYY. Preserve both years from the source.",
+      "nullable": false
+    },
+    "territory_id": {
+      "type": "string",
+      "description": "Indicator-scoped source option ID from BDS dimension Régions et provinces.",
+      "nullable": false
+    },
+    "cereal_id": {
+      "type": "string",
+      "description": "Indicator-scoped source option ID from BDS dimension Type de céréale.",
+      "nullable": false
+    },
+    "source_release_id": {
+      "type": "string",
+      "description": "Stable identifier of the archived source vintage or payload revision.",
+      "nullable": false
+    },
+    "value": {
+      "type": "double",
+      "description": "Numeric official observation in thousand_quintals.",
+      "nullable": true
+    },
+    "raw_value": {
+      "type": "string",
+      "description": "Original source token when available.",
+      "nullable": true
+    },
+    "source_period": {
+      "type": "string",
+      "description": "Original period label in the source payload or bulletin.",
+      "nullable": false
+    },
+    "source_url": {
+      "type": "string",
+      "description": "Original BDS endpoint or documented source bulletin.",
+      "nullable": false
+    },
+    "source_sha256": {
+      "type": "string",
+      "description": "SHA-256 of the original response or document.",
+      "nullable": false
+    },
+    "source_locator": {
+      "type": "string",
+      "description": "Source observation key or bulletin page/table locator.",
+      "nullable": false
+    },
+    "published_at": {
+      "type": "string",
+      "description": "Verified release date in ISO 8601 format.",
+      "nullable": true
+    },
+    "retrieved_at": {
+      "type": "string",
+      "description": "Retrieval timestamp in ISO 8601 format.",
+      "nullable": false
+    },
+    "quality_status": {
+      "type": "string",
+      "description": "Review status or retained source reliability classification.",
+      "nullable": false
+    }
+  },
+  "source_dimensions": {
+    "territory_id": {
+      "id": 313,
+      "name": "Régions et provinces"
+    },
+    "cereal_id": {
+      "id": 314,
+      "name": "Type de céréale"
+    }
+  },
+  "missing_values": {
+    "value": "Preserve source blanks, unavailable or suppressed cells as null when retained, with the original token and status when available. Preserve valid zeros.",
+    "absent_rows": "Preserve gaps without interpolation or zero filling.",
+    "metadata": "Leave unknown release dates and vintages null."
+  },
+  "versioning": {
+    "contract_version": "Schema and semantic version.",
+    "source_release_id": "Use a verified source release identifier or a deterministic archived payload hash. Keep revisions separately.",
+    "snapshot_id": "Record the delivery snapshot ID and contract version in the publication manifest."
+  },
+  "source": {
+    "api_url": "https://bds.hcp.ma/api/v1/indicators/I4341",
+    "inventory": "data-acquisition/research/shared/bds_hcp_api/pulling-indicators-inventory/hcp/inventory.tsv",
+    "audit": "data-acquisition/research/shared/economics/DATA_SOURCES_AUDIT_DR004.md",
+    "coverage_table": "data-acquisition/research/shared/economics/DATA_COVERAGE_DR004.csv"
+  },
+  "audited_coverage": {
+    "scope": "DR004_EXTENDED",
+    "period": "2014/15–2023/24",
+    "available": 290,
+    "expected": 320,
+    "missing": 30
+  },
+  "validation": [
+    "Require non-null unique keys, source indicator option IDs, valid periods and an archived source hash.",
+    "Require finite values where present. Require non-negative values.",
+    "Check gaps by crop and campaign. Preserve source crop categories and totals, and reconcile territory and crop option IDs separately from I4343."
+  ]
+}

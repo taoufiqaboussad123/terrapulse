@@ -1,0 +1,357 @@
+{
+  "dataset_id": "tangermed_port",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "Tanger Med",
+  "grain": "One reported traffic or financial measure per reporting entity and time window.",
+  "geography": "Keep the Tanger Med Port Complex and Tanger Med Port Authority as separate reporting perimeters. The snapshot uses TANGER_MED for complex activity and TMPA for corporate finances.",
+  "unique_key": [
+    "geo_code",
+    "indicator",
+    "period_start",
+    "period_end",
+    "aggregation"
+  ],
+  "columns": {
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source publisher, Tanger Med."
+    },
+    "entity": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Reporting entity label."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Reporting perimeter type, port_complex or corporate_entity."
+    },
+    "geo_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Reporting entity code, TANGER_MED for the port complex or TMPA for Tanger Med Port Authority."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Measure code from the indicator unit registry."
+    },
+    "year": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Calendar reference year of the observation."
+    },
+    "period_start": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive start of the reporting window in YYYY-MM-DD format."
+    },
+    "period_end": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive end of the reporting window in YYYY-MM-DD format. For financial debt, this is the stock reference date."
+    },
+    "aggregation": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Reporting window, annual or quarterly."
+    },
+    "value": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Integer-valued reported measure in the registered unit at the stated precision."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized unit from the indicator unit registry."
+    },
+    "precision": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Reported precision, including explicit rounding to the nearest million tonnes or 100 million DH."
+    },
+    "source_label": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Retained source metric label when available."
+    },
+    "source_url": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "URL of the original activity or financial publication."
+    },
+    "source_document_type": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Source document family recorded in the archive."
+    },
+    "source_page": {
+      "type": "double",
+      "nullable": true,
+      "description": "One-based PDF page when available, stored as an integer-valued number. HTML articles have no page."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the original document."
+    },
+    "published_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Release date in YYYY-MM-DD format when known."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source observation classification pending review."
+    },
+    "extraction_method": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Method used to record the source value."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review status of the transcription."
+    },
+    "source_context": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Source text context retained for the reported port value."
+    }
+  },
+  "indicator_units": {
+    "container_throughput": "TEU",
+    "total_cargo": "tonnes",
+    "tir_trucks": "count",
+    "passengers": "count",
+    "new_vehicles": "count",
+    "ship_calls": "count",
+    "mega_ship_calls": "count",
+    "dry_bulk": "tonnes",
+    "liquid_bulk": "tonnes",
+    "passenger_cars": "count",
+    "renault_export_vehicles": "count",
+    "stellantis_export_vehicles": "count",
+    "transshipment_vehicles": "count",
+    "imported_vehicles": "count",
+    "revenue": "MDH",
+    "realized_investment": "MDH",
+    "financial_debt": "MDH"
+  },
+  "financial_indicator_semantics": {
+    "revenue": "Revenue over the reporting window. Annual windows include the fourth quarter.",
+    "realized_investment": "Realized investment reported over the window.",
+    "financial_debt": "Financial debt stock at period_end. Preserve reported rounding and verify the debt definition against the source."
+  },
+  "missing_values": {
+    "value": "Preserve retained missing values as null and retain reported zeros.",
+    "absent_rows": "Leave absent periods and metrics unfilled, including 2023 traffic in the reference snapshot.",
+    "metadata": "Leave unknown release dates, missing labels and inapplicable page numbers null."
+  },
+  "versioning": {
+    "contract_version": "Version of this schema and its semantics.",
+    "source_release_id": "Proposed identifier for a distinct activity or financial release. Reconcile release identities before requiring it.",
+    "snapshot_id": "Identifier for a packaged Parquet delivery. Record it with the contract version in subsequent manifests.",
+    "release_selection": "Keep document hashes and check revised figures, precision and reporting perimeter before selecting a release."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-and-03-2026-11-26",
+    "path": "data/lakehouse/silver/tangermed/tangermed_port/tangermed_observations_candidates.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_manifest": "data-acquisition/research/shared/initiative02/reports/tangermed_manifest.json",
+    "source_snapshots": [
+      "initiative02-2026-11-26",
+      "initiative03-2026-11-26"
+    ],
+    "complement_rows": 27,
+    "rows": 70,
+    "sha256": "19b7eba83209e1ff144ad380d3d1eca50e9f23d86897ef36cc8a36c7b11ce0b5"
+  },
+  "validation": [
+    "Require non-null unique keys, valid calendar windows and registered indicator-unit pairs.",
+    "Require non-negative values where present. Validate entity and metric compatibility. Keep traffic measures on the port complex and revenue, realized investment and debt on TMPA.",
+    "Match document URLs and hashes to the manifest and validate PDF page locators when present.",
+    "Before comparing periods, check vessel and ship call labels and preserve the stated rounding for cargo and debt. Check the mega-ship subset against total calls where definitions align.",
+    "Before approval, verify original releases and confirm precision, reporting perimeter and debt definition."
+  ],
+  "candidate_complement": {
+    "reference_snapshot": {
+      "path": "data-acquisition/research/shared/initiative03/staging/tangermed/tangermed_complement_candidates.parquet",
+      "rows": 27,
+      "sha256": "04d25b9a79b7913e19dddf128878fe84d6cbdde24fe0b1020b970df5cc1e3f65",
+      "snapshot_id": "initiative03-2026-11-26",
+      "status": "research_candidate"
+    },
+    "business_key": [
+      "geo_code",
+      "indicator",
+      "period_start",
+      "period_end",
+      "aggregation"
+    ],
+    "columns": {
+      "publisher": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Publisher of the source measure."
+      },
+      "entity": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Reporting entity label."
+      },
+      "geo_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source reporting geography type."
+      },
+      "geo_code": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source-scoped identifier for the reporting geography."
+      },
+      "indicator": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Metric code from the indicator unit registry."
+      },
+      "year": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Calendar reference year of the observation."
+      },
+      "period_start": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Inclusive start of the observation window."
+      },
+      "period_end": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Inclusive end of the observation window."
+      },
+      "aggregation": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Reporting window or aggregation as recorded by the source."
+      },
+      "value": {
+        "type": "int64",
+        "nullable": true,
+        "description": "Value in the registered unit."
+      },
+      "unit": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized unit from the indicator unit registry."
+      },
+      "precision": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Precision or rounding of the reported value."
+      },
+      "source_url": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "URL of the original source document when available."
+      },
+      "source_page": {
+        "type": "double",
+        "nullable": true,
+        "description": "Page locator in the primary source document."
+      },
+      "sha256": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "SHA-256 of the source document."
+      },
+      "published_at": {
+        "type": "large_string",
+        "nullable": true,
+        "description": "Exact publication date when verified."
+      },
+      "source_context": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source text context retained for the reported port value."
+      },
+      "observation_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Classification of the value as reported, extracted or derived."
+      },
+      "extraction_method": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Method used to recover the source value."
+      },
+      "quality_status": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Review or quality status retained by the delivery."
+      }
+    },
+    "indicator_units": {
+      "container_throughput": "TEU",
+      "total_cargo": "tonnes",
+      "tir_trucks": "count",
+      "passengers": "count",
+      "new_vehicles": "count",
+      "ship_calls": "count",
+      "mega_ship_calls": "count",
+      "dry_bulk": "tonnes",
+      "liquid_bulk": "tonnes",
+      "passenger_cars": "count",
+      "renault_export_vehicles": "count",
+      "stellantis_export_vehicles": "count",
+      "transshipment_vehicles": "count",
+      "imported_vehicles": "count",
+      "revenue": "MDH",
+      "realized_investment": "MDH",
+      "financial_debt": "MDH"
+    },
+    "value_null_count": 0,
+    "validation": [
+      "Rounded tonnage and approximate counts retain precision; do not merge ANP Tanger Ville with Tanger Med.",
+      "Keep source rounding and the port complex perimeter. Confirm comparability of traffic definitions across releases.",
+      "Confirm overlapping keys against the actual Silver snapshot before consolidation. Reconcile candidate schema differences with the existing output contract."
+    ],
+    "examples": [
+      {
+        "kind": "reference_snapshot_row",
+        "row": {
+          "publisher": "Tanger Med",
+          "entity": "Tanger Med Port Complex",
+          "geo_type": "port_complex",
+          "geo_code": "TANGER_MED",
+          "indicator": "container_throughput",
+          "year": 2020,
+          "period_start": "2020-01-01",
+          "period_end": "2020-12-31",
+          "aggregation": "annual",
+          "value": 5771221,
+          "unit": "TEU",
+          "precision": "as_published",
+          "source_url": "https://www.tangermed.ma/fr/chiffres-definitifs-du-bilan-portuaire-arretes-au-31-12-2020/",
+          "source_page": null,
+          "sha256": "a986d400892c15fe299b411f33749b31260906d11319f45c0136f50b1e4fcdca",
+          "published_at": "2021-01-25",
+          "source_context": "nsemble du tonnage portuaire du Royaume du Maroc. TRAFIC CONTENEURS EN HAUSSE DE + 20 % Un total de 5 771 221 conteneurs EVP* a été manutentionné au sein du complexe portuaire Tanger Med en 2020 soit une progr",
+          "observation_type": "official_candidate",
+          "extraction_method": "manual_transcription_verified_text",
+          "quality_status": "pending_semantic_review"
+        }
+      }
+    ],
+    "silver_integration": {
+      "path": "data/lakehouse/silver/tangermed/tangermed_port/tangermed_observations_candidates.parquet",
+      "rows_added": 27
+    }
+  }
+}

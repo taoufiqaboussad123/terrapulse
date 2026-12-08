@@ -1,0 +1,44 @@
+# Local datasets and generated outputs
+/data/bronze/
+/data/silver/
+/data/lakehouse/silver/
+/data/lakehouse/bronze/worldcover/
+/data/lakehouse/bronze/dem/
+/data/lakehouse/bronze/chirps_v3/
+/data/lakehouse/candidates/regional_population_calibration/
+/data/lakehouse/candidates/wa_mvp_handover/
+/data/lakehouse/bronze/water_agriculture/
+/data/lakehouse/bronze/water_agriculture.tar.gz
+/data/lakehouse/gold/water_agriculture/fact_hydroclimate_daily/
+/data/gold/
+/data/raw/
+/data/derived/
+/warehouse/
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+
+# Original handoff archive and empty roadmap placeholders
+/TERRAPULSE_AI_Dossier_Cadrage_Fonctionnel_UML.zip
+/docs/TERRAPULSE_AI_Cadrage_et_Feuille_de_Route.pdf
+/docs/TERRAPULSE_AI_Roadmap_Conception_Developpement.pdf
+/docs/datathon/TERRAPULSE_AI_Cadrage_et_Feuille_de_Route.pdf
+/docs/datathon/TERRAPULSE_AI_Roadmap_Conception_Developpement.pdf
+/docs/datathon/TERRAPULSE_Phases_01_05.zip
+/docs/datathon/TERRAPULSE_Phases_01_05/
+
+# Local configuration and caches
+/data/lakehouse/.cache/huggingface/
+/data-acquisition/research/local/*
+!/data-acquisition/research/local/.gitkeep
+.env
+.env.*
+!.env.example
+.venv/
+.venv-wsl/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+node_modules/
+/frontend/dist/

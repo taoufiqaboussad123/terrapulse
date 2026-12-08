@@ -1,0 +1,193 @@
+dataset: overture_tta_buildings
+status: draft
+file: tta_building.parquet
+path: data/lakehouse/silver/overture_maps/manual-ee16f00e790dc5db/tta_building.parquet
+grain: One Overture building feature per imported manual snapshot.
+key:
+- id
+snapshot_id: manual-ee16f00e790dc5db
+provenance:
+  publisher: Overture Maps Foundation
+  source_document: https://docs.overturemaps.org/guides/buildings/
+  source_release: null
+  release_date: null
+  observation_period: null
+  upstream_retrieved_at: null
+  delivery: Manual extract shared by teammate
+  original_local_path: data-acquisition/research/local/buildings/overture/tta_building.parquet
+  source_sha256: 26a67239bc112d7ce76bfb6bd699a90b1d863a3853e8f83d51d13391dc07ee5f
+  license: Retain sources[].license and provider attribution; consult the selected
+    release attribution requirements.
+  selection: Teammate-provided TTA extract; exact extraction command and boundary
+    vintage unknown.
+columns:
+  id:
+    type: string
+    nullable: false
+    description: Original Overture feature ID; unique within this imported snapshot.
+  names:
+    type: 'struct<common: list<element: list<element: string>>, primary: string, rules:
+      list<element: struct<between: null, language: string, perspectives: null, side:
+      null, value: string, variant: string>>>'
+    nullable: true
+    description: Original nested names, including primary and language-specific values.
+  sources:
+    type: 'list<element: struct<between: null, confidence: double, dataset: string,
+      license: string, property: string, provider: string, record_id: string, resource:
+      string, update_time: string, version: string>>'
+    nullable: false
+    description: Original per-feature provider, dataset, license, identifiers and
+      timestamps; retain attribution.
+  level:
+    type: double
+    nullable: true
+    description: Original Overture level attribute; preserve source nulls and nested
+      structure.
+  height:
+    type: double
+    nullable: true
+    description: Height in metres when available; null is unknown, not zero.
+  min_height:
+    type: double
+    nullable: true
+    description: Original Overture min_height attribute; preserve source nulls and
+      nested structure.
+  is_underground:
+    type: bool
+    nullable: true
+    description: Original Overture is_underground attribute; preserve source nulls
+      and nested structure.
+  num_floors:
+    type: double
+    nullable: true
+    description: Original Overture num_floors attribute; preserve source nulls and
+      nested structure.
+  num_floors_underground:
+    type: double
+    nullable: true
+    description: Original Overture num_floors_underground attribute; preserve source
+      nulls and nested structure.
+  min_floor:
+    type: double
+    nullable: true
+    description: Original Overture min_floor attribute; preserve source nulls and
+      nested structure.
+  subtype:
+    type: string
+    nullable: true
+    description: Original Overture subtype attribute; preserve source nulls and nested
+      structure.
+  class:
+    type: string
+    nullable: true
+    description: Original Overture class attribute; preserve source nulls and nested
+      structure.
+  facade_color:
+    type: string
+    nullable: true
+    description: Original Overture facade_color attribute; preserve source nulls and
+      nested structure.
+  facade_material:
+    type: string
+    nullable: true
+    description: Original Overture facade_material attribute; preserve source nulls
+      and nested structure.
+  roof_material:
+    type: 'null'
+    nullable: true
+    description: Original Overture roof_material attribute; preserve source nulls
+      and nested structure.
+  roof_shape:
+    type: string
+    nullable: true
+    description: Original Overture roof_shape attribute; preserve source nulls and
+      nested structure.
+  roof_direction:
+    type: double
+    nullable: true
+    description: Original Overture roof_direction attribute; preserve source nulls
+      and nested structure.
+  roof_orientation:
+    type: 'null'
+    nullable: true
+    description: Original Overture roof_orientation attribute; preserve source nulls
+      and nested structure.
+  roof_color:
+    type: string
+    nullable: true
+    description: Original Overture roof_color attribute; preserve source nulls and
+      nested structure.
+  roof_height:
+    type: double
+    nullable: true
+    description: Original Overture roof_height attribute; preserve source nulls and
+      nested structure.
+  geometry:
+    type: binary
+    nullable: false
+    description: Original WKB geometry, longitude/latitude degrees; retained without
+      clipping.
+  has_parts:
+    type: bool
+    nullable: true
+    description: Original Overture has_parts attribute; preserve source nulls and
+      nested structure.
+  version:
+    type: int32
+    nullable: false
+    description: Per-feature revision number; not the Overture dataset release.
+geometry:
+  column: geometry
+  encoding: WKB
+  types:
+  - Polygon
+  - MultiPolygon
+  crs: EPSG:4326
+  coordinate_order:
+  - longitude
+  - latitude
+missing_values: Preserve source nulls. No height/floor values are inferred. Missing
+  features do not establish absence.
+checks:
+- Require non-null unique IDs and valid nonempty geometry of the declared type.
+- Require schema and row count matching the reference snapshot.
+- Preserve all original attributes and nulls; do not infer release from feature version.
+- Review geographic completeness before regional comparisons.
+reference_snapshot:
+  rows: 770027
+  unique_ids: 770027
+  invalid_geometries: 0
+  invalid_confidence: 0
+  null_counts:
+    id: 0
+    names: 769126
+    sources: 0
+    level: 769827
+    height: 769846
+    min_height: 769999
+    is_underground: 0
+    num_floors: 769653
+    num_floors_underground: 770026
+    min_floor: 770027
+    subtype: 766536
+    class: 767050
+    facade_color: 770023
+    facade_material: 770025
+    roof_material: 770027
+    roof_shape: 770026
+    roof_direction: 770027
+    roof_orientation: 770027
+    roof_color: 770018
+    roof_height: 770027
+    geometry: 0
+    has_parts: 0
+    version: 0
+  bbox:
+  - -6.2403799
+  - 34.5055243
+  - -3.805457
+  - 35.9210862
+limitations:
+- Unknown Overture release and imagery/observation dates.
+- No canonical geo_id assignments in this preserved extract.
+- Buildings include model detections and mapped features, not official building counts.

@@ -1,0 +1,52 @@
+dataset_id: overture_building_footprints
+contract_version: 0.1.0
+status: draft
+publication_allowed: false
+grain: One mapped building footprint per Overture release, assigned by original footprint
+  centroid to one TTA province/prefecture.
+unique_key:
+- release
+- building_id
+columns:
+  building_id:
+    type: string
+    nullable: false
+    description: Original Overture feature ID.
+  geo_id:
+    type: string
+    nullable: false
+    description: Project province/prefecture identifier from the versioned boundary
+      reference.
+  release:
+    type: string
+    nullable: false
+    description: Pinned Overture release; not an observation date.
+  boundary_version:
+    type: string
+    nullable: false
+    description: Administrative geometry vintage used for assignment.
+  sources_json:
+    type: string
+    nullable: true
+    description: JSON representation of original feature sources; preserve missing
+      attribution as null.
+  geometry:
+    type: binary
+    nullable: false
+    description: Unclipped valid Polygon or MultiPolygon, WKB, CRS84 longitude/latitude
+      degrees; GeoParquet 1.0 metadata.
+observation_kind: Mapped footprints from mixed upstream sources, including model detections;
+  not official observations or forecasts.
+observation_period: null
+missing_values: Preserve missing source attributes as null. Zero mapped detections
+  do not establish zero buildings.
+method: overture_buildings_centroid_v1; exactly one province covers the original polygon
+  centroid; original polygon retained.
+provenance: Adjacent manifest contains source URI/release, hashes, retrieval time,
+  boundary version and audit counts. Per-feature sources remain in sources_json.
+validation:
+- Require unique non-null release/building_id keys.
+- Reject invalid, empty or non-polygonal geometries.
+- Reject ambiguous centroid assignment and duplicate selected IDs.
+- Record outside-region exclusions and counts for all eight territories.
+- Require manual coverage review before publication.

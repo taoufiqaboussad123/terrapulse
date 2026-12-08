@@ -1,0 +1,34 @@
+{
+  "method_version": "gold_kpi_v0.1.0",
+  "status": "research_candidate",
+  "publication_allowed": false,
+  "rows": 63331,
+  "kpis_defined": 126,
+  "kpis_computed": 115,
+  "inputs_sha256": {
+    "silver/hcp_website/hcp_regional/hcp_regional_consolidated.parquet": "24ce3e5f2a884c34ee3b3567be6bd6f14a6fadfe5440cfc064a76a779aa2c6f5",
+    "silver/bds_hcp_api/hcp_bds_national_gdp/hcp_bds_national_gdp_bds_hcp_api-62f81d0a1a864ff0.parquet": "65166e364098cbeb72ad21bbaab055e980494f78da31daa6070f415144853b8c",
+    "silver/bds_hcp_api/ipc/ipc_bds_hcp_api-62f81d0a1a864ff0.parquet": "787efe47030560ff5baeae5d0b66cf6314a29267cebcd0c2f0081fd3d8226f36",
+    "silver/bds_hcp_api/hcp_bds_population_projection/hcp_bds_population_projection_bds_hcp_api-62f81d0a1a864ff0.parquet": "3d7f78931e7a13572a28ae97ff5fee697da260171591c0cc5999ea9dd831c8ea",
+    "gold/climate_analytics/fact_monthly_rainfall.parquet": "749939172fe9ed7d61f7efdd14413e95f122461965e7d95170fd026746b9271f",
+    "gold/climate_analytics/dim_climate_normals_1991_2020.parquet": "750f597802509236f0b73fde7c28344395ba4cddb8dcd4ced51ce7412e5cfd3c",
+    "silver/ecmwf/era5/era5_2001_2025_candidates.parquet": "65213c78873d0d24ff67352cb1674b37e705d958a8bf3cbb025ccb3d8b71f862",
+    "silver/maadialna/loukkos_water/water_observations_candidates.parquet": "e0326aacb19f46c4ecf48766e15ffd35cad50daca98498240fd2070875412b5a",
+    "silver/bds_hcp_api/hcp_bds_cereal_area/hcp_bds_cereal_area_bds_hcp_api-62f81d0a1a864ff0.parquet": "a34fa79c46d015bfd667dd40dfea741908648827ff262288efed9a85118b6c3b",
+    "silver/bds_hcp_api/hcp_bds_cereal_production/hcp_bds_cereal_production_bds_hcp_api-62f81d0a1a864ff0.parquet": "22fd66f2be8905b81ffda6ad42f800fae79088a686b4fc6ecdf756647615d0b2",
+    "silver/nasa/modis/modis_2001_2025_quality_flagged.parquet": "ffcf179734ffff0e53dc2a8a01915315d57e3b1098fda206f34d6ae77222a16a",
+    "silver/bds_hcp_api/hcp_bds_ene_unemployment/hcp_bds_ene_unemployment_bds_hcp_api-62f81d0a1a864ff0.parquet": "4137ac7a68e6f1609a931a583c05ff84aa6b2cbbaf1d46f0a1827a50a38b2b33",
+    "silver/bds_hcp_api/hcp_bds_ene_activity/hcp_bds_ene_activity_bds_hcp_api-62f81d0a1a864ff0.parquet": "4f067de30aca0cf36df4552a78c1ee8c64f054774fdcebf76ba479b50b49af04",
+    "silver/bds_hcp_api/hcp_bds_ene_employment/hcp_bds_ene_employment_bds_hcp_api-62f81d0a1a864ff0.parquet": "7371b71a2fbb6a31a33864e9b50e59f62aeb654c7e30fecd979d7c8e4d5400e9",
+    "silver/bam_ancfcc/finance/finance_consolidated_candidates.parquet": "0b688c8cbcad1a772b7534f1a823e862ba9f5426d96b18dceb64d59decb7ab8b",
+    "silver/ompic/business_registrations/ompic_monthly_derived_candidates.parquet": "633027cf42d73c47850012be7829fd925a66e4f15e8f249ae3e6cc509d1af4f4",
+    "silver/ompic/business_registrations/ompic_ytd_candidates.parquet": "5827b5b236ae78128623fe16655c12d8c626e3c42c2f3f5216ad5210cd0654f2",
+    "silver/airport_workbook/air_traffic/air_traffic_candidates.parquet": "5c8ab7a42865d7e81101b0a3f2e13d3bb803acec5f0b79254a7c9fda241be3e0",
+    "silver/tangermed/tangermed_port/tangermed_observations_candidates.parquet": "e40ff72a2a9aad4dbfa60071d5af0b64142f5ccd4405a69fef754700775aaabc",
+    "silver/mef/public_investment/investment_projects_candidates.parquet": "5b622c7615f068511fbe2d43f0601c92359f1297d3797c20701652a2b3db1d5b",
+    "gold/nightlights_analytics/fact_monthly_nightlights.parquet": "8983985bf260cc58227aef4d8c8503573e40ad54fca0261105c73279c4941117"
+  },
+  "inputs_missing": [
+    "silver/observatoire_tourisme/tourism/tourism_observations_candidates.parquet"
+  ]
+}

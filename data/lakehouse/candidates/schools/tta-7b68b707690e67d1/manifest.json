@@ -1,0 +1,68 @@
+{
+  "version": "tta-7b68b707690e67d1",
+  "input_sha256": {
+    "data-acquisition/research/local/new/x.json": "fb9c1bfff15b358e342b14039fcbbaea9af8cf75827b3bf1e4ebbc62d7e06c02",
+    "data-acquisition/research/local/new/data/interim/tta_schools_facilities.csv": "742f9724c582a45c411d2a4b5d9a85b1f8de608d20c19a0c09085f31a36e272e",
+    "data-acquisition/research/local/new/etablissements-scolaires-publics-par-province-maroc-2026.csv": "2b2a4d267170baaf5354bedd89c8e946109b72d5567ad7ac176d961069accacd",
+    "data/contracts-new/school_facilities.yaml": "02e66282d14194ec4e39f00ccebeb3aa6459fd7613b35fe1e451772bafefa1eb",
+    "data/contracts-new/public_school_counts.yaml": "911dc8a88527e56fadb9c67d081127d7e4a52fa4aea3908c2c2203fc6b5d3c5e",
+    "data/sql/views/education/school_facilities.sql": "1fb44347201b9085712b430ff3d60f8772465f723a8b70e58e29889af0994a00",
+    "data/sql/views/education/public_school_counts.sql": "5cbe059ea3c9065d0560d0a10506c8dacdee8594c85fed292e465da02e268a48",
+    "data-acquisition/research/shared/schools/build.py": "41ebf7572b18656fca1ad04fa337932c93fb44ba68706ee27c3882be14330ec3"
+  },
+  "output_sha256": {
+    "school_facilities.geoparquet": "18380da000baa563b141fa83e818b127a1a96f4213ebef61157dbf357f1d7d82",
+    "public_school_counts.parquet": "0f722faa16d32f4229b46c557fc106dce638750afb757b3e6d0f09338f410454"
+  },
+  "provenance": {
+    "school_facilities": {
+      "coverage": "Tanger\u2013T\u00e9touan\u2013Al Hoce\u00efma",
+      "publisher": "OpenStreetMap contributors",
+      "license": "ODbL",
+      "source": "x.json",
+      "layer": "elements",
+      "regional_selection": "data/interim/tta_schools_facilities.csv",
+      "snapshot_utc": "2026-11-30T23:27:36Z",
+      "selection": "All education objects in the regional interim extract, including building-only school tags."
+    },
+    "public_school_counts": {
+      "coverage": "Tanger\u2013T\u00e9touan\u2013Al Hoce\u00efma",
+      "publisher": "Morocco Ministry of National Education, Preschool and Sports (attributed in CSV)",
+      "source": "etablissements-scolaires-publics-par-province-maroc-2026.csv",
+      "source_region_code": "01.",
+      "reference_year": 2026,
+      "release_date": null,
+      "units": "public school establishments",
+      "source_columns": {
+        "total": "total",
+        "primary": "primaire",
+        "lower_secondary": "collegial",
+        "upper_secondary": "qualifiant"
+      }
+    }
+  },
+  "validation": {
+    "school_facilities": {
+      "rows": 1575,
+      "duckdb_view": "education.school_facilities",
+      "by_classification": {
+        "facility_tag": 1498,
+        "school_building": 77
+      },
+      "by_facility_type": {
+        "school": 1533,
+        "kindergarten": 5,
+        "college": 19,
+        "university": 18
+      },
+      "missing_geometry": 0
+    },
+    "public_school_counts": {
+      "rows": 32,
+      "duckdb_view": "education.public_school_counts",
+      "provinces_or_prefectures": 8,
+      "totals_checked": 8,
+      "missing_counts": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+period,sha256,source_page,geo_code,reason
+2023-08,33ce7b2ef3c63fa7939127dae3f9ed5b22f781ce1818fe325edefb61ed8ce315,6,,Aggregation not confirmed
+2023-08,33ce7b2ef3c63fa7939127dae3f9ed5b22f781ce1818fe325edefb61ed8ce315,7,,Two-year table header not confirmed
+2023-07,7fa12e1301330029e315afda742d1628f75478bcfc4198297f38bb8fcdfea78f,6,,Two-year table header not confirmed
+2023-07,7fa12e1301330029e315afda742d1628f75478bcfc4198297f38bb8fcdfea78f,7,,Two-year table header not confirmed
+2025-07,b8102c3658c60aa5cc7ccd53d5e512a3d4ff7b74f73cb36fd475e969c113ab32,6,TANGER,"Invalid integer: 201,276"
+2025-07,b8102c3658c60aa5cc7ccd53d5e512a3d4ff7b74f73cb36fd475e969c113ab32,7,TANGER,"Invalid integer: 860,351"
+2023-06,61ba6676ee37dd7b939195cee5bd9ecd7cb300d9614567a2544c6ef44e4b5eec,6,,Aggregation not confirmed
+2023-06,61ba6676ee37dd7b939195cee5bd9ecd7cb300d9614567a2544c6ef44e4b5eec,7,,Aggregation not confirmed
+2024-06,49a3f8d90c9f944a6918e0bd85e96ac906a49dd3bbcecbde46e7c251d762b2fa,7,MDIQ_FNIDEQ,Annual variation mismatch
+2023-05,15a0eadf65a8a5a45c6eced0d5826674943463f7cfff74492ad9b018185b3d66,6,,Aggregation not confirmed
+2024-11,69886c71a5d0a7ac9a70d6712c894bbce43f3fe0fabe91c94dcfa3ef02831bca,7,TANGER,Invalid integer: 1 639011

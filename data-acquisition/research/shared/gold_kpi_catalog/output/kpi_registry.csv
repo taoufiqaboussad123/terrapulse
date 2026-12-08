@@ -1,0 +1,127 @@
+kpi_id,domain,kpi_name,unit,frequency,observation_type,input_status,sources,rows,geographies,period_min,period_max,status
+ECO_GDP_NOMINAL,economie,PIB regional aux prix courants,MDH,annual,official,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_GDP_REAL_GROWTH,economie,Croissance reelle du PIB regional,%,annual,official,candidate_inputs_pending_homologation,hcp_regional,24,12.0,2023,2024,computed
+ECO_GDP_NOMINAL_GROWTH,economie,Croissance nominale du PIB (meme millesime),%,annual,derived,candidate_inputs_pending_homologation,hcp_regional,48,12.0,2018,2024,computed
+ECO_GROWTH_GAP_NAT,economie,Ecart de croissance reelle region - Maroc,pp,annual,derived,candidate_inputs_pending_homologation,hcp_regional;hcp_bds_national_gdp,24,12.0,2023,2024,computed
+ECO_GDP_NAT_SHARE,economie,Part de la region dans le PIB national,%,annual,official,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_GDP_PER_CAPITA,economie,PIB par habitant,DH/hab,annual,official,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_GDP_PC_REL,economie,PIB par habitant relatif (Maroc = 100),indice,annual,derived,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_SECTOR_SHARE_GDP,economie,Structure sectorielle du PIB,%,annual,derived,candidate_inputs_pending_homologation,hcp_regional,384,12.0,2017,2024,computed
+ECO_LOCATION_QUOTIENT,economie,Quotient de localisation sectoriel,ratio,annual,derived,candidate_inputs_pending_homologation,hcp_regional,288,12.0,2017,2024,computed
+ECO_SECTOR_HHI,economie,Concentration sectorielle (Herfindahl),0-1,annual,derived,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_KRUGMAN_INDEX,economie,Indice de specialisation de Krugman,0-2,annual,derived,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_SHIFT_SHARE,economie,Decomposition shift-share de la valeur ajoutee,MDH,annual,derived,candidate_inputs_pending_homologation,hcp_regional,144,12.0,2018,2024,computed
+ECO_SIGMA_CONVERGENCE,economie,Sigma-convergence du PIB/hab entre regions,CV,annual,derived,candidate_inputs_pending_homologation,hcp_regional,8,1.0,2017,2024,computed
+ECO_ACCOUNTING_GAP,economie,Ecart comptable PIB - (VA + impots nets),MDH,annual,quality_check,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_VINTAGE_REVISION,economie,Revision entre millesimes,%,annual,quality_check,candidate_inputs_pending_homologation,hcp_regional,24,12.0,2021,2021,computed
+ECO_NAT_GDP_GROWTH_YOY,economie,Croissance du PIB national en volume (glissement annuel),%,quarterly,derived,approved_silver_inputs,hcp_bds_national_gdp,46,1.0,2015Q1,2026Q2,computed
+ECO_NAT_GDP_GROWTH_QOQ,economie,"Croissance du PIB national en volume (t/t-1, CVS)",%,quarterly,derived,approved_silver_inputs,hcp_bds_national_gdp,49,1.0,2014Q2,2026Q2,computed
+ECO_NAT_DEMAND_SHARE,consommation,Poids des composantes de la demande dans le PIB national,%,quarterly,derived,approved_silver_inputs,hcp_bds_national_gdp,300,1.0,2014Q1,2026Q2,computed
+ECO_HH_CONSUMPTION,consommation,Depenses de consommation finale des menages (DCFM),MDH,annual,official,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_CONS_PER_CAPITA,consommation,DCFM par habitant,DH/hab,annual,official,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_CONS_PC_REL,consommation,DCFM par habitant relative (Maroc = 100),indice,annual,derived,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+ECO_CONS_TO_GDP,consommation,Ratio DCFM / PIB (propension moyenne apparente),%,annual,derived,candidate_inputs_pending_homologation,hcp_regional,96,12.0,2017,2024,computed
+PRX_CPI_INDEX,prix,Indice des prix a la consommation (base 2017),indice,monthly,official,approved_silver_inputs,ipc,452,4.0,2017-01,2026-05,computed
+PRX_INFLATION_YOY,prix,Inflation en glissement annuel (general et 12 divisions),%,monthly,derived,approved_silver_inputs,ipc,5252,4.0,2018-01,2026-05,computed
+PRX_INFLATION_MOM,prix,Variation mensuelle de l'IPC,%,monthly,derived,approved_silver_inputs,ipc,448,4.0,2017-02,2026-05,computed
+PRX_INFLATION_AVG12,prix,Inflation en moyenne annuelle glissante,%,monthly,derived,approved_silver_inputs,ipc,360,4.0,2018-12,2026-05,computed
+PRX_INFLATION_GAP_NAT,prix,Ecart d'inflation ville - Maroc,pp,monthly,derived,approved_silver_inputs,ipc,606,3.0,2018-01,2026-05,computed
+PRX_CORE_MEDIAN_PROXY,prix,Inflation mediane des divisions (proxy sous-jacent),%,monthly,estimate,approved_silver_inputs,ipc,404,4.0,2018-01,2026-05,computed
+PRX_INFLATION_VOL12,prix,Volatilite de l'inflation mensuelle (12 mois),pp,monthly,derived,approved_silver_inputs,ipc,404,4.0,2018-01,2026-05,computed
+PRX_FOOD_RELATIVE_PRICE,prix,Prix relatif de l'alimentation,indice,monthly,derived,approved_silver_inputs,ipc,452,4.0,2017-01,2026-05,computed
+PRX_CITY_DISPERSION,prix,Dispersion de l'inflation entre les 3 villes,pp,monthly,derived,approved_silver_inputs,ipc,101,1.0,2018-01,2026-05,computed
+DEM_POPULATION,population,Population projetee,habitants,annual,official_projection,approved_silver_inputs,hcp_bds_population_projection,459,9.0,2014,2030,computed
+DEM_URBANISATION_RATE,population,Taux d'urbanisation,%,annual,derived,approved_silver_inputs,hcp_bds_population_projection,153,9.0,2014,2030,computed
+DEM_POP_GROWTH,population,Croissance demographique annuelle,%,annual,derived,approved_silver_inputs,hcp_bds_population_projection,144,9.0,2015,2030,computed
+DEM_POP_CAGR_5Y,population,Taux d'accroissement annuel moyen sur 5 ans,%,annual,derived,approved_silver_inputs,hcp_bds_population_projection,108,9.0,2019,2030,computed
+DEM_SHARE_OF_REGION,population,Poids demographique dans la region,%,annual,derived,approved_silver_inputs,hcp_bds_population_projection,136,8.0,2014,2030,computed
+DEM_SHARE_OF_NATION,population,Poids demographique de la region dans le Maroc,%,annual,derived,approved_silver_inputs,hcp_bds_population_projection,17,1.0,2014,2030,computed
+EMP_UNEMPLOYMENT_RATE,emploi,Taux de chomage (ENE),%,annual,official,approved_silver_inputs,hcp_bds_ene_unemployment,146,7.0,2017,2025,computed
+EMP_ACTIVITY_RATE,emploi,Taux d'activite (ENE),%,annual,official,approved_silver_inputs,hcp_bds_ene_activity,207,8.0,2017,2025,computed
+EMP_EMPLOYMENT_RATE,emploi,Taux d'emploi (ENE),%,annual,official,approved_silver_inputs,hcp_bds_ene_employment,207,8.0,2017,2025,computed
+EMP_UNEMP_GAP_MEDIAN,emploi,Ecart de chomage a la mediane des provinces du Maroc,pp,annual,derived,approved_silver_inputs,hcp_bds_ene_unemployment,63,7.0,2017,2025,computed
+EMP_UNEMP_CHANGE_PP,emploi,Variation annuelle du taux de chomage,pp,annual,derived,approved_silver_inputs,hcp_bds_ene_unemployment,122,7.0,2018,2025,computed
+EMP_URBAN_RURAL_GAP,emploi,Ecart de chomage urbain - rural,pp,annual,derived,approved_silver_inputs,hcp_bds_ene_unemployment,22,4.0,2017,2025,computed
+EMP_RATE_COHERENCE_GAP,emploi,Controle de coherence emploi = activite x (1 - chomage),pp,annual,quality_check,approved_silver_inputs,hcp_bds_ene_*,146,7.0,2017,2025,computed
+EMP_UNEMP_TTA_PROXY,emploi,Taux de chomage regional reconstitue (proxy),%,annual,estimate,approved_silver_inputs,hcp_bds_ene_*;hcp_bds_population_projection,9,1.0,2017,2025,computed
+AGR_CEREAL_AREA,agriculture,Superficie cerealiere,1000 ha,campaign,official,approved_silver_inputs,hcp_bds_cereal_area,413,9.0,2014-2015,2023-2024,computed
+AGR_CEREAL_PRODUCTION,agriculture,Production cerealiere,1000 qx,campaign,official,approved_silver_inputs,hcp_bds_cereal_production,413,9.0,2014-2015,2023-2024,computed
+AGR_CEREAL_YIELD,agriculture,Rendement cerealier,qx/ha,campaign,derived,approved_silver_inputs,hcp_bds_cereal_area;hcp_bds_cereal_production,377,9.0,2014-2015,2023-2024,computed
+AGR_YIELD_GAP_5Y,agriculture,Ecart du rendement a la moyenne des 5 campagnes precedentes,%,campaign,derived,approved_silver_inputs,hcp_bds_cereal_*,55,9.0,2017-2018,2023-2024,computed
+AGR_PRODUCTION_GROWTH,agriculture,Variation de la production cerealiere,%,campaign,derived,approved_silver_inputs,hcp_bds_cereal_production,73,9.0,2015-2016,2023-2024,computed
+AGR_SHARE_OF_REGION,agriculture,Part de la province dans la production regionale,%,campaign,derived,approved_silver_inputs,hcp_bds_cereal_production,73,8.0,2014-2015,2023-2024,computed
+AGR_SHARE_OF_NATION,agriculture,Part de la region dans la production nationale,%,campaign,derived,approved_silver_inputs,hcp_bds_cereal_production,10,1.0,2014-2015,2023-2024,computed
+AGR_CEREAL_MIX_HHI,agriculture,Concentration de l'assolement cerealier,0-1,campaign,derived,approved_silver_inputs,hcp_bds_cereal_area,83,9.0,2014-2015,2023-2024,computed
+AGR_YIELD_INSTABILITY,agriculture,Instabilite du rendement (CV et Cuddy-Della Valle),%,window,derived,approved_silver_inputs,hcp_bds_cereal_*,16,8.0,2014/2024,2016/2024,computed
+AGR_NDVI,agriculture,NDVI moyen (pixels valides),indice,monthly,derived,candidate_inputs_pending_homologation,modis,2355,8.0,2001-01,2025-12,computed
+AGR_NDVI_ANOMALY_Z,agriculture,Anomalie standardisee du NDVI,z-score,monthly,derived,candidate_inputs_pending_homologation,modis,2355,8.0,2001-01,2025-12,computed
+AGR_VCI,agriculture,Vegetation Condition Index,0-100,monthly,derived,candidate_inputs_pending_homologation,modis,2355,8.0,2001-01,2025-12,computed
+CLI_RAINFALL_MM,climat_eau,Pluviometrie mensuelle,mm,monthly,derived,approved_silver_inputs,fact_monthly_rainfall,3360,8.0,1991-01,2025-12,computed
+CLI_RAIN_ANOMALY_PCT,climat_eau,Ecart de pluie a la normale 1991-2020,%,monthly,derived,approved_silver_inputs,fact_monthly_rainfall;dim_climate_normals_1991_2020,2835,8.0,1991-01,2025-12,computed
+CLI_SPI_3,climat_eau,Indice standardise de precipitation 3 mois,z-score,monthly,derived,approved_silver_inputs,fact_monthly_rainfall,3344,8.0,1991-03,2025-12,computed
+CLI_SPI_12,climat_eau,Indice standardise de precipitation 12 mois,z-score,monthly,derived,approved_silver_inputs,fact_monthly_rainfall,3272,8.0,1991-12,2025-12,computed
+CLI_SEASON_RAIN_CUM_PCT,climat_eau,Cumul pluviometrique de campagne vs normale,%,monthly,derived,approved_silver_inputs,fact_monthly_rainfall;dim_climate_normals_1991_2020,3296,8.0,1991-09,2025-12,computed
+CLI_TEMP_ANOMALY_C,climat_eau,Anomalie de temperature moyenne (ref. 2001-2020),degC,monthly,derived,candidate_inputs_pending_homologation,era5,2400,8.0,2001-01,2025-12,computed
+CLI_SOIL_MOISTURE_Z,climat_eau,Anomalie standardisee d'humidite du sol 7-28 cm,z-score,monthly,derived,candidate_inputs_pending_homologation,era5,2400,8.0,2001-01,2025-12,computed
+EAU_RESERVOIR_STOCK,climat_eau,Reserve des barrages du bassin,Mm3,daily,official_ocr,candidate_inputs_pending_homologation,loukkos_water,19,1.0,2026-10-29,2026-11-23,computed
+EAU_FILL_RATE,climat_eau,Taux de remplissage des barrages,%,daily,derived,candidate_inputs_pending_homologation,loukkos_water,19,1.0,2026-10-29,2026-11-23,computed
+EAU_FILL_YOY_PP,climat_eau,Ecart du taux de remplissage a la meme date N-1,pp,daily,derived,candidate_inputs_pending_homologation,loukkos_water,18,1.0,2026-10-30,2026-11-23,computed
+EAU_STOCK_DAILY_CHANGE,climat_eau,Variation journaliere moyenne de la reserve,Mm3/jour,daily,derived,candidate_inputs_pending_homologation,loukkos_water,18,1.0,2026-10-30,2026-11-23,computed
+FIN_DEPOSITS,finance,Encours des depots bancaires,MDH,monthly,official,candidate_inputs_pending_homologation,bam_banking,2682,21.0,2014-01,2026-06,computed
+FIN_CREDITS,finance,Encours des credits bancaires,MDH,monthly,official,candidate_inputs_pending_homologation,bam_banking,2682,21.0,2014-01,2026-06,computed
+FIN_DEPOSITS_YOY,finance,Croissance annuelle des depots,%,monthly,derived,candidate_inputs_pending_homologation,bam_banking,2186,21.0,2015-01,2026-06,computed
+FIN_CREDITS_YOY,finance,Croissance annuelle des credits,%,monthly,derived,candidate_inputs_pending_homologation,bam_banking,2186,21.0,2015-01,2026-06,computed
+FIN_DEPOSITS_REAL_YOY,finance,Croissance reelle des depots (deflatee par l'IPC),%,monthly,derived,candidate_inputs_pending_homologation,bam_banking;ipc,284,4.0,2020-07,2026-05,computed
+FIN_LOAN_TO_DEPOSIT,finance,Ratio credits / depots,%,monthly,derived,candidate_inputs_pending_homologation,bam_banking,2682,21.0,2014-01,2026-06,computed
+FIN_BRANCHES,finance,Nombre de guichets bancaires,nombre,monthly,official,candidate_inputs_pending_homologation,bam_banking,2682,21.0,2014-01,2026-06,computed
+FIN_DEPOSITS_PER_BRANCH,finance,Depots par guichet,MDH/guichet,monthly,derived,candidate_inputs_pending_homologation,bam_banking,2682,21.0,2014-01,2026-06,computed
+FIN_NAT_DEPOSIT_SHARE,finance,Part nationale des depots,%,monthly,official,candidate_inputs_pending_homologation,bam_banking,512,4.0,2014-01,2026-06,computed
+FIN_NAT_CREDIT_SHARE,finance,Part nationale des credits,%,monthly,official,candidate_inputs_pending_homologation,bam_banking,512,4.0,2014-01,2026-06,computed
+FIN_DEPOSIT_CONCENTRATION_HHI,finance,Concentration spatiale des depots (Herfindahl),0-1,monthly,derived,candidate_inputs_pending_homologation,bam_banking,128,1.0,2014-01,2026-06,computed
+FIN_DEPOSITS_PER_CAPITA,finance,Depots par habitant (perimetre bancaire TTA),DH/hab,annual,estimate,candidate_inputs_pending_homologation,bam_banking;hcp_bds_population_projection,9,1.0,2014,2025,computed
+FIN_BRANCH_DENSITY,finance,Densite bancaire (guichets pour 10 000 hab.),pour 10 000,annual,estimate,candidate_inputs_pending_homologation,bam_banking;hcp_bds_population_projection,9,1.0,2014,2025,computed
+IMMO_PRICE_QOQ,immobilier,Variation trimestrielle des prix immobiliers (IPAI),%,quarterly,official,candidate_inputs_pending_homologation,ipai_property,152,1.0,2016Q3,2026Q3,computed
+IMMO_PRICE_4Q_COMPOUND,immobilier,Variation des prix composee sur 4 trimestres,%,quarterly,derived,candidate_inputs_pending_homologation,ipai_property,65,1.0,2022Q1,2026Q3,computed
+IMMO_TRANSACTIONS_QOQ,immobilier,Variation trimestrielle des transactions,%,quarterly,official,candidate_inputs_pending_homologation,ipai_property,149,1.0,2016Q3,2026Q3,computed
+ENT_CREATIONS_MONTHLY,entreprises,Creations d'entreprises mensuelles,nombre,monthly,derived,candidate_inputs_pending_homologation,ompic_monthly,81,1.0,2024-06,2026-08,computed
+ENT_CREATIONS_YOY,entreprises,Glissement annuel des creations mensuelles,%,monthly,derived,candidate_inputs_pending_homologation,ompic_monthly,45,1.0,2025-06,2026-08,computed
+ENT_CREATIONS_MA3,entreprises,"Creations, moyenne mobile 3 mois",nombre,monthly,derived,candidate_inputs_pending_homologation,ompic_monthly,75,1.0,2024-08,2026-08,computed
+ENT_LEGAL_ENTITY_SHARE,entreprises,Part des personnes morales dans les creations,%,monthly,derived,candidate_inputs_pending_homologation,ompic_monthly,27,1.0,2024-06,2026-08,computed
+ENT_CREATION_RATE_10K,entreprises,Creations sur 12 mois pour 10 000 habitants,pour 10 000,monthly,estimate,candidate_inputs_pending_homologation,ompic_monthly;hcp_bds_population_projection,16,1.0,2025-05,2026-08,computed
+ENT_CREATIONS_YTD,entreprises,Creations cumulees depuis janvier,nombre,ytd,official,candidate_inputs_pending_homologation,ompic_ytd,90,1.0,2023-11,2026-08,computed
+ENT_CREATIONS_YTD_YOY,entreprises,Variation du cumul annuel vs meme mois N-1,%,ytd,derived,candidate_inputs_pending_homologation,ompic_ytd,54,1.0,2024-11,2026-08,computed
+AIR_PASSENGERS,transport_logistique,Passagers aeriens,nombre,monthly/ytd,official,candidate_inputs_pending_homologation,air_traffic,36,3.0,2025-01/2025-10,2026-10,computed
+AIR_PASSENGERS_YOY,transport_logistique,Variation annuelle des passagers (publiee),%,monthly/ytd,official,candidate_inputs_pending_homologation,air_traffic,18,3.0,2026-01/2026-10,2026-10,computed
+AIR_MOVEMENTS,transport_logistique,Mouvements d'avions,nombre,monthly/ytd,official,candidate_inputs_pending_homologation,air_traffic,12,3.0,2025-01/2025-10,2026-10,computed
+AIR_FREIGHT,transport_logistique,Fret aerien,tonnes,monthly/ytd,official,candidate_inputs_pending_homologation,air_traffic,12,3.0,2025-01/2025-10,2026-10,computed
+AIR_INTERNATIONAL_SHARE,transport_logistique,Part du trafic international,%,monthly/ytd,derived,candidate_inputs_pending_homologation,air_traffic,12,3.0,2025-01/2025-10,2026-10,computed
+AIR_PAX_PER_MOVEMENT,transport_logistique,Emport moyen (passagers par mouvement),pax/mvt,monthly/ytd,derived,candidate_inputs_pending_homologation,air_traffic,12,3.0,2025-01/2025-10,2026-10,computed
+AIR_EUROPE_MARKET_SHARE,transport_logistique,Part de l'Europe dans l'international,%,monthly/ytd,derived,candidate_inputs_pending_homologation,air_traffic,4,1.0,2025-01/2025-10,2026-10,computed
+AIR_ROUTE_CONCENTRATION,transport_logistique,Concentration des routes (part des premieres lignes),%,monthly,derived,candidate_inputs_pending_homologation,air_traffic,1,1.0,2026-10,2026-10,computed
+PORT_ACTIVITY,transport_logistique,Activite du complexe Tanger Med (par indicateur),unite native,annual,official,candidate_inputs_pending_homologation,tangermed_port,41,2.0,2022,2025,computed
+PORT_ACTIVITY_CAGR,transport_logistique,Croissance annuelle moyenne de l'activite portuaire,%,window,derived,candidate_inputs_pending_homologation,tangermed_port,24,2.0,2022/2024,2024/2025,computed
+PORT_TEU_PER_CALL,transport_logistique,EVP par escale,EVP/escale,annual,derived,candidate_inputs_pending_homologation,tangermed_port,3,1.0,2022,2025,computed
+PORT_INVESTMENT_RATE,transport_logistique,Taux d'investissement de TMPA (investissement / CA),%,annual,derived,candidate_inputs_pending_homologation,tangermed_port,1,1.0,2025,2025,computed
+PORT_DEBT_TO_REVENUE,transport_logistique,Dette financiere / chiffre d'affaires (TMPA),ratio,annual,derived,candidate_inputs_pending_homologation,tangermed_port,1,1.0,2025,2025,computed
+INV_PORTFOLIO_COST,investissement_public,Cout total du portefeuille de projets recenses,MDH,budget_vintage,derived,candidate_inputs_pending_homologation,public_investment,1,1.0,2027,2027,computed
+INV_SECTOR_SHARE,investissement_public,Repartition sectorielle du portefeuille,%,budget_vintage,derived,candidate_inputs_pending_homologation,public_investment,9,1.0,2027,2027,computed
+INV_SECTOR_HHI,investissement_public,Concentration sectorielle du portefeuille,0-1,budget_vintage,derived,candidate_inputs_pending_homologation,public_investment,1,1.0,2027,2027,computed
+INV_PROJECT_CONCENTRATION,investissement_public,Poids des 3 plus grands projets,%,budget_vintage,derived,candidate_inputs_pending_homologation,public_investment,1,1.0,2027,2027,computed
+INV_PROGRAMMED_CREDITS,investissement_public,Credits de paiement programmes,MDH,budget_vintage,derived,candidate_inputs_pending_homologation,public_investment,4,1.0,2027,2027,computed
+INV_EXECUTION_RATE,investissement_public,Taux d'execution moyen pondere par le cout,%,budget_vintage,derived,candidate_inputs_pending_homologation,public_investment,2,1.0,2027,2027,computed
+INV_EXECUTION_GAP,investissement_public,Ecart execution physique - financiere,pp,budget_vintage,derived,candidate_inputs_pending_homologation,public_investment,1,1.0,2027,2027,computed
+INV_COST_PER_CAPITA,investissement_public,Cout du portefeuille par habitant,DH/hab,budget_vintage,estimate,candidate_inputs_pending_homologation,public_investment;hcp_bds_population_projection,1,1.0,2027,2027,computed
+ACT_NTL_RADIANCE,activite_industrie,Radiance nocturne moyenne (mois qualifies),nW/cm2/sr,monthly,derived,approved_silver_inputs,fact_monthly_nightlights,669,8.0,2012-02,2025-11,computed
+ACT_NTL_INDEX_2019,activite_industrie,Indice de luminosite nocturne (2019 = 100),indice,annual,derived,approved_silver_inputs,fact_monthly_nightlights,58,6.0,2012,2025,computed
+ACT_NTL_GROWTH,activite_industrie,Croissance annuelle de la luminosite nocturne,%,annual,derived,approved_silver_inputs,fact_monthly_nightlights,45,7.0,2013,2025,computed
+TOU_NIGHTS,tourisme,Nuitees dans les EHTC,nombre,monthly,official,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_ARRIVALS,tourisme,Arrivees dans les EHTC,nombre,monthly,official,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_BORDER_ARRIVALS,tourisme,Arrivees aux postes frontieres,nombre,monthly,official,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_OCCUPANCY_RATE,tourisme,Taux d'occupation des chambres,%,monthly,official,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_AVERAGE_STAY,tourisme,Duree moyenne de sejour publiee,nuits,monthly,official,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_NIGHTS_YOY,tourisme,Glissement annuel des nuitees,%,monthly,derived,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_BORDER_ARRIVALS_YOY,tourisme,Glissement annuel des arrivees aux frontieres,%,monthly,derived,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_RECOVERY_VS_2019,tourisme,Indice de recuperation vs meme mois 2019,indice,monthly,derived,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_NIGHTS_NAT_SHARE,tourisme,Part de la destination dans les nuitees nationales,%,monthly,derived,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_SEASONALITY_GINI,tourisme,Saisonnalite des nuitees (Gini mensuel),0-1,annual,derived,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing
+TOU_STAY_DERIVED,tourisme,Duree de sejour derivee (nuitees / arrivees),nuits,monthly,derived,awaiting_silver_input,tourism_observations,0,,,,not_computed_input_missing

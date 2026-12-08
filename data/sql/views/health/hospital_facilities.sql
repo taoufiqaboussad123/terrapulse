@@ -1,0 +1,36 @@
+CREATE SCHEMA IF NOT EXISTS health;
+
+CREATE OR REPLACE VIEW health.hospital_facilities AS
+SELECT
+    source_dataset,
+    source_release_id,
+    source_facility_id,
+    source_row_ref,
+    observation_period,
+    source_category,
+    coordinate_method,
+    geo_match_method,
+    facility_name,
+    name_fr,
+    name_ar,
+    source_category_code,
+    source_network,
+    source_region,
+    source_province,
+    source_delegation,
+    source_commune,
+    source_health_district,
+    source_region_code,
+    source_province_code,
+    source_commune_code,
+    source_health_district_code,
+    source_city,
+    source_street,
+    candidate_province_code,
+    geo_id,
+    geography_vintage,
+    supplemental_source_ref,
+    longitude,
+    latitude,
+    geometry
+FROM release_input.hospital_facilities;

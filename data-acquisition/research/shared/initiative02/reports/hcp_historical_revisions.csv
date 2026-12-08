@@ -1,0 +1,58 @@
+region_key,indicator,year,unit,vintages,distinct_values,min_value,max_value,value_range
+beni mellal,gdp_national_share,2021,%,2,2,5.7,5.9,0.20000000000000018
+beni mellal,gdp_nominal,2021,MDH,2,2,72353.0,74853.0,2500.0
+beni mellal,gdp_per_capita,2021,DH/person,2,2,27530.0,28481.0,951.0
+beni mellal,va_secondary,2021,MDH,2,2,19611.0,22106.0,2495.0
+beni mellal,va_tertiary,2021,MDH,2,2,31967.0,31972.0,5.0
+casablanca,gdp_national_share,2021,%,2,2,32.3,32.4,0.10000000000000142
+casablanca,gdp_nominal,2021,MDH,2,2,412252.0,413252.0,1000.0
+casablanca,gdp_per_capita,2021,DH/person,2,2,54948.0,55081.0,133.0
+casablanca,va_secondary,2021,MDH,2,2,154046.0,155434.0,1388.0
+casablanca,va_tertiary,2021,MDH,2,2,186820.0,187209.0,389.0
+dakhla,gdp_nominal,2021,MDH,2,2,15613.0,15617.0,4.0
+dakhla,gdp_per_capita,2021,DH/person,2,2,84069.0,84090.0,21.0
+dakhla,va_primary,2021,MDH,2,2,2922.0,2923.0,1.0
+dakhla,va_secondary,2021,MDH,2,2,1429.0,1435.0,6.0
+dakhla,va_tertiary,2021,MDH,2,2,10183.0,10184.0,1.0
+draa,gdp_national_share,2021,%,2,2,2.8,3.0,0.20000000000000018
+draa,gdp_nominal,2021,MDH,2,2,36114.0,37819.0,1705.0
+draa,gdp_per_capita,2021,DH/person,2,2,21202.0,22203.0,1001.0
+draa,va_secondary,2021,MDH,2,2,4817.0,6525.0,1708.0
+draa,va_tertiary,2021,MDH,2,2,19722.0,19724.0,2.0
+fes,gdp_nominal,2021,MDH,2,2,104353.0,104430.0,77.0
+fes,gdp_per_capita,2021,DH/person,2,2,23536.0,23554.0,18.0
+fes,va_secondary,2021,MDH,2,2,13432.0,13534.0,102.0
+fes,va_tertiary,2021,MDH,2,2,56305.0,56330.0,25.0
+guelmim,gdp_nominal,2021,MDH,2,2,19285.0,19290.0,5.0
+guelmim,gdp_per_capita,2021,DH/person,2,2,43010.0,43021.0,11.0
+guelmim,va_primary,2021,MDH,2,2,1430.0,1431.0,1.0
+guelmim,va_secondary,2021,MDH,2,2,2414.0,2420.0,6.0
+guelmim,va_tertiary,2021,MDH,2,2,14113.0,14114.0,1.0
+laayoune,gdp_nominal,2021,MDH,2,2,26543.0,26909.0,366.0
+laayoune,gdp_per_capita,2021,DH/person,2,2,65339.0,66241.0,902.0
+laayoune,va_primary,2021,MDH,2,2,1948.0,1949.0,1.0
+laayoune,va_secondary,2021,MDH,2,2,8793.0,9152.0,359.0
+laayoune,va_tertiary,2021,MDH,2,2,13073.0,13079.0,6.0
+marrakech,gdp_nominal,2021,MDH,2,2,100803.0,101000.0,197.0
+marrakech,gdp_per_capita,2021,DH/person,2,2,20930.0,20971.0,41.0
+marrakech,va_secondary,2021,MDH,2,2,16871.0,17045.0,174.0
+marrakech,va_tertiary,2021,MDH,2,2,58410.0,58432.0,22.0
+oriental,gdp_nominal,2021,MDH,2,2,66963.0,67640.0,677.0
+oriental,gdp_per_capita,2021,DH/person,2,2,27009.0,27282.0,273.0
+oriental,va_secondary,2021,MDH,2,2,15637.0,16324.0,687.0
+oriental,va_tertiary,2021,MDH,2,2,35284.0,35294.0,10.0
+rabat,gdp_nominal,2021,MDH,2,2,202508.0,202693.0,185.0
+rabat,gdp_per_capita,2021,DH/person,2,2,41196.0,41234.0,38.0
+rabat,va_secondary,2021,MDH,2,2,31002.0,31284.0,282.0
+rabat,va_tertiary,2021,MDH,2,2,129519.0,129617.0,98.0
+souss,gdp_national_share,2021,%,2,2,6.2,6.3,0.09999999999999964
+souss,gdp_nominal,2021,MDH,2,2,79382.0,80234.0,852.0
+souss,gdp_per_capita,2021,DH/person,2,2,27033.0,27324.0,291.0
+souss,va_primary,2021,MDH,2,2,14583.0,14585.0,2.0
+souss,va_secondary,2021,MDH,2,2,13193.0,14069.0,876.0
+souss,va_tertiary,2021,MDH,2,2,44141.0,44164.0,23.0
+tanger,gdp_nominal,2021,MDH,2,2,134049.0,134443.0,394.0
+tanger,gdp_per_capita,2021,DH/person,2,2,34751.0,34853.0,102.0
+tanger,va_primary,2021,MDH,2,2,14967.0,14968.0,1.0
+tanger,va_secondary,2021,MDH,2,2,44603.0,45018.0,415.0
+tanger,va_tertiary,2021,MDH,2,2,60124.0,60145.0,21.0

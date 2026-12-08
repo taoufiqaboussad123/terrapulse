@@ -1,0 +1,44 @@
+[
+  {
+    "publisher": "bam",
+    "family": "bam_localities",
+    "source_url": "https://www.bkam.ma/Statistiques/Statistiques-sur-le-secteur-bancaire/Repartition-regionale/Ventilation-par-localites-des-guichets-des-depots-et-des-credits-par-decaissement-des-banques",
+    "sha256": "40a789b65293c246c1832ab2bcb930399c0a773193fd5d46eb2cb67bdcfd05fd",
+    "file": "raw\\complementary_history\\bam\\pages\\40a789b65293c246c1832ab2bcb930399c0a773193fd5d46eb2cb67bdcfd05fd\\source.html"
+  },
+  {
+    "publisher": "bam",
+    "family": "bam_banking_areas",
+    "source_url": "https://www.bkam.ma/Statistiques/Statistiques-sur-le-secteur-bancaire/Repartition-regionale/Repartition-des-guichets-des-depots-et-des-credits-par-decaissement-des-banques-par-rayons-d-action-des-agences-de-bam",
+    "sha256": "594a704e06df320ff5c95b494272d9787ffebf6e5c74419e61263f15f48f4790",
+    "file": "raw\\complementary_history\\bam\\pages\\594a704e06df320ff5c95b494272d9787ffebf6e5c74419e61263f15f48f4790\\source.html"
+  },
+  {
+    "publisher": "ompic",
+    "family": "ompic_monthly",
+    "source_url": "https://www.ompic.ma/fr/ompic/bulletin-mensuel-de-la-propriete-industrielle-et-commerciale",
+    "sha256": "84f9c337f05fd9705babd5e3e290e52d9bf304fb00cf280ea150678530798625",
+    "file": "raw\\complementary_history\\ompic\\pages\\84f9c337f05fd9705babd5e3e290e52d9bf304fb00cf280ea150678530798625\\source.html"
+  },
+  {
+    "publisher": "tourism",
+    "family": "tourism_dashboard",
+    "source_url": "https://observatoiredutourisme.ma/publications/rapports-statistiques/tableaux-de-bord-nationaux/",
+    "sha256": "439d5efccab8bedd00f848ea9d329d144b8cc56bf6aec4b0e345de20f4b2247b",
+    "file": "raw\\complementary_history\\tourism\\pages\\439d5efccab8bedd00f848ea9d329d144b8cc56bf6aec4b0e345de20f4b2247b\\source.html"
+  },
+  {
+    "publisher": "tourism",
+    "family": "tourism_hotels",
+    "source_url": "https://observatoiredutourisme.ma/publications/rapports-statistiques/rapports-des-performances-hotelieres/",
+    "sha256": "585d8badb232cb12a6abb5b8c132fe9c91572919abca3c9d3014fd1ab47c8e69",
+    "file": "raw\\complementary_history\\tourism\\pages\\585d8badb232cb12a6abb5b8c132fe9c91572919abca3c9d3014fd1ab47c8e69\\source.html"
+  },
+  {
+    "publisher": "tourism",
+    "family": "tourism_annual",
+    "source_url": "https://observatoiredutourisme.ma/publications/rapports-statistiques/tourisme-en-chiffres/",
+    "sha256": "77449536a954822dd210aeed6463073175bc28a6f00f6d90043b6d022441639c",
+    "file": "raw\\complementary_history\\tourism\\pages\\77449536a954822dd210aeed6463073175bc28a6f00f6d90043b6d022441639c\\source.html"
+  }
+]

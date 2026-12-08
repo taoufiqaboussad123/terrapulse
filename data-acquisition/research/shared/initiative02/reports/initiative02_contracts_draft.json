@@ -1,0 +1,1328 @@
+[
+  {
+    "dataset_id": "hcp_regional",
+    "file": "hcp_regional/regional_observations_candidates.parquet",
+    "candidate_business_key": [
+      "region_key",
+      "indicator",
+      "year",
+      "publication_vintage",
+      "unit"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "region_key",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "region",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "year",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "publication_vintage",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "raw_value",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "accounting_base",
+        "observed_dtype": "object",
+        "observed_null_count": 2016
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 2016
+      },
+      {
+        "name": "source_url",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_document",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_location",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "table_id",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_row",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_column",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "bam_history",
+    "file": "bam_history/bam_history_candidates.parquet",
+    "candidate_business_key": [
+      "geo_type",
+      "geo_code",
+      "indicator",
+      "period",
+      "unit"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_code",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geography",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_url",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_title",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_page",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_line",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "raw_line",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 8686
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "finance_initial",
+    "file": "finance/finance_observations_candidates.parquet",
+    "candidate_business_key": [
+      "geo_type",
+      "geography",
+      "indicator",
+      "period",
+      "category"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_code",
+        "observed_dtype": "str",
+        "observed_null_count": 14
+      },
+      {
+        "name": "geography",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "category",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 34
+      },
+      {
+        "name": "source_document",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_page",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "extraction_method",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "ipai_v2",
+    "file": "ipai_history/ipai_history_v2_candidates.parquet",
+    "candidate_business_key": [
+      "period",
+      "indicator",
+      "category"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geography",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "category",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "float64",
+        "observed_null_count": 21
+      },
+      {
+        "name": "raw_value",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "layout",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_url",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_page",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_line",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_column",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "block_id",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 252
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "water_resources",
+    "file": "maadialna/water_observations_candidates.parquet",
+    "candidate_business_key": [
+      "geography",
+      "period",
+      "indicator"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geography",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "raw_value",
+        "observed_dtype": "str",
+        "observed_null_count": 19
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_url",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_page",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_text_file",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 75
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "public_investment",
+    "file": "investment/investment_projects_candidates.parquet",
+    "candidate_business_key": [
+      "project_id",
+      "budget_vintage"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "project_id",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "project_name",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sector",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "project_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "total_cost_mdh",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "cp_2026_mdh",
+        "observed_dtype": "float64",
+        "observed_null_count": 10
+      },
+      {
+        "name": "tefc_pct",
+        "observed_dtype": "float64",
+        "observed_null_count": 12
+      },
+      {
+        "name": "tepc_pct",
+        "observed_dtype": "float64",
+        "observed_null_count": 12
+      },
+      {
+        "name": "cp_2027_mdh",
+        "observed_dtype": "float64",
+        "observed_null_count": 4
+      },
+      {
+        "name": "cp_2028_mdh",
+        "observed_dtype": "float64",
+        "observed_null_count": 13
+      },
+      {
+        "name": "cp_2029_mdh",
+        "observed_dtype": "float64",
+        "observed_null_count": 15
+      },
+      {
+        "name": "source_page",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "notes",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_document",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "budget_vintage",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geography",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "execution_reference_date",
+        "observed_dtype": "str",
+        "observed_null_count": 10
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 20
+      },
+      {
+        "name": "extraction_method",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "air_traffic",
+    "file": "air_traffic/air_traffic_candidates.parquet",
+    "candidate_business_key": [
+      "airport_code",
+      "indicator",
+      "category",
+      "period_start",
+      "period_end",
+      "aggregation"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher_candidate",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "airport_code",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "airport_name",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "category",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period_start",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period_end",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "aggregation",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "comparison_year",
+        "observed_dtype": "float64",
+        "observed_null_count": 86
+      },
+      {
+        "name": "value",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "raw_value",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_document",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_sheet",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_row",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_column",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 124
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "port_traffic_finance",
+    "file": "tangermed/tangermed_observations_candidates.parquet",
+    "candidate_business_key": [
+      "geo_code",
+      "indicator",
+      "period_start",
+      "period_end",
+      "aggregation"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "entity",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_code",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "year",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period_start",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period_end",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "aggregation",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "precision",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_label",
+        "observed_dtype": "str",
+        "observed_null_count": 6
+      },
+      {
+        "name": "source_url",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_document_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_page",
+        "observed_dtype": "float64",
+        "observed_null_count": 11
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "str",
+        "observed_null_count": 6
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "extraction_method",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "ompic_ytd",
+    "file": "ompic_history/ompic_ytd_candidates.parquet",
+    "candidate_business_key": [
+      "indicator",
+      "period_start",
+      "period_end"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geography",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period_start",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period_end",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "aggregation",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_url",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_page",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "published_at",
+        "observed_dtype": "object",
+        "observed_null_count": 90
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "raw_line",
+        "observed_dtype": "str",
+        "observed_null_count": 30
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "ompic_monthly",
+    "file": "ompic_history/ompic_monthly_derived_candidates.parquet",
+    "candidate_business_key": [
+      "indicator",
+      "period"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "publisher",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geo_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "geography",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "indicator",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "aggregation",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "value",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "unit",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "current_source_sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "previous_source_sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 6
+      },
+      {
+        "name": "current_ytd",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "previous_ytd",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "observation_type",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "derivation_method",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "era5_land",
+    "file": "agroclimate/era5_2001_2025_candidates.parquet",
+    "candidate_business_key": [
+      "province_code",
+      "period",
+      "boundary_sha256"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "precipitation_mm",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "province_code",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "province_name",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "soil_moisture_0_7cm",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "soil_moisture_28_100cm",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "soil_moisture_7_28cm",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "temperature_max_c",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "temperature_mean_c",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "temperature_min_c",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "dataset",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "collection_id",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "year",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "month",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_image_count",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "spatial_scale_m",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "boundary_sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "method_version",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "retrieved_at",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_available_at",
+        "observed_dtype": "object",
+        "observed_null_count": 2400
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      }
+    ]
+  },
+  {
+    "dataset_id": "modis_vegetation",
+    "file": "agroclimate/modis_2001_2025_quality_flagged.parquet",
+    "candidate_business_key": [
+      "province_code",
+      "period",
+      "boundary_sha256"
+    ],
+    "layer": "research_staging",
+    "status": "draft_not_approved",
+    "publication_allowed": false,
+    "missing_values_policy": "preserve",
+    "provenance_required": true,
+    "fields": [
+      {
+        "name": "evi_mean",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "ndvi_mean",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "province_code",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "province_name",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "valid_pixel_fraction",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "dataset",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "collection_id",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "year",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "month",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "period",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_image_count",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "spatial_scale_m",
+        "observed_dtype": "int64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "boundary_sha256",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "method_version",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "retrieved_at",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "source_available_at",
+        "observed_dtype": "object",
+        "observed_null_count": 2400
+      },
+      {
+        "name": "quality_status",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "valid_pixel_pct",
+        "observed_dtype": "float64",
+        "observed_null_count": 0
+      },
+      {
+        "name": "pixel_quality_class",
+        "observed_dtype": "str",
+        "observed_null_count": 0
+      },
+      {
+        "name": "feature_eligible_candidate",
+        "observed_dtype": "bool",
+        "observed_null_count": 0
+      }
+    ]
+  }
+]

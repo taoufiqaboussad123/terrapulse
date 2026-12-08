@@ -1,0 +1,79 @@
+{
+  "dataset_id": "source_geography_crosswalk",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "grain": "One candidate geography association per source, reporting geography type and source identifier.",
+  "geography": "Candidate TTA reference. Spatial associations require semantic and geometry verification before analytical joins.",
+  "unique_key": [
+    "source",
+    "source_geo_type",
+    "source_geo_identifier"
+  ],
+  "columns": {
+    "source": {
+      "type": "string",
+      "nullable": false,
+      "description": "Source dataset or publisher."
+    },
+    "source_geo_type": {
+      "type": "string",
+      "nullable": false,
+      "description": "Original reporting geography type."
+    },
+    "source_geo_identifier": {
+      "type": "string",
+      "nullable": false,
+      "description": "Source-scoped identifier or label."
+    },
+    "parent_province_code_candidate": {
+      "type": "string",
+      "nullable": true,
+      "description": "Candidate associated province code. A blank CSV cell is parsed as null."
+    },
+    "relation_type": {
+      "type": "string",
+      "nullable": false,
+      "description": "Kind of proposed association."
+    },
+    "equivalent_geographic_grain": {
+      "type": "bool",
+      "nullable": false,
+      "description": "Whether the association establishes identical reporting grain."
+    },
+    "quality_status": {
+      "type": "string",
+      "nullable": false,
+      "description": "Review status of the association or reference record."
+    }
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/silver/geoboundaries/source_geography_crosswalk/source_geography_crosswalk.csv",
+    "rows": 14,
+    "sha256": "f1a1c3f7ae3781e7758bd065490c867a31a7d3d3ba9090b4844a8aaeb3b8636d",
+    "snapshot_id": "initiative03-2026-11-26",
+    "status": "research_candidate",
+    "upstream_contract": "data/contracts/province_reference_candidates/contract.json",
+    "research_path": "data-acquisition/research/shared/initiative03/staging/geography/source_geography_crosswalk.csv"
+  },
+  "missing_values": "Keep unmapped parent codes null. Use the source value and review status for unresolved mappings.",
+  "versioning": "Keep candidate code and boundary versions with the snapshot.",
+  "validation": [
+    "Require unique non-null keys.",
+    "Verify populated parent codes against the province reference and preserve the grain equivalence flag."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "source": "HCP",
+        "source_geo_type": "region",
+        "source_geo_identifier": "tanger",
+        "parent_province_code_candidate": null,
+        "relation_type": "candidate_spatial_association",
+        "equivalent_geographic_grain": false,
+        "quality_status": "pending_spatial_and_semantic_validation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "dataset_id": "quality_summary_by_territory",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "scope": "Existing Silver snapshot",
+  "source": "Derived from NASA Black Marble / World Bank Space2Stats",
+  "grain": "One quality summary per territory over the complete reference nightlight snapshot.",
+  "geography": "Eight World Bank ADM2 territories mapped to TTA labels. Polygon equivalence with CHIRPS remains unverified.",
+  "unique_key": [
+    "territory_id"
+  ],
+  "columns": {
+    "territory_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Internal TTA territory identifier. Interpret using the source geography and boundary metadata."
+    },
+    "observations": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Number of monthly rows in the fact snapshot."
+    },
+    "accepted": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Number of monthly rows whose quality_screen is true."
+    },
+    "mean_good_share": {
+      "type": "double",
+      "nullable": false,
+      "description": "Arithmetic mean of the good-pixel share across all monthly rows."
+    },
+    "rejected": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Number of monthly rows whose quality_screen is false."
+    }
+  },
+  "field_units": {
+    "mean_good_share": "fraction"
+  },
+  "missing_values": "Compute over available fact rows. Missing months do not contribute to the count or mean.",
+  "provenance": {
+    "documentation": "data/README.md",
+    "upstream_archive_status": "Recover the original derived source export and delivery manifest to establish source-file hashes and historical availability."
+  },
+  "versioning": {
+    "contract_version": "Version of the schema and its semantics.",
+    "snapshot_sha256": "Reference file fingerprint. Record upstream release and geometry versions when regenerating."
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/gold/nightlights_analytics/quality_summary_by_territory.parquet",
+    "sha256": "7bbb280892a77f922e86244f95900a9eb7cbedac7aa845337796deaba686f232",
+    "rows": 8,
+    "upstream_contract": "data/contracts/fact_monthly_nightlights/contract.json"
+  },
+  "validation": [
+    "Require unique non-null keys and the declared fields and types.",
+    "Recompute observations, accepted, rejected and mean good-pixel share from the nightlight fact snapshot. Require accepted plus rejected to equal observations."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "territory_id": "TTA-AH",
+        "observations": 168,
+        "accepted": 94,
+        "mean_good_share": 0.7559837562370655,
+        "rejected": 74
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+dataset: water_needs_dim_zone
+status: draft
+layer: gold
+file: dim_zone.parquet
+path: data/lakehouse/gold/water_needs/dim_zone.parquet
+grain: One territory and its zone.
+key:
+- geo_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/water_needs/build_water_needs.py
+  method_version: water_needs_v0.1.0
+  run_manifest: data/lakehouse/gold/water_needs/manifest.json
+columns:
+  geo_id:
+    type: string
+    description: Territory
+  zone_id:
+    type: string
+    description: 'Zone: a province, the region, or zone:tetouan-mdiq'
+  zone_name:
+    type: string
+    description: French name of the zone
+  method_version:
+    type: string
+    description: Method
+  run_id:
+    type: string
+    description: Build time, UTC

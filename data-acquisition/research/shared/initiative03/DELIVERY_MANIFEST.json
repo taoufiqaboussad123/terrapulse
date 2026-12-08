@@ -1,0 +1,572 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 35,
+    "sha256": "3e42af38b7ff4ec6da3fc88c2c98928889d91daeff9cc3ff83957a562986a6d6"
+  },
+  {
+    "path": "DATA_CONTRACTS_INITIATIVE03.json",
+    "bytes": 12159,
+    "sha256": "b6ac65a1e5f6d282c25d5b699e838b6002e46cb97812cc5c8ebbf69e77f62b65"
+  },
+  {
+    "path": "DELIVERY_DATASET_CATALOG.csv",
+    "bytes": 2334,
+    "sha256": "592f893f301d80ca73a32615249a165dec129014ee2cdd567b23408dab981965"
+  },
+  {
+    "path": "DELIVERY_VALIDATION.json",
+    "bytes": 30192,
+    "sha256": "d43cebe721f4f6044f552751c8be409d39c7e0799ddf2164b63b8a733802228e"
+  },
+  {
+    "path": "prepare_delivery.py",
+    "bytes": 17368,
+    "sha256": "813bf0bfc70147dbb7e4d1aae7444cf23cf11e9b0e917f9c34b9e2e4bfdc8321"
+  },
+  {
+    "path": "publish_initiative03.ps1",
+    "bytes": 3936,
+    "sha256": "9cb578bccd2fc3762a46d85ba54c0a9ea391ddadd8ba7d0d3502619eb002ec17"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2181,
+    "sha256": "4f6199a19921be12a923c3e8f2aee3006b2e1841c945cd70d0c44889ad8a3762"
+  },
+  {
+    "path": "reports/anp_acquisition_errors.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "path": "reports/anp_consolidated_conflicts.csv",
+    "bytes": 237,
+    "sha256": "e2370b4ca9847101ebda60851d03541ba83581ae0a247b78c8df4b464c83e49f"
+  },
+  {
+    "path": "reports/anp_discovery_errors.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "path": "reports/anp_discovery_manifest.json",
+    "bytes": 1225,
+    "sha256": "3c72cb4206002660052021415c8cf3b1698b715219b8bf3f22edbe7428b6e82a"
+  },
+  {
+    "path": "reports/anp_document_discovery.csv",
+    "bytes": 9996,
+    "sha256": "3073b90fc672dc485f96c7d34f654976200d7e08467a9047798a1b7b8153aec7"
+  },
+  {
+    "path": "reports/anp_document_inventory.csv",
+    "bytes": 12332,
+    "sha256": "3b8a50edfb822e0983470a98a1a438b926b116f073ef895e8489a016e86c2152"
+  },
+  {
+    "path": "reports/anp_document_manifest.json",
+    "bytes": 17800,
+    "sha256": "9087703cd5cd63a3b6cdff8ca2f40553267582b4214e28dc95c0bfdf9c66b99a"
+  },
+  {
+    "path": "reports/anp_ocr_errors.csv",
+    "bytes": 26,
+    "sha256": "550fdff664545cdae8903bbdc33becac9d481ca4db8a8b792c9822db3a164c36"
+  },
+  {
+    "path": "reports/anp_ocr_inventory.csv",
+    "bytes": 41127,
+    "sha256": "c3aa5ebde9b6b36da800183a18556c85e18a3d0d94243ab92107bd538fc33918"
+  },
+  {
+    "path": "reports/anp_page_inventory.csv",
+    "bytes": 95639,
+    "sha256": "888b9d00d6c6181795f0905589ce4c4765dec8d65bf9ba592031eb8fc2e0b63b"
+  },
+  {
+    "path": "reports/anp_v1_conflicts.csv",
+    "bytes": 219,
+    "sha256": "a71115b551ca780530d69c6eecc73135577cb51af657fa91e78617023e713466"
+  },
+  {
+    "path": "reports/anp_v1_passenger_checks.csv",
+    "bytes": 479,
+    "sha256": "4b226371feba4ff934b7946141bf223281d9868edff76bdd5463243d04466b86"
+  },
+  {
+    "path": "reports/anp_v1_rejected.csv",
+    "bytes": 29,
+    "sha256": "ebcaa920fe24a1590ae6570ced4c11cc4830ea2aee9f70302c3fe9bb3b037cb7"
+  },
+  {
+    "path": "reports/anp_v2_accounting_checks.csv",
+    "bytes": 1674,
+    "sha256": "a2e929ce8c436d25bb122679040165cb65ce2157fc025caadce81ebefcd18054"
+  },
+  {
+    "path": "reports/anp_v2_rejected.csv",
+    "bytes": 70,
+    "sha256": "ab14e37110858147dbf82198165e2b2e45fbb43661a9b68923e02f7a1573ae99"
+  },
+  {
+    "path": "reports/bam_complement_comparison.csv",
+    "bytes": 44112,
+    "sha256": "5543a21c83f7fb9ae59438c69e3ea6fff7e957fcb2179fb740dc9378ba9c5a70"
+  },
+  {
+    "path": "reports/bam_count_recovery_rejected.csv",
+    "bytes": 30179,
+    "sha256": "5b926754eacaf963efec0930df3f896b361db7906a818a859aaf5be07631defc"
+  },
+  {
+    "path": "reports/bam_recovery_missing_pages.csv",
+    "bytes": 18,
+    "sha256": "6d6965f94eb3ece170fa28df037f11310252958bb21d5024fceb1cc37b7be311"
+  },
+  {
+    "path": "reports/bam_unmapped_localities.csv",
+    "bytes": 33879,
+    "sha256": "510bfe61ca74042dffbcddc63333e6a40e3139fc0b725f7f17964b3efd42e40f"
+  },
+  {
+    "path": "reports/CROSS_INITIATIVE_KEY_AUDIT.json",
+    "bytes": 1466,
+    "sha256": "2e5e04131852cd1fae45a9c20e7b40b7d61af433bd666fb054db3158b172b3db"
+  },
+  {
+    "path": "reports/dam_stock_conflicts.csv",
+    "bytes": 225,
+    "sha256": "81c0192b75d88db92518190b6793e5d8ab47c995162b9cf0ceba88e787312f1f"
+  },
+  {
+    "path": "reports/dam_stock_rejected.csv",
+    "bytes": 4864,
+    "sha256": "59be6a22c052d93a27053bc8c23a9d0c82b65dd092606d3fcdd7d5ca4b713ba8"
+  },
+  {
+    "path": "reports/DELIVERY_CORRECTIONS.csv",
+    "bytes": 840,
+    "sha256": "5b321a0f42603ccb86086f062ac97ea9665449d012aa6073a889550dfd9caae3"
+  },
+  {
+    "path": "reports/hcp_complement_accounting_checks.csv",
+    "bytes": 28503,
+    "sha256": "08ad7a0ac619ca83f0a3d7b3882490c3907f6d317259925b9d69349746fb6a1e"
+  },
+  {
+    "path": "reports/hcp_cross_initiative_conflicts.csv",
+    "bytes": 330,
+    "sha256": "6e5f2f6f632c320a56678c4f6721c007c17b7ecb234f8b72fa04973530890a21"
+  },
+  {
+    "path": "reports/hcp_initiative02_comparison.csv",
+    "bytes": 994758,
+    "sha256": "c08238c6b8b83355bfdbe5b7e71a405d63664c1c238c3175ae486d46000b70b7"
+  },
+  {
+    "path": "reports/hcp_recovery_accepted.csv",
+    "bytes": 1634,
+    "sha256": "a54fbb4dfa39bcf749e1506534bf368eb9a92bd2574e18e00df28b39a5eb1b8d"
+  },
+  {
+    "path": "reports/hcp_recovery_internal_conflicts.csv",
+    "bytes": 301,
+    "sha256": "12c430d65a4b9dae4f2c756010a4bded5a207db24fa8cf7c2e17bd2a2d5aa267"
+  },
+  {
+    "path": "reports/hcp_recovery_rejected.csv",
+    "bytes": 593,
+    "sha256": "ab99ec5a0dd24d1d4ad51734b26c4cfaf683d3fd345e4a4482aa384074f4122e"
+  },
+  {
+    "path": "reports/ipai_complement_comparison.csv",
+    "bytes": 61893,
+    "sha256": "91f21cdebda91d75411e437f95bbcfc83b7183305f486e4264935b8543d095f8"
+  },
+  {
+    "path": "reports/ipai_cross_initiative_conflicts.csv",
+    "bytes": 250,
+    "sha256": "037e8a7333a49f49b6ee4965638735ca85fa2020d3d0a9249b5c38f514c1fc8e"
+  },
+  {
+    "path": "reports/ipai_recovery_accepted.csv",
+    "bytes": 739,
+    "sha256": "0018f32e246bc5c8c4b4f07be328fbddb8c7cec91380e6a157429660ba732957"
+  },
+  {
+    "path": "reports/ipai_recovery_internal_conflicts.csv",
+    "bytes": 221,
+    "sha256": "358e11b692262e5325a482d891fd7b9f4c5a6d417907dc118a26b3cab3c19b6d"
+  },
+  {
+    "path": "reports/ipai_recovery_rejected.csv",
+    "bytes": 2924,
+    "sha256": "75abe70d618e093d07f295d8aa71a5dbdee5ec99440a94dfd36f4f8a9ae5960d"
+  },
+  {
+    "path": "reports/ompic_annual_errors.csv",
+    "bytes": 17,
+    "sha256": "39a4e5e363471999a5d3ee2fa411d1c68b4c0065d044b16cc9e29f1395d28de3"
+  },
+  {
+    "path": "reports/ompic_annual_manifest.csv",
+    "bytes": 4571,
+    "sha256": "f1b554f15928d55c17d1b7080fad64a1b07ed40a065fd28d947cf7a48710c1f8"
+  },
+  {
+    "path": "reports/ompic_annual_page_inventory.csv",
+    "bytes": 11585,
+    "sha256": "3c6936f2847f9205eacca965de1e36bd87f88dd844e0585be88c96b9202a952e"
+  },
+  {
+    "path": "reports/ompic_complement_comparison.csv",
+    "bytes": 2152,
+    "sha256": "b14bd754239075c6184ac7a208402c786e35e360623debba701f01af44da5160"
+  },
+  {
+    "path": "reports/ompic_complement_discovery.csv",
+    "bytes": 12802,
+    "sha256": "de2bc78758fe1d72fe428ed87afff6ae2aa6379bae9f2c12432604242f5912e1"
+  },
+  {
+    "path": "reports/ompic_missing_periods.csv",
+    "bytes": 928,
+    "sha256": "7d3d4f3a94662471445460d303d4de4798ba6ee0d7b37ac1c9213aa3ad92cd94"
+  },
+  {
+    "path": "reports/ompic_monthly_comparison.csv",
+    "bytes": 27489,
+    "sha256": "2083132ff2bffd3403b2644c8b5ec9755213f6ad533cc94f83d0e61e3eaf3977"
+  },
+  {
+    "path": "reports/ompic_monthly_quarantine.csv",
+    "bytes": 1309,
+    "sha256": "0c6707f1c9778fb2737a0f797e21498078499cccdb407725245548eeaefc6280"
+  },
+  {
+    "path": "reports/ompic_november_existing_reference.csv",
+    "bytes": 1239,
+    "sha256": "6089ca154470bcf4335f740da5cffefe619532ddc168a5c971a6528111a570b9"
+  },
+  {
+    "path": "reports/ompic_ytd_wrong_period_quarantine.csv",
+    "bytes": 1136,
+    "sha256": "d524b7e54cc8568a32a370f91790534de3802cb215fe52a254a56bcb0d5be74f"
+  },
+  {
+    "path": "reports/onda_complement_errors.csv",
+    "bytes": 513,
+    "sha256": "db4351e681b1e7257aa71691be5134ae8cf4f068985f000fd92be61fb1a39f20"
+  },
+  {
+    "path": "reports/onda_complement_manifest.csv",
+    "bytes": 2,
+    "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+  },
+  {
+    "path": "reports/onda_discovery_errors.json",
+    "bytes": 431,
+    "sha256": "293c507511e317f30a4602b2ca76d2b0620a21381a790afacf2d6f6ef58bfee1"
+  },
+  {
+    "path": "reports/onda_discovery_manifest.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "path": "reports/onda_document_discovery.csv",
+    "bytes": 313,
+    "sha256": "2beca8dbe497cb1bfca4167675bcb3e2e6cb16a4533f77586b9d4d2f47ea30c2"
+  },
+  {
+    "path": "reports/tangermed_complement_comparison.csv",
+    "bytes": 16208,
+    "sha256": "24617c12a81f741ddeaee567783c25d402cfe7a17f08b7e463ddedea35171e04"
+  },
+  {
+    "path": "reports/tangermed_complement_errors.json",
+    "bytes": 3,
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  {
+    "path": "reports/tangermed_complement_manifest.json",
+    "bytes": 1652,
+    "sha256": "67d292d8769fceb49254fbdac8f93c46190d6142bd87c3cd79004a8b88e34d72"
+  },
+  {
+    "path": "reports/tangermed_text_verification.csv",
+    "bytes": 961,
+    "sha256": "947618d6282098a6cd7807680d2dfa078f827ae4d800788134e58727bb2b68a4"
+  },
+  {
+    "path": "reports/tourism_consolidated_conflicts.csv",
+    "bytes": 301,
+    "sha256": "ca831e8da31c6c89e22d658a7d632815684ef3abc9ca9c6ef8e87fb4647013c4"
+  },
+  {
+    "path": "reports/tourism_consolidated_coverage.csv",
+    "bytes": 1151,
+    "sha256": "2d267fee8851a2bbb3405f88f918f3335e445a42845bbb42255d7ca74da2ce42"
+  },
+  {
+    "path": "reports/tourism_document_coverage.csv",
+    "bytes": 1363,
+    "sha256": "b5e6df5adc911a98e813030512e43bbaac232ab739edd28f1b5acc7a53665b8f"
+  },
+  {
+    "path": "reports/tourism_document_inventory.csv",
+    "bytes": 16487,
+    "sha256": "890395acd67bf9f4a662f6579d154b79f2aaa8332e1c17b7855130edb90c9bdc"
+  },
+  {
+    "path": "reports/tourism_extraction_errors.csv",
+    "bytes": 12,
+    "sha256": "00558fa33bf6f4543fbcad78479fb2e20df69cf8cf65631c7058a38f3e617ea3"
+  },
+  {
+    "path": "reports/tourism_ocr_errors.csv",
+    "bytes": 26,
+    "sha256": "550fdff664545cdae8903bbdc33becac9d481ca4db8a8b792c9822db3a164c36"
+  },
+  {
+    "path": "reports/tourism_ocr_inventory.csv",
+    "bytes": 98088,
+    "sha256": "deb8f325ec21cb9109fb6074d1b4d5259abb249e27f026156033bbb9ab7d50cd"
+  },
+  {
+    "path": "reports/tourism_page_inventory.csv",
+    "bytes": 151177,
+    "sha256": "66d07d28412d0582dc0c39db5f66e9f1f5beca73b19efdce270debefbc990609"
+  },
+  {
+    "path": "reports/tourism_v1_conflicts.csv",
+    "bytes": 255,
+    "sha256": "a3b8a675c83b381bfa9cb5380d9a677adf8058d30b939e0af5e24e9f9a555d6e"
+  },
+  {
+    "path": "reports/tourism_v1_rejected.csv",
+    "bytes": 5028,
+    "sha256": "826b3fac73d419dcb62f0baf98f2db1451bb87fe4ed1c59cf5a7081ce7ca44d5"
+  },
+  {
+    "path": "reports/tourism_v2_rejected.csv",
+    "bytes": 1237,
+    "sha256": "298371ece98b42658e30a372fe805c89d5e4499be296535c06b032194e6ed769"
+  },
+  {
+    "path": "reports/tourism_v2_variation_checks.csv",
+    "bytes": 5498,
+    "sha256": "a48a78ad15de4051fa852b14c21a2fc1ed90437ef34a95f648ee76b2f7dd4eb0"
+  },
+  {
+    "path": "scripts/acquire_anp_history.py",
+    "bytes": 6585,
+    "sha256": "ad500519c65d30ce46cb0cb4bdfaf6d818130aae0cd637b7a671cc1602c7d88a"
+  },
+  {
+    "path": "scripts/acquire_ompic_annual.py",
+    "bytes": 4257,
+    "sha256": "d16d42b497298f11e3864592d53b46b247ecf54890678759cbee0d9510b607b5"
+  },
+  {
+    "path": "scripts/acquire_tangermed_complement.py",
+    "bytes": 9466,
+    "sha256": "66722dcb6d22379971a342ac81910a7804a573df2f4a0f7b0bd9bead09f28718"
+  },
+  {
+    "path": "scripts/align_bam_complement.py",
+    "bytes": 3383,
+    "sha256": "3731e9612ce48190e63e61702652c4ba0bad2ef0e0d55ca5df78422ba80258ec"
+  },
+  {
+    "path": "scripts/audit_hcp_complement.py",
+    "bytes": 3163,
+    "sha256": "db40d28421fa63bd8136c0bc399f530ec918ca75ff268547dc8827a6d1ce1832"
+  },
+  {
+    "path": "scripts/build_hcp_complement.py",
+    "bytes": 3259,
+    "sha256": "8fbc17d66876753179758e0ea796eb2d35e75705bec80ee50430af02f4d11ab9"
+  },
+  {
+    "path": "scripts/build_ipai_complement.py",
+    "bytes": 2782,
+    "sha256": "967e168b432f564211b2e0eb29fd4dfcfa6ea5e5e56df3f38040419311ce861d"
+  },
+  {
+    "path": "scripts/build_ompic_complement.py",
+    "bytes": 6941,
+    "sha256": "b0e2efcb54a41e958e605b4f936482154137f1454bb192c4f4d9a0fc7fa78de1"
+  },
+  {
+    "path": "scripts/consolidate_anp.py",
+    "bytes": 7335,
+    "sha256": "82a5905f827416c26a53129fe4c32cb1fb0ff124cc1ded20b63cba135842fc5e"
+  },
+  {
+    "path": "scripts/consolidate_tourism.py",
+    "bytes": 3079,
+    "sha256": "3d93d03b5b36c19366dc1665eb47856ae0bc3c9d5e8d03580f074d6a883b8835"
+  },
+  {
+    "path": "scripts/discover_anp_history.py",
+    "bytes": 3515,
+    "sha256": "8237f539f4a450339bb0e0533655cf9b4f7a6e5d33fa75b4fd19d28121ac8f00"
+  },
+  {
+    "path": "scripts/discover_ompic_complement.py",
+    "bytes": 1756,
+    "sha256": "85630e9ea125b30862ac65ed7c4589ace907c05d88645612dc67086d726a7c30"
+  },
+  {
+    "path": "scripts/discover_onda_history.py",
+    "bytes": 4259,
+    "sha256": "997c39acdfea8367f2ca05f94b8ed0ec774bb956d7ae1d7e1c3fc7ed7d7f765a"
+  },
+  {
+    "path": "scripts/extract_tourism_history.py",
+    "bytes": 6349,
+    "sha256": "2a604eac2ad463d919c7bda55e233f032e87205dfca96fde509cce215e041ec1"
+  },
+  {
+    "path": "scripts/normalize_anp_v1.py",
+    "bytes": 6015,
+    "sha256": "ef7da8db2095691e47cd175bd6e5c366f1cdf202f4a914f9a5cfb2e6f1404335"
+  },
+  {
+    "path": "scripts/normalize_tourism_v1.py",
+    "bytes": 10991,
+    "sha256": "3335415626397b06e695e1b16be895d65d90cd53553926375af49cd60c959a5c"
+  },
+  {
+    "path": "scripts/normalize_tourism_v2.py",
+    "bytes": 10312,
+    "sha256": "d6ab6dc6b3963ad33edd9cc4a246e2c58155a8bc9b985fd31b3d4256a91e628d"
+  },
+  {
+    "path": "scripts/ocr_anp_history.py",
+    "bytes": 4183,
+    "sha256": "86718a372fff4d9c10fa0bc7878939693b0f0b1c9e80bb8e3e3b6f90b49c589d"
+  },
+  {
+    "path": "scripts/ocr_tourism_history.py",
+    "bytes": 4391,
+    "sha256": "4be8a12e225f76b157db9165875e22e607291a15cae7e9f39ff4b3bab85dd02b"
+  },
+  {
+    "path": "scripts/recover_bam_counts.py",
+    "bytes": 5156,
+    "sha256": "3d5d6068851ab7ceb34caacc79d50e373b4ba7d56346a67ddc45a0f00d3945e7"
+  },
+  {
+    "path": "scripts/recover_dam_stocks.py",
+    "bytes": 4579,
+    "sha256": "83864a798e15f3c5847e6346c058c92ff2f96b2bce20e41e27f6ab099e737b98"
+  },
+  {
+    "path": "scripts/recover_hcp_history.py",
+    "bytes": 16878,
+    "sha256": "cbf07e0c4173b127e9404a4a78bd86419619db16c6d0db980961f8d847b2cb62"
+  },
+  {
+    "path": "scripts/recover_ipai_history.py",
+    "bytes": 11000,
+    "sha256": "3978e754612a34dd39684d2de5bad36bd827b95a92173769cb110308f7d2dde4"
+  },
+  {
+    "path": "staging/anp/anp_complement_candidates.parquet",
+    "bytes": 14324,
+    "sha256": "0d24dc44da3a13059dc583e8cdb09798d70feacfdc155600c150b7b6a3c67b7d"
+  },
+  {
+    "path": "staging/anp/anp_complement_provenance.parquet",
+    "bytes": 14940,
+    "sha256": "00a0bbeec123b89a5f0099b1c43a247fc1bb715a5a752cef67076ce5ca1c4418"
+  },
+  {
+    "path": "staging/bam/bam_complement_candidates.parquet",
+    "bytes": 21406,
+    "sha256": "1e97dfcfc3b78e965c9abf553fc53b87698bb66b6cb849d836ed30e5dfbf370e"
+  },
+  {
+    "path": "staging/bam/bam_count_recovery_provenance.parquet",
+    "bytes": 20749,
+    "sha256": "bc32b3d9a713331f7e74c9690ca9c6b978f4fa722caeeb43f6a94da1d41eb87e"
+  },
+  {
+    "path": "staging/geography/province_reference_candidates.parquet",
+    "bytes": 8570,
+    "sha256": "3e6eac1ca01e110179614c8f04102d04ae83846282f2c41074abba3b87be5b5e"
+  },
+  {
+    "path": "staging/geography/source_geography_crosswalk.csv",
+    "bytes": 1661,
+    "sha256": "f1a1c3f7ae3781e7758bd065490c867a31a7d3d3ba9090b4844a8aaeb3b8636d"
+  },
+  {
+    "path": "staging/hcp/hcp_complement_candidates.parquet",
+    "bytes": 164437,
+    "sha256": "18fe39cee82666fc822405de9cde679983d5f9ed636890408ad8438b09aedcfd"
+  },
+  {
+    "path": "staging/hcp/hcp_recovery_provenance.parquet",
+    "bytes": 194715,
+    "sha256": "4690a7c6ece30091b4b7fb3d0b57385f90580cdf1697cc432cdc755df1894092"
+  },
+  {
+    "path": "staging/ipai/ipai_complement_candidates.parquet",
+    "bytes": 15840,
+    "sha256": "0ebde3ef079c96699667bc1c65ab7cac4a93142072ebe99250758069bd892e5d"
+  },
+  {
+    "path": "staging/ipai/ipai_recovery_provenance.parquet",
+    "bytes": 16364,
+    "sha256": "3daf7e981dbcc440948f960b128eee4e944ad8ab27959194f42f5f7f3ad0e4ce"
+  },
+  {
+    "path": "staging/maadialna/dam_stock_complement_candidates.parquet",
+    "bytes": 19822,
+    "sha256": "cba52776f943068d1d49fc4e17824dc791e1128e1028c8e1f7a45fd8cde185d6"
+  },
+  {
+    "path": "staging/maadialna/dam_stock_provenance.parquet",
+    "bytes": 19485,
+    "sha256": "dba733f7bb5cf80c2d68fbbb3b55a5143dc6a91caccf78579a6c7f5217a0b5b4"
+  },
+  {
+    "path": "staging/ompic/ompic_annual_candidates.parquet",
+    "bytes": 12062,
+    "sha256": "65484199d64d4dde4d9609a90bef059410087c086450c7f5f39d6581dddc91c7"
+  },
+  {
+    "path": "staging/ompic/ompic_monthly_complement_candidates.parquet",
+    "bytes": 10356,
+    "sha256": "c3bf22cfb519a9b1a385631fed8378854414a905e38c0f63b687a9a733813477"
+  },
+  {
+    "path": "staging/ompic/ompic_ytd_complement_candidates.parquet",
+    "bytes": 12497,
+    "sha256": "2b8f223ca140980751bc111e420a36a6454e89a64b308473652f1b6d0eb2b20f"
+  },
+  {
+    "path": "staging/tangermed/tangermed_complement_candidates.parquet",
+    "bytes": 16731,
+    "sha256": "04d25b9a79b7913e19dddf128878fe84d6cbdde24fe0b1020b970df5cc1e3f65"
+  },
+  {
+    "path": "staging/tourism/tourism_complement_candidates.parquet",
+    "bytes": 27943,
+    "sha256": "e85c6978b2858357dd3a4be655a42a521fbd0e1ef245681868ba899be59ebcc8"
+  },
+  {
+    "path": "staging/tourism/tourism_complement_provenance.parquet",
+    "bytes": 28408,
+    "sha256": "6343b9c130534b66f5e2d0dfbdc1f7fa095bf2c2978984622ad196e56f818240"
+  },
+  {
+    "path": "TERRAPULSE_INITIATIVE03_PASSATION.md",
+    "bytes": 28187,
+    "sha256": "4598743d7ad3b3eb8197ed32ef28c25e9cad0c143a4575c043e81a2e21d3d2bb"
+  }
+]

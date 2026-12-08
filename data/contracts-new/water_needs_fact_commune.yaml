@@ -1,0 +1,44 @@
+dataset: water_needs_fact_commune
+status: draft
+layer: gold
+file: fact_commune.parquet
+path: data/lakehouse/gold/water_needs/fact_commune.parquet
+grain: One commune.
+key:
+- geo_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/water_needs/build_water_needs.py
+  method_version: water_needs_v0.1.0
+  run_manifest: data/lakehouse/gold/water_needs/manifest.json
+columns:
+  geo_id:
+    type: string
+    description: Territory
+  name_fr:
+    type: string
+    description: French name
+  zone_id:
+    type: string
+    description: 'Zone: a province, the region, or zone:tetouan-mdiq'
+  population_2014:
+    type: int64
+    description: 2014 census, 1 September
+  population_2024:
+    type: int64
+    description: 2024 census, 1 September
+  change_2014_2024_pct:
+    type: double
+    description: Change between the censuses, %
+  extra_people_2030:
+    type: double
+    description: Inhabitants added from mid-2024 to mid-2030 at the 2014-2024 pace
+  piped_water_2014_pct:
+    type: double
+    description: Households with piped water in 2014, %
+  method_version:
+    type: string
+    description: Method
+  run_id:
+    type: string
+    description: Build time, UTC

@@ -1,0 +1,19 @@
+{
+  "publisher": "Ministere de l'Economie et des Finances",
+  "document": "Note-Repartition-Regionale-investissement_Fr.pdf",
+  "sha256": "97785b072378926c53f8254bb61e7e2756e3e965bb5d8134db64cefba3dcf3de",
+  "file": "raw\\investment\\97785b072378926c53f8254bb61e7e2756e3e965bb5d8134db64cefba3dcf3de\\Note-Repartition-Regionale-investissement_Fr.pdf",
+  "budget_vintage": 2027,
+  "geo_type": "region",
+  "geography": "Tanger-Tetouan-Al Hoceima",
+  "source_pages": [
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "retrieved_at": "2026-11-26T01:04:24.040751+00:00",
+  "published_at": null,
+  "quality_status": "pending_review"
+}

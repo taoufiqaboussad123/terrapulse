@@ -1,0 +1,310 @@
+{
+  "dataset_id": "ompic_ytd",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "OMPIC",
+  "grain": "One cumulative registration measure for the TTA region from January 1 through a month-end.",
+  "geography": "Tanger-Tetouan-Al Hoceima as published. The keys assume this fixed regional scope.",
+  "unique_key": [
+    "indicator",
+    "period_start",
+    "period_end"
+  ],
+  "columns": {
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "OMPIC, publisher of the input business creation barometer."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source geography level, region."
+    },
+    "geography": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source regional label retained by the extraction."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Registration count for legal entities, natural persons, or their derived total."
+    },
+    "aggregation": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Time window type."
+    },
+    "value": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Registration count in the defined window."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Number of registrations."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Origin classification of the value."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Extraction or revision review status."
+    },
+    "period_start": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive January 1 of the reference year, YYYY-MM-DD."
+    },
+    "period_end": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive reference month-end, YYYY-MM-DD."
+    },
+    "source_url": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Original OMPIC bulletin URL."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the original bulletin."
+    },
+    "source_page": {
+      "type": "int64",
+      "nullable": false,
+      "description": "One-based page locator."
+    },
+    "published_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Verified release date in ISO 8601 format."
+    },
+    "raw_line": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Extracted source line when available."
+    },
+    "publication_vintage": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Source bulletin or annual report vintage, distinct from the observation period."
+    },
+    "secondary_source_page": {
+      "type": "double",
+      "nullable": true,
+      "description": "Page locator for the secondary input to a derived total."
+    },
+    "derivation_method": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Calculation applied to the reported inputs, when applicable."
+    },
+    "extraction_method": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Method used to recover the source value."
+    }
+  },
+  "indicator_units": {
+    "new_legal_entities": "count",
+    "new_natural_person_businesses": "count",
+    "new_businesses_total": "count"
+  },
+  "missing_values": {
+    "value": "Keep explicitly missing source values null. Derive a total only when both values are available.",
+    "absent_rows": "Leave unreported periods absent.",
+    "metadata": "Leave unknown publication dates null."
+  },
+  "versioning": {
+    "contract_version": "Version of the schema and its semantics.",
+    "snapshot_id": "Identifier of the packaged data delivery. Record the contract version alongside it.",
+    "source_release_id": "Proposed identifier for an OMPIC bulletin and any correction. Retain source hashes until release identities are verified.",
+    "revision_policy": "Review bulletin revisions before comparing releases or deriving flows."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-and-03-2026-11-26",
+    "path": "data/lakehouse/silver/ompic/business_registrations/ompic_ytd_candidates.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_inventory": "data-acquisition/research/shared/initiative02/reports/ompic_page_inventory.csv",
+    "physical_type_exceptions": {
+      "published_at": "null"
+    },
+    "source_snapshots": [
+      "initiative02-2026-11-26",
+      "initiative03-2026-11-26"
+    ],
+    "complement_rows": 6,
+    "rows": 96,
+    "sha256": "4cd23555a2f3eba4c92de79a3f7ecb5f91be596e62914847c3b35040a219f2cc"
+  },
+  "validation": [
+    "Require non-null unique keys and declared field types.",
+    "Require aggregation ytd, count units and non-negative integers where present.",
+    "Classify legal-entity and natural-person counts as official candidates. Classify their sum as a derived candidate, and calculate it only when both counts refer to the same bulletin and period.",
+    "Verify counts, pages and geographic labels against the original regional tables before approval."
+  ],
+  "candidate_complement": {
+    "reference_snapshot": {
+      "path": "data-acquisition/research/shared/initiative03/staging/ompic/ompic_ytd_complement_candidates.parquet",
+      "rows": 6,
+      "sha256": "2b8f223ca140980751bc111e420a36a6454e89a64b308473652f1b6d0eb2b20f",
+      "snapshot_id": "initiative03-2026-11-26",
+      "status": "research_candidate"
+    },
+    "business_key": [
+      "geo_type",
+      "geography",
+      "indicator",
+      "period_start",
+      "period_end",
+      "aggregation",
+      "unit"
+    ],
+    "columns": {
+      "publisher": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Publisher of the source measure."
+      },
+      "geo_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source reporting geography type."
+      },
+      "geography": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Readable reporting geography as retained by the extraction."
+      },
+      "indicator": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Metric code from the indicator unit registry."
+      },
+      "period_start": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Inclusive start of the observation window."
+      },
+      "period_end": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Inclusive end of the observation window."
+      },
+      "aggregation": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Reporting window or aggregation as recorded by the source."
+      },
+      "value": {
+        "type": "int64",
+        "nullable": true,
+        "description": "Value in the registered unit."
+      },
+      "unit": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized unit from the indicator unit registry."
+      },
+      "publication_vintage": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source bulletin or annual report vintage, distinct from the observation period."
+      },
+      "source_url": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "URL of the original source document when available."
+      },
+      "sha256": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "SHA-256 of the source document."
+      },
+      "source_page": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Page locator in the primary source document."
+      },
+      "secondary_source_page": {
+        "type": "double",
+        "nullable": true,
+        "description": "Page locator for the secondary input to a derived total."
+      },
+      "published_at": {
+        "type": "null",
+        "nullable": true,
+        "description": "Exact publication date when verified."
+      },
+      "observation_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Classification of the value as reported, extracted or derived."
+      },
+      "derivation_method": {
+        "type": "large_string",
+        "nullable": true,
+        "description": "Calculation applied to the reported inputs, when applicable."
+      },
+      "quality_status": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Review or quality status retained by the delivery."
+      },
+      "extraction_method": {
+        "type": "large_string",
+        "nullable": true,
+        "description": "Method used to recover the source value."
+      }
+    },
+    "indicator_units": {
+      "new_legal_entities": "count",
+      "new_natural_person_businesses": "count",
+      "new_businesses_total": "count"
+    },
+    "value_null_count": 0,
+    "validation": [
+      "Total derived PM + PP; monthly only from consecutive same-year YTD; annual and December YTD not additive; dates from RCC section not cover title.",
+      "Preserve source vintage. Use the reference period printed in the registrations section. The disputed December 2023 label remains excluded.",
+      "Confirm overlapping keys against the actual Silver snapshot before consolidation. Reconcile candidate schema differences with the existing output contract."
+    ],
+    "examples": [
+      {
+        "kind": "reference_snapshot_row",
+        "row": {
+          "publisher": "OMPIC",
+          "geo_type": "region",
+          "geography": "Tanger-Tetouan-Al Hoceima",
+          "indicator": "new_legal_entities",
+          "period_start": "2024-01-01",
+          "period_end": "2024-01-31",
+          "aggregation": "ytd",
+          "value": 692,
+          "unit": "count",
+          "publication_vintage": "2024-01",
+          "source_url": "https://www.ompic.ma/sites/default/files/bulletin%20PIC%20Jan24%20DEF_0.pdf",
+          "sha256": "da59e6bac4262896f3fb7ec8ab3a97774775473054dc0eb83a43d129a55ecfd2",
+          "source_page": 3,
+          "secondary_source_page": null,
+          "published_at": null,
+          "observation_type": "official_candidate",
+          "derivation_method": null,
+          "quality_status": "pending_semantic_review",
+          "extraction_method": null
+        }
+      }
+    ],
+    "silver_integration": {
+      "path": "data/lakehouse/silver/ompic/business_registrations/ompic_ytd_candidates.parquet",
+      "rows_added": 6
+    }
+  }
+}

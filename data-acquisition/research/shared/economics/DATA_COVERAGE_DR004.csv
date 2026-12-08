@@ -1,0 +1,32 @@
+﻿scope,dataset,indicator,period,available,expected,missing,coverage_pct,status,source,note
+DR003_FIXED,I4166,PRI-01/02,2017-01/2026-05,678,678,0,100.0,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,I4166,PRI-01/02,2017-01/2026-10,705,708,3,99.5763,GO_RESTRICTIONS,SRC-001;SRC-004,3 IPC alimentaires locaux octobre absents
+DR003_FIXED,I4341,AGR-01,2014/15–2023/24,290,320,30,90.625,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,I4341,AGR-01,2014/15–2023/24,290,320,30,90.625,UNCHANGED,DR-003,Historique inchangé
+DR003_FIXED,I4343,AGR-02,2014/15–2023/24,290,320,30,90.625,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,I4343,AGR-02,2014/15–2023/24,290,320,30,90.625,UNCHANGED,DR-003,Historique inchangé
+DR003_FIXED,IMT_TXCH_02,EMP-01,2017–2025,146,216,70,67.5926,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,IMT_TXCH_02,EMP-01,2017–2025,146,216,70,67.5926,UNCHANGED,DR-003,Historique inchangé
+DR003_FIXED,IMT_TXACT_02,EMP-02,2017–2025,207,216,9,95.8333,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,IMT_TXACT_02,EMP-02,2017–2025,207,216,9,95.8333,UNCHANGED,DR-003,Historique inchangé
+DR003_FIXED,IMT_TXEMP_02,EMP-03,2017–2025,207,216,9,95.8333,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,IMT_TXEMP_02,EMP-03,2017–2025,207,216,9,95.8333,UNCHANGED,DR-003,Historique inchangé
+DR003_FIXED,I2782,DEM-02,2014–2030,408,408,0,100.0,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,I2782,DEM-02,2014–2030,408,408,0,100.0,UNCHANGED,DR-003,Historique inchangé
+DR003_FIXED,I4276,ECO-05,2014Q1–2026Q2,50,50,0,100.0,BASELINE,DR-003,Grille historique fixe ; absence non imputée
+DR004_EXTENDED,I4276,ECO-05,2014Q1–2026Q2,50,50,0,100.0,UNCHANGED,DR-003,Historique inchangé
+DR003_FIXED,TOTAL,,Grille ciblée,2276,2424,148,93.8944,SUMMARY,DR-003;DR-004,Ne pas additionner les lignes TOTAL aux datasets
+DR004_EXTENDED,TOTAL,,Grille ciblée,2303,2454,151,93.8468,SUMMARY,DR-003;DR-004,Ne pas additionner les lignes TOTAL aux datasets
+RGPH_SEPARATE,RGPH2024,DEM-01,2024-09-01,24,24,0,100.0,GO_RESTRICTIONS,SRC-005,8 provinces x 3 milieux ; distinct de ENE et projections
+RGPH_SEPARATE,RGPH2024,RGPH_ACTIVITY_CANDIDATE,2024-09-01,24,24,0,100.0,GO_RESTRICTIONS,SRC-005,8 provinces x 3 milieux ; distinct de ENE et projections
+RGPH_SEPARATE,RGPH2024,RGPH_UNEMPLOYMENT_CANDIDATE,2024-09-01,24,24,0,100.0,GO_RESTRICTIONS,SRC-005,8 provinces x 3 milieux ; distinct de ENE et projections
+RGPH_SEPARATE,RGPH2024,DEM-03,2024-09-01,8,8,0,100.0,CALCULABLE,SRC-005,Population légale urbaine / totale ; historique 2014 à acquérir
+SOURCE_CANDIDATE,ONCA campagne 2025/26,,À qualifier,,,,,HOLD,SRC-002,Accès direct non abouti ; programmes nationaux rapportés par source secondaire
+SOURCE_CANDIDATE,AgriMaroc agriculture TTA,,À qualifier,,,,,GO_CONTEXTUEL,SRC-003,Agrégats régionaux et prévisions ; pas de prolongement provincial validé
+SOURCE_CANDIDATE,IPAI — Bank Al-Maghrib / producteur à confirmer,,À qualifier,,,,,HOLD,SRC-006,"Prix immobiliers candidats ; grain, méthodologie et historique à vérifier"
+SOURCE_CANDIDATE,Répartition régionale de l’investissement,,À qualifier,,,,,HOLD,SRC-007,"Producteur, concept, unité, période et grain à vérifier"
+SOURCE_CANDIDATE,Dépôts et crédits par rayon d’action,,À qualifier,,,,,HOLD,SRC-008,"Vérifier périmètres bancaires, encours, unités et correspondance territoriale"
+SOURCE_CANDIDATE,Dossier communication octobre 2026,,À qualifier,,,,,HOLD,SRC-009,Producteur et contenu non inspectés
+IPC_GAP,I4166,PRI-02,2026-10,0,1,1,0.0,NOT_PROVIDED,SRC-004,Tanger ; code 963 ; catégorie 974
+IPC_GAP,I4166,PRI-02,2026-10,0,1,1,0.0,NOT_PROVIDED,SRC-004,Tetouan ; code 961 ; catégorie 974
+IPC_GAP,I4166,PRI-02,2026-10,0,1,1,0.0,NOT_PROVIDED,SRC-004,Al Hoceima ; code 970 ; catégorie 974

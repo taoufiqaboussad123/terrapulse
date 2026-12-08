@@ -1,0 +1,105 @@
+dataset: territory_access_indicators
+status: draft
+layer: gold
+file: territory_access_indicators.parquet
+path: data/lakehouse/gold/access_analytics/territory_access_indicators.parquet
+grain: One province, prefecture or the region per geography vintage.
+key: [geography_vintage, geo_id]
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/access_analytics/build_access_gold.py
+  method_version: access_analytics_v0.2.0
+  population: WorldPop R2025A constrained 100 m, 2025
+  inputs: [ministry_health_facilities, school_roster, school_facilities, admin_areas, admin_boundaries, HCP multidimensional poverty 2024 (pauvrete_multidimensionnelle_2025.xls),
+    OpenStreetMap road network (ODbL)]
+  run_manifest: data/lakehouse/gold/access_analytics/manifest.json
+columns:
+  geo_id: {type: string}
+  geography_vintage: {type: string}
+  name: {type: string}
+  geo_type: {type: string}
+  population_worldpop_2025: {type: float64}
+  area_km2: {type: float64}
+  health_facilities: {type: float64}
+  primary_care_facilities: {type: float64}
+  hospitals: {type: float64}
+  doctors: {type: float64}
+  paramedics: {type: float64}
+  hospital_beds: {type: float64}
+  public_primary_schools: {type: float64}
+  public_lower_secondary_schools: {type: float64}
+  public_upper_secondary_schools: {type: float64}
+  population_beyond_30min_primary_care: {type: float64}
+  population_beyond_30min_walk_school: {type: float64}
+  communes: {type: int64}
+  health_primary_time_mean_min: {type: float64, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  health_primary_time_median_min: {type: float64, description: Population-weighted median travel time in minutes}
+  health_primary_pop_share_within_15min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  health_primary_pop_share_within_30min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  health_primary_pop_share_within_60min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  health_primary_pop_beyond_60min: {type: float64, description: WorldPop population farther than 60 minutes}
+  health_primary_walk_time_mean_min: {type: float64, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  health_primary_walk_time_median_min: {type: float64, description: Population-weighted median travel time in minutes}
+  health_primary_walk_pop_share_within_15min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the
+      layer'}
+  health_primary_walk_pop_share_within_30min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the
+      layer'}
+  health_primary_walk_pop_share_within_60min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the
+      layer'}
+  health_primary_walk_pop_beyond_60min: {type: float64, description: WorldPop population farther than 60 minutes}
+  hospital_time_mean_min: {type: float64, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  hospital_time_median_min: {type: float64, description: Population-weighted median travel time in minutes}
+  hospital_pop_share_within_15min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  hospital_pop_share_within_30min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  hospital_pop_share_within_60min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  hospital_pop_beyond_60min: {type: float64, description: WorldPop population farther than 60 minutes}
+  school_any_time_mean_min: {type: float64, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  school_any_time_median_min: {type: float64, description: Population-weighted median travel time in minutes}
+  school_any_pop_share_within_15min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  school_any_pop_share_within_30min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  school_any_pop_share_within_60min: {type: float64, description: '% of WorldPop population within the travel-time threshold of the nearest facility of the layer'}
+  school_any_pop_beyond_60min: {type: float64, description: WorldPop population farther than 60 minutes}
+  school_primary_time_mean_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  school_primary_time_median_min: {type: float64, nullable: true, description: Population-weighted median travel time in minutes}
+  school_primary_pop_share_within_15min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest facility
+      of the layer'}
+  school_primary_pop_share_within_30min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest facility
+      of the layer'}
+  school_primary_pop_share_within_60min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest facility
+      of the layer'}
+  school_primary_pop_beyond_60min: {type: float64, nullable: true, description: WorldPop population farther than 60 minutes}
+  school_lower_secondary_time_mean_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  school_lower_secondary_time_median_min: {type: float64, nullable: true, description: Population-weighted median travel time in minutes}
+  school_lower_secondary_pop_share_within_15min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest
+      facility of the layer'}
+  school_lower_secondary_pop_share_within_30min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest
+      facility of the layer'}
+  school_lower_secondary_pop_share_within_60min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest
+      facility of the layer'}
+  school_lower_secondary_pop_beyond_60min: {type: float64, nullable: true, description: WorldPop population farther than 60 minutes}
+  school_upper_secondary_time_mean_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  school_upper_secondary_time_median_min: {type: float64, nullable: true, description: Population-weighted median travel time in minutes}
+  school_upper_secondary_pop_share_within_15min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest
+      facility of the layer'}
+  school_upper_secondary_pop_share_within_30min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest
+      facility of the layer'}
+  school_upper_secondary_pop_share_within_60min: {type: float64, nullable: true, description: '% of WorldPop population within the travel-time threshold of the nearest
+      facility of the layer'}
+  school_upper_secondary_pop_beyond_60min: {type: float64, nullable: true, description: WorldPop population farther than 60 minutes}
+  doctors_2sfca_per_10k: {type: float64, description: 'Two-step floating catchment supply per 10,000 inhabitants'}
+  primary_schools_2sfca_per_10k: {type: float64, description: 'Two-step floating catchment supply per 10,000 inhabitants'}
+  school_primary_distance_population_share: {type: float64, description: '% of the unit''s population covered by the school distance statistics'}
+  school_lower_secondary_distance_population_share: {type: float64, description: '% of the unit''s population covered by the school distance statistics'}
+  school_upper_secondary_distance_population_share: {type: float64, description: '% of the unit''s population covered by the school distance statistics'}
+  school_distance_population_share: {type: float64, description: '% of the unit''s population covered by the school distance statistics'}
+  population_density_km2: {type: float64}
+  health_facilities_per_10k: {type: float64, description: 'Count per 10,000 WorldPop inhabitants'}
+  doctors_per_10k: {type: float64, description: 'Count per 10,000 WorldPop inhabitants'}
+  paramedics_per_10k: {type: float64, description: 'Count per 10,000 WorldPop inhabitants'}
+  hospital_beds_per_10k: {type: float64, description: 'Count per 10,000 WorldPop inhabitants'}
+  population_per_primary_care_facility: {type: float64, description: WorldPop inhabitants per facility located in the unit}
+  population_per_public_primary_school: {type: float64, description: WorldPop inhabitants per facility located in the unit}
+  method_version: {type: string}
+checks: [Keys are unique., Population totals equal the WorldPop total of cells inside commune polygons., Coverage shares are within 0-100 and nested (15 <= 30 <=
+    60 minutes)., School distance fields are null where fewer than 50% of roster schools have coordinates., 'Travel times are theoretical free-flow times, not observed
+    availability.', 'Index weights are regression estimates on 146 communes: associations, not causal effects.']

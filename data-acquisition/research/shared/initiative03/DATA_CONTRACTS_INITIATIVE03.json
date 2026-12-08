@@ -1,0 +1,439 @@
+{
+  "contract_version": "0.1.0",
+  "snapshot_date": "2026-11-26",
+  "status": "research_draft",
+  "publication_allowed": false,
+  "expected_economic_rows": 3097,
+  "contracts": [
+    {
+      "dataset_id": "hcp",
+      "path": "staging/hcp/hcp_complement_candidates.parquet",
+      "expected_snapshot_rows": 1968,
+      "local_snapshot_rows": 1968,
+      "business_key": [
+        "region_key",
+        "indicator",
+        "year",
+        "publication_vintage",
+        "unit"
+      ],
+      "metrics": {
+        "gdp_nominal": "MDH",
+        "gdp_national_share": "%",
+        "gdp_per_capita": "DH/person",
+        "gdp_real_growth": "%",
+        "gdp_growth_contribution": "pp",
+        "household_consumption": "MDH",
+        "consumption_national_share": "%",
+        "consumption_per_capita": "DH/person",
+        "va_primary": "MDH",
+        "va_secondary": "MDH",
+        "va_tertiary": "MDH",
+        "net_product_taxes": "MDH",
+        "gdp_primary_share": "%",
+        "gdp_secondary_share": "%",
+        "gdp_tertiary_share": "%",
+        "gdp_net_taxes_share": "%",
+        "national_primary_va_share": "%",
+        "national_secondary_va_share": "%",
+        "national_tertiary_va_share": "%",
+        "national_net_taxes_share": "%"
+      },
+      "grain": "region",
+      "frequency": "annual",
+      "required_columns": [
+        "region_key",
+        "indicator",
+        "year",
+        "publication_vintage",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Keep all vintages; accounting base unknown; use business key not local observation_id."
+      ]
+    },
+    {
+      "dataset_id": "ipai",
+      "path": "staging/ipai/ipai_complement_candidates.parquet",
+      "expected_snapshot_rows": 182,
+      "local_snapshot_rows": 182,
+      "business_key": [
+        "geo_type",
+        "geo_code",
+        "period",
+        "indicator",
+        "category",
+        "unit"
+      ],
+      "metrics": {
+        "property_price_qoq": "%",
+        "property_price_yoy": "%",
+        "property_transactions_qoq": "%"
+      },
+      "grain": "city",
+      "frequency": "quarterly",
+      "required_columns": [
+        "geo_type",
+        "geo_code",
+        "period",
+        "indicator",
+        "category",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 11,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Keep QoQ and YoY and category distinct; nulls as published; no index level."
+      ]
+    },
+    {
+      "dataset_id": "tangermed",
+      "path": "staging/tangermed/tangermed_complement_candidates.parquet",
+      "expected_snapshot_rows": 27,
+      "local_snapshot_rows": 27,
+      "business_key": [
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation"
+      ],
+      "metrics": {
+        "container_throughput": "TEU",
+        "total_cargo": "tonnes",
+        "tir_trucks": "count",
+        "passengers": "count",
+        "new_vehicles": "count",
+        "ship_calls": "count",
+        "mega_ship_calls": "count",
+        "dry_bulk": "tonnes",
+        "liquid_bulk": "tonnes",
+        "passenger_cars": "count",
+        "renault_export_vehicles": "count",
+        "stellantis_export_vehicles": "count",
+        "transshipment_vehicles": "count",
+        "imported_vehicles": "count",
+        "revenue": "MDH",
+        "realized_investment": "MDH",
+        "financial_debt": "MDH"
+      },
+      "grain": "port_complex",
+      "frequency": "annual",
+      "required_columns": [
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "value",
+        "unit",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Rounded tonnage and approximate counts retain precision; do not merge ANP Tanger Ville with Tanger Med."
+      ]
+    },
+    {
+      "dataset_id": "tourism",
+      "path": "staging/tourism/tourism_complement_candidates.parquet",
+      "expected_snapshot_rows": 525,
+      "local_snapshot_rows": 525,
+      "business_key": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "publication_vintage",
+        "unit"
+      ],
+      "metrics": {
+        "hotel_nights": "night",
+        "hotel_occupancy_rate": "%",
+        "average_stay_duration": "night"
+      },
+      "grain": "tourism_destination",
+      "frequency": "monthly/YTD",
+      "required_columns": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "publication_vintage",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Preserve vintage and aggregation; no equivalence to province; OCR pending visual review."
+      ]
+    },
+    {
+      "dataset_id": "anp",
+      "path": "staging/anp/anp_complement_candidates.parquet",
+      "expected_snapshot_rows": 70,
+      "local_snapshot_rows": 70,
+      "business_key": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "publication_vintage",
+        "unit"
+      ],
+      "metrics": {
+        "total_passengers_including_cruise": "count",
+        "cruise_passengers": "count",
+        "passenger_entries": "count",
+        "passenger_exits": "count"
+      },
+      "grain": "port",
+      "frequency": "YTD/annual",
+      "required_columns": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "publication_vintage",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Preserve vintage and aggregation; no equivalence to province; OCR pending visual review."
+      ]
+    },
+    {
+      "dataset_id": "ompic_annual",
+      "path": "staging/ompic/ompic_annual_candidates.parquet",
+      "expected_snapshot_rows": 21,
+      "local_snapshot_rows": 21,
+      "business_key": [
+        "geo_type",
+        "geography",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "publication_vintage",
+        "unit"
+      ],
+      "metrics": {
+        "new_legal_entities": "count",
+        "new_natural_person_businesses": "count",
+        "new_businesses_total": "count"
+      },
+      "grain": "region",
+      "frequency": "annual",
+      "required_columns": [
+        "geo_type",
+        "geography",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "publication_vintage",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Total derived PM + PP; monthly only from consecutive same-year YTD; annual and December YTD not additive; dates from RCC section not cover title."
+      ]
+    },
+    {
+      "dataset_id": "ompic_ytd",
+      "path": "staging/ompic/ompic_ytd_complement_candidates.parquet",
+      "expected_snapshot_rows": 6,
+      "local_snapshot_rows": 6,
+      "business_key": [
+        "geo_type",
+        "geography",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "unit"
+      ],
+      "metrics": {
+        "new_legal_entities": "count",
+        "new_natural_person_businesses": "count",
+        "new_businesses_total": "count"
+      },
+      "grain": "region",
+      "frequency": "ytd",
+      "required_columns": [
+        "geo_type",
+        "geography",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Total derived PM + PP; monthly only from consecutive same-year YTD; annual and December YTD not additive; dates from RCC section not cover title."
+      ]
+    },
+    {
+      "dataset_id": "ompic_monthly",
+      "path": "staging/ompic/ompic_monthly_complement_candidates.parquet",
+      "expected_snapshot_rows": 9,
+      "local_snapshot_rows": 6,
+      "business_key": [
+        "geo_type",
+        "geography",
+        "indicator",
+        "period",
+        "aggregation",
+        "unit"
+      ],
+      "metrics": {
+        "new_legal_entities": "count",
+        "new_natural_person_businesses": "count",
+        "new_businesses_total": "count"
+      },
+      "grain": "region",
+      "frequency": "monthly",
+      "required_columns": [
+        "geo_type",
+        "geography",
+        "indicator",
+        "period",
+        "aggregation",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Total derived PM + PP; monthly only from consecutive same-year YTD; annual and December YTD not additive; dates from RCC section not cover title."
+      ]
+    },
+    {
+      "dataset_id": "bam",
+      "path": "staging/bam/bam_complement_candidates.parquet",
+      "expected_snapshot_rows": 80,
+      "local_snapshot_rows": 80,
+      "business_key": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "period",
+        "unit"
+      ],
+      "metrics": {
+        "bank_branches": "count"
+      },
+      "grain": "banking_locality",
+      "frequency": "end_of_month",
+      "required_columns": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "period",
+        "unit",
+        "value",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Preserve native codes; compare to consolidated finance ignoring category then inherit unique native category; Gueznaia excluded."
+      ]
+    },
+    {
+      "dataset_id": "dam",
+      "path": "staging/maadialna/dam_stock_complement_candidates.parquet",
+      "expected_snapshot_rows": 209,
+      "local_snapshot_rows": 209,
+      "business_key": [
+        "geo_code",
+        "indicator",
+        "period"
+      ],
+      "metrics": {
+        "dam_water_stock": "million_m3"
+      },
+      "grain": "dam",
+      "frequency": "daily_snapshot",
+      "required_columns": [
+        "geo_code",
+        "indicator",
+        "period",
+        "value",
+        "unit",
+        "quality_status",
+        "observation_type"
+      ],
+      "value_null_count_snapshot": 0,
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false,
+      "rules": [
+        "Loukkos basin not region; stock not flow; OCR source preserved; no derived rate without capacity; 18 Nov Dar Khroufa corrected visually."
+      ]
+    }
+  ],
+  "reference_tables": [
+    {
+      "path": "staging/geography/province_reference_candidates.parquet",
+      "rows": 8,
+      "key": [
+        "province_code_candidate"
+      ]
+    },
+    {
+      "path": "staging/geography/source_geography_crosswalk.csv",
+      "rows": 14,
+      "key": [
+        "source",
+        "source_geo_type",
+        "source_geo_identifier"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "publisher": "Bank Al-Maghrib",
+    "source_document": "Répartition par rayon action  des dépôts et crédits 06-2026.pdf",
+    "sha256": "78253e4070ece3c4ed7bddb691ff9291e59e158af02e338ca8d437d7d7f3f919",
+    "file": "raw\\bam\\78253e4070ece3c4ed7bddb691ff9291e59e158af02e338ca8d437d7d7f3f919\\Répartition par rayon action  des dépôts et crédits 06-2026.pdf",
+    "published_at": null,
+    "acquisition_method": "repository_archive"
+  },
+  {
+    "publisher": "Bank Al-Maghrib / ANCFCC",
+    "source_document": "DERI-IPAI Q3 2026 ANG.pdf",
+    "sha256": "15455cc9e7b7990416b21983b32ecb5b361910311177954d840015c9e0034041",
+    "file": "raw\\ipai\\15455cc9e7b7990416b21983b32ecb5b361910311177954d840015c9e0034041\\DERI-IPAI Q3 2026 ANG.pdf",
+    "published_at": null,
+    "acquisition_method": "repository_archive"
+  }
+]

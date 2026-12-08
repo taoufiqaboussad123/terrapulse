@@ -1,0 +1,40 @@
+dataset: public_school_counts
+status: draft
+file: public_school_counts.parquet
+grain: One published public-school count per source release, province or prefecture, reference year and school level.
+key: [source_dataset, source_release_id, source_region_code, source_province_code, reference_year, school_level]
+
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  publisher: Morocco Ministry of National Education, Preschool and Sports (attributed in CSV)
+  source: etablissements-scolaires-publics-par-province-maroc-2026.csv
+  source_region_code: "01."
+  reference_year: 2026
+  release_date: null
+  units: public school establishments
+  source_columns:
+    total: total
+    primary: primaire
+    lower_secondary: collegial
+    upper_secondary: qualifiant
+
+columns:
+  source_dataset: {type: string}
+  source_release_id: {type: string}
+  source_row_ref: {type: string}
+  source_region_code: {type: string}
+  source_province_code: {type: string}
+  source_province_name: {type: string}
+  school_level: {type: string}
+  geo_match_method: {type: string}
+  reference_year: {type: int64}
+  school_count: {type: int64, nullable: true}
+  geo_id: {type: string, nullable: true}
+  geography_vintage: {type: string, nullable: true}
+
+checks:
+  - Require unique keys and four levels per province or prefecture.
+  - Require eight provinces or prefectures for the reviewed source.
+  - Preserve blanks as null and reported zero as zero.
+  - Require nonnegative counts and check complete totals against the component sum.
+  - Preserve source geographic codes as text and leave canonical geography unresolved pending crosswalk review.

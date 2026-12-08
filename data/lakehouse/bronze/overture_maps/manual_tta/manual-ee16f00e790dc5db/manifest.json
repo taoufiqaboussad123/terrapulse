@@ -1,0 +1,90 @@
+{
+  "snapshot_id": "manual-ee16f00e790dc5db",
+  "status": "manual_silver_intake_release_unknown",
+  "imported_at": "2026-12-02T16:51:58.878339+00:00",
+  "source_release": null,
+  "release_date": null,
+  "observation_period": null,
+  "upstream_retrieved_at": null,
+  "method": "Byte-preserving intake; no clipping, normalization or imputation.",
+  "bronze_archive": "data/lakehouse/bronze/overture_maps/manual_tta/manual-ee16f00e790dc5db",
+  "files": {
+    "tta_building.parquet": "26a67239bc112d7ce76bfb6bd699a90b1d863a3853e8f83d51d13391dc07ee5f",
+    "tta_building_manquants.csv": "0d894648dd4731e7905a6f0b9a874e6bd39ec6de92f1a2b95d579baa7b531d01",
+    "tta_place.parquet": "ecf2a12de89ca4a9e04c04aab09e7fa629ca731424cced395f4c8799a27e67c5",
+    "tta_place_manquants.csv": "70514b6091a241f1c107ffa52e69359bdd706463cb546253b5688be51f9aa320"
+  },
+  "checks": {
+    "building": {
+      "rows": 770027,
+      "unique_ids": 770027,
+      "invalid_geometries": 0,
+      "invalid_confidence": 0,
+      "null_counts": {
+        "id": 0,
+        "names": 769126,
+        "sources": 0,
+        "level": 769827,
+        "height": 769846,
+        "min_height": 769999,
+        "is_underground": 0,
+        "num_floors": 769653,
+        "num_floors_underground": 770026,
+        "min_floor": 770027,
+        "subtype": 766536,
+        "class": 767050,
+        "facade_color": 770023,
+        "facade_material": 770025,
+        "roof_material": 770027,
+        "roof_shape": 770026,
+        "roof_direction": 770027,
+        "roof_orientation": 770027,
+        "roof_color": 770018,
+        "roof_height": 770027,
+        "geometry": 0,
+        "has_parts": 0,
+        "version": 0
+      },
+      "bbox": [
+        -6.2403799,
+        34.5055243,
+        -3.805457,
+        35.9210862
+      ]
+    },
+    "place": {
+      "rows": 16444,
+      "unique_ids": 16444,
+      "invalid_geometries": 0,
+      "invalid_confidence": 0,
+      "null_counts": {
+        "id": 0,
+        "geometry": 0,
+        "confidence": 0,
+        "websites": 11591,
+        "emails": 9440,
+        "socials": 348,
+        "phones": 5130,
+        "brand": 553,
+        "addresses": 0,
+        "names": 0,
+        "sources": 0,
+        "operating_status": 16121,
+        "basic_category": 684,
+        "taxonomy": 684,
+        "version": 0
+      },
+      "bbox": [
+        -6.2275,
+        34.513333333333,
+        -3.81833034,
+        35.92018445
+      ]
+    }
+  },
+  "missingness_csv_status": "Teammate-supplied diagnostics; full exact null counts independently recomputed in checks.",
+  "contracts": {
+    "building": "data/contracts-new/overture_tta_buildings.yaml",
+    "place": "data/contracts-new/overture_tta_places.yaml"
+  }
+}

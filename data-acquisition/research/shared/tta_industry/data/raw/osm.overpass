@@ -1,0 +1,8 @@
+[out:json][timeout:100][bbox:34.4,-6.3,36.0,-2.4];
+(
+ nwr["landuse"="industrial"];
+ nwr["man_made"="works"];
+ nwr["industrial"]["name"];
+ nwr["craft"~"^(dressmaker|tailor|weaver|shoemaker|textile|embroiderer)$"];
+);
+out geom;

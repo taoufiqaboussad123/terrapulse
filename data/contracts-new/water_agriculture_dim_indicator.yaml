@@ -1,0 +1,45 @@
+dataset: water_agriculture_dim_indicator
+status: draft
+layer: gold
+file: dim_indicator.parquet
+path: data/lakehouse/gold/water_agriculture/dim_indicator.parquet
+grain: One indicator and method version.
+key:
+- kpi_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: Reference
+columns:
+  kpi_id:
+    type: string
+    description: Key to dim_indicator
+  domain:
+    type: string
+    description: climat, eau or agriculture
+  label_fr:
+    type: string
+    description: French label
+  unit:
+    type: string
+    description: Canonical unit of value
+  priority:
+    type: string
+    description: P0 core, P1 advanced
+  observation_type:
+    type: string
+    description: official, official_candidate, satellite_estimate, reanalysis, simulation or derived
+  aggregation:
+    type: string
+    description: How the value may be aggregated over space; none means recompute it
+  baseline:
+    type: string
+    description: Reference period
+  definition_fr:
+    type: string
+    description: French definition and limits
+  method_version:
+    type: string
+    description: Version of the calculation

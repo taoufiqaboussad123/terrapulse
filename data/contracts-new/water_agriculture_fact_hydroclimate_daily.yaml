@@ -1,0 +1,100 @@
+dataset: water_agriculture_fact_hydroclimate_daily
+status: draft
+layer: gold
+file: fact_hydroclimate_daily/year=YYYY/part.parquet
+path: data/lakehouse/gold/water_agriculture/fact_hydroclimate_daily
+grain: One territory, day and source. Columns a source does not provide are null.
+key:
+- geo_id
+- date
+- source_id
+- mask_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: See observation_type and source_id in each row
+columns:
+  date:
+    type: date32[day]
+    description: UTC day
+  geo_id:
+    type: string
+    description: Territory, key to dim_territory
+  rain_mm:
+    type: double
+    description: Daily rain, territory mean
+  rain_7d_mm:
+    type: double
+    description: Rain of the last 7 days, complete windows (CHIRPS)
+  rain_30d_mm:
+    type: double
+    description: Rain of the last 30 days (CHIRPS)
+  rain_90d_mm:
+    type: double
+    description: Rain of the last 90 days (CHIRPS)
+  dry_spell_days:
+    type: double
+    description: Days in a row below 1 mm up to this day (CHIRPS)
+  wet_spell_days:
+    type: double
+    description: Days in a row at 1 mm or more up to this day (CHIRPS)
+  coverage:
+    type: double
+    description: Share of the territory covered by cells that hold data, 0 to 1
+  source_id:
+    type: string
+    description: Source, key to fact_source_health
+  peak_30min_mmh:
+    type: double
+    description: Highest half-hour intensity of the territory mean, mm/h (IMERG)
+  peak_1h_mm:
+    type: double
+    description: Highest complete 1 h total ending this day, mm (IMERG)
+  peak_3h_mm:
+    type: double
+    description: Same, 3 h
+  peak_6h_mm:
+    type: double
+    description: Same, 6 h
+  peak_24h_mm:
+    type: double
+    description: Same, 24 h
+  temporal_coverage:
+    type: double
+    description: Share of the 48 half-hours present (IMERG); rain_mm is null below 1
+  t_mean_c:
+    type: double
+    description: Mean of the 24 hourly air temperatures at 2 m (ERA5-Land)
+  t_min_c:
+    type: double
+    description: Mean over the territory of each cell minimum
+  t_max_c:
+    type: double
+    description: Mean over the territory of each cell maximum
+  vpd_kpa:
+    type: double
+    description: Vapour pressure deficit, computed each hour then averaged
+  soil_7_28cm_m3m3:
+    type: double
+    description: Soil water, 7 to 28 cm
+  soil_0_100cm_m3m3:
+    type: double
+    description: 0.07 x layer 1 + 0.21 x layer 2 + 0.72 x layer 3
+  soil_0_100cm_percentile:
+    type: double
+    description: Percentile among the days within 15 days of the same date, 2001-2020
+  mask_id:
+    type: string
+    description: all_land, or cropland (share of ESA WorldCover 2021 class 40 in each 100 m cell; generic cropland, not a crop map)
+  source_release_id:
+    type: string
+    description: sha256 over the list of input file hashes of the source
+  method_version:
+    type: string
+    description: Version of the calculation
+  run_id:
+    type: string
+    description: Build time, UTC
+storage: Outside Git; rebuild with the scripts of data-acquisition/research/shared/water_agriculture

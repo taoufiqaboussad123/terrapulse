@@ -1,0 +1,5 @@
+﻿sheet,rows,columns,non_empty_cells,file,source_document,sha256,quality_status
+Trafic aérien par aéroport,34,19,405,sheet_001.csv,Dossier+communication+Octobre+2026.xlsx,35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d,pending_review
+Ventilation nat-inter,32,17,375,sheet_002.csv,Dossier+communication+Octobre+2026.xlsx,35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d,pending_review
+Ventilation par région,95,7,394,sheet_003.csv,Dossier+communication+Octobre+2026.xlsx,35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d,pending_review
+Top 5 des routes,63,3,132,sheet_004.csv,Dossier+communication+Octobre+2026.xlsx,35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d,pending_review

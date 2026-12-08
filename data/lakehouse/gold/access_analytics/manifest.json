@@ -1,0 +1,55 @@
+{
+  "method_version": "access_analytics_v0.2.0",
+  "status": "research_candidate",
+  "population_source": "WorldPop R2025A constrained 100 m, 2025",
+  "population_total": 3001056.3326011417,
+  "road_network": {
+    "pbf_file": "morocco-261201.osm.pbf",
+    "pbf_sha256": "66b1fc1fca6b3d6043af0506b26e105b564dc09623185a8d20290db1f212bf51",
+    "nodes": 2762540,
+    "km": 47369
+  },
+  "assumptions": {
+    "car_kmh": {
+      "motorway": 100,
+      "trunk": 80,
+      "primary": 65,
+      "secondary": 55,
+      "tertiary": 45,
+      "unclassified": 35,
+      "residential": 25,
+      "living_street": 15,
+      "service": 20,
+      "track": 15,
+      "road": 30
+    },
+    "walk_kmh": 4.5,
+    "access_leg_detour": 1.3,
+    "thresholds_min": [
+      15,
+      30,
+      60
+    ],
+    "2sfca_catchment_min": {
+      "doctors_car": 30,
+      "primary_schools_walk": 30
+    }
+  },
+  "inputs": {
+    "data/lakehouse/silver/wordpop/mar_pop_2025_CN_100m_R2025A_v1_tta.tif": "9d637d69b3428985d003eac02097937e248adc4b563589d7bd7ddeb1509f56a6",
+    "data/lakehouse/candidates/ministry_health_facilities/tta-74a81fc5ef9ccd29/ministry_health_facilities.geoparquet": "108437666cc37a71b4936bcc4e5df5b41e279346a651d6fe3ae916b6d72a5490",
+    "data/lakehouse/candidates/school_roster/tta-08a1a22c2941d379/school_roster.geoparquet": "b28a75d95238429ee66ab54b3e2fc0ae307443f5a167bff8ad4192c5274745f3",
+    "data/lakehouse/candidates/schools/tta-7b68b707690e67d1/school_facilities.geoparquet": "18380da000baa563b141fa83e818b127a1a96f4213ebef61157dbf357f1d7d82",
+    "data/lakehouse/silver/hcp/pauvrete_multidimensionnelle_2025.xls": "b9a1a1d474ad93ef982f6e14e21ea22859f47eac1acd5d035771e23e6658c2c6",
+    "data/lakehouse/silver/administrative_geography/tta-local-v1-bff6f82cc0895ee1/admin_areas.parquet": "1bdcf1b6baf299be5e6542bc34658e1045b0d0ac8645384e5431bee1b43664c1",
+    "data/lakehouse/silver/administrative_geography/tta-local-v1-bff6f82cc0895ee1/admin_boundaries.geoparquet": "31679861a7742765a333d62665c4facc7e7c1dedb2bf3a58ff34e292ce4c0a9a"
+  },
+  "rows": {
+    "communes": 146,
+    "territories": 9,
+    "facilities": 1179,
+    "grid_cells": 12468,
+    "sites": 30,
+    "estimates": 40
+  }
+}

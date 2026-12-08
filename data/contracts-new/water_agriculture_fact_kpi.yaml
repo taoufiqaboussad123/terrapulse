@@ -1,0 +1,79 @@
+dataset: water_agriculture_fact_kpi
+status: draft
+layer: gold
+file: fact_kpi.parquet
+path: data/lakehouse/gold/water_agriculture/fact_kpi.parquet
+grain: One indicator, territory, period, category, source and mask.
+key:
+- kpi_id
+- geo_id
+- period_start
+- period_end
+- frequency
+- category
+- source_id
+- mask_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: See observation_type and source_id in each row
+columns:
+  kpi_id:
+    type: string
+    description: Key to dim_indicator
+  geo_id:
+    type: string
+    description: Territory, key to dim_territory
+  period_start:
+    type: date32[day]
+    description: First day, inclusive
+  period_end:
+    type: date32[day]
+    description: Day after the last day, exclusive
+  frequency:
+    type: string
+    description: monthly, annual, campaign (September to August), campaign_to_date, season, multi_campaign, census, daily or whole_record
+  category:
+    type: string
+    description: 'all, or the breakdown: crop, urban/rural, dam or intake, spell window, flow quantile'
+  source_id:
+    type: string
+    description: Source, key to fact_source_health
+  mask_id:
+    type: string
+    description: all_land, or cropland (share of ESA WorldCover 2021 class 40 in each 100 m cell; generic cropland, not a crop map)
+  value:
+    type: double
+    description: Null when coverage is below 0.5 or an input is missing; never zero for missing
+  unit:
+    type: string
+    description: Canonical unit of value
+  coverage:
+    type: double
+    description: Share of the territory covered by cells that hold data, 0 to 1
+  quality_status:
+    type: string
+    description: valid, partial_coverage (0.5 to 0.9), insufficient_coverage (below 0.5, value withheld) or pending_visual_review (scanned bulletin)
+  maturity:
+    type: string
+    description: final, provisional, revised or unknown (the source file does not say)
+  observation_type:
+    type: string
+    description: official, official_candidate, satellite_estimate, reanalysis, simulation or derived
+  geometry_version:
+    type: string
+    description: Boundary release used
+  source_release_id:
+    type: string
+    description: sha256 over the list of input file hashes of the source
+  is_current:
+    type: bool
+    description: True for the current row of a key; this release holds one vintage only
+  method_version:
+    type: string
+    description: Version of the calculation
+  run_id:
+    type: string
+    description: Build time, UTC

@@ -1,0 +1,163 @@
+{
+  "dataset_id": "ompic_annual",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "OMPIC",
+  "grain": "One annual registration measure per region, reference year window and publication vintage.",
+  "geography": "The delivered rows concern Tanger-Tetouan-Al Hoceima.",
+  "frequency": "annual",
+  "unique_key": [
+    "geo_type",
+    "geography",
+    "indicator",
+    "period_start",
+    "period_end",
+    "aggregation",
+    "publication_vintage",
+    "unit"
+  ],
+  "columns": {
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Publisher of the source measure."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source reporting geography type."
+    },
+    "geography": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Readable reporting geography as retained by the extraction."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Metric code from the indicator unit registry."
+    },
+    "period_start": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive start of the observation window."
+    },
+    "period_end": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive end of the observation window."
+    },
+    "aggregation": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Reporting window or aggregation as recorded by the source."
+    },
+    "value": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Value in the registered unit."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized unit from the indicator unit registry."
+    },
+    "publication_vintage": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source bulletin or annual report vintage, distinct from the observation period."
+    },
+    "source_url": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "URL of the original source document when available."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the source document."
+    },
+    "source_page": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Page locator in the primary source document."
+    },
+    "secondary_source_page": {
+      "type": "double",
+      "nullable": true,
+      "description": "Page locator for the secondary input to a derived total."
+    },
+    "published_at": {
+      "type": "null",
+      "nullable": true,
+      "description": "Exact publication date when verified."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Classification of the value as reported, extracted or derived."
+    },
+    "derivation_method": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Calculation applied to the reported inputs, when applicable."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review or quality status retained by the delivery."
+    }
+  },
+  "indicator_units": {
+    "new_legal_entities": "count",
+    "new_natural_person_businesses": "count",
+    "new_businesses_total": "count"
+  },
+  "missing_values": {
+    "value": "Preserve unavailable and suppressed values as null when present. Leave missing source periods absent.",
+    "metadata": "Leave unknown publication dates and unavailable source locators null."
+  },
+  "versioning": {
+    "contract_version": "Version of schema and semantics.",
+    "snapshot_id": "Identify each delivery separately. Preserve source hashes and vintages."
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/silver/ompic/business_registrations/ompic_annual_candidates.parquet",
+    "rows": 21,
+    "sha256": "65484199d64d4dde4d9609a90bef059410087c086450c7f5f39d6581dddc91c7",
+    "snapshot_id": "initiative03-2026-11-26",
+    "status": "research_candidate",
+    "research_path": "data-acquisition/research/shared/initiative03/staging/ompic/ompic_annual_candidates.parquet"
+  },
+  "validation": [
+    "Require unique non-null keys and correct indicator units.",
+    "Total derived PM + PP; monthly only from consecutive same-year YTD; annual and December YTD not additive; dates from RCC section not cover title.",
+    "Require January through December windows and non-negative counts. Verify total equals legal entities plus natural persons within each vintage."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "publisher": "OMPIC",
+        "geo_type": "region",
+        "geography": "Tanger-Tetouan-Al Hoceima",
+        "indicator": "new_legal_entities",
+        "period_start": "2018-01-01",
+        "period_end": "2018-12-31",
+        "aggregation": "annual",
+        "value": 5447,
+        "unit": "count",
+        "publication_vintage": "2022",
+        "source_url": "https://www.ompic.ma/sites/default/files/Rapport%20d%27activit%C3%A9%202022.pdf",
+        "sha256": "dd097b7001ba27552e370438a42a5d2196bd5f29ce08e070229d19fa71dc840a",
+        "source_page": 27,
+        "secondary_source_page": null,
+        "published_at": null,
+        "observation_type": "official_candidate",
+        "derivation_method": null,
+        "quality_status": "pending_semantic_review"
+      }
+    }
+  ]
+}

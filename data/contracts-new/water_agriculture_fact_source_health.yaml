@@ -1,0 +1,54 @@
+dataset: water_agriculture_fact_source_health
+status: draft
+layer: gold
+file: fact_source_health.parquet
+path: data/lakehouse/gold/water_agriculture/fact_source_health.parquet
+grain: One source in this release.
+key:
+- source_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: See observation_type and source_id in each row
+columns:
+  source_id:
+    type: string
+    description: Source, key to fact_source_health
+  observation_start:
+    type: date32[day]
+    description: First observation in this release
+  observation_end:
+    type: date32[day]
+    description: Day after the last observation
+  source_release_id:
+    type: string
+    description: sha256 over the list of input file hashes of the source
+  files:
+    type: int64
+    description: Input files
+  bytes:
+    type: int64
+    description: Input size
+  age_days:
+    type: int64
+    description: Days from observation_end to the build, not from the download
+  proposed_check:
+    type: string
+    description: Proposed polling; no automatic refresh exists yet
+  freshness:
+    type: string
+    description: latest_available, stale or historical_only
+  stale_after_days:
+    type: int64
+    description: 'Provisional threshold: provider delays have not been measured'
+  missing_rain_days:
+    type: int64
+    description: Days without a complete rain value in the region
+  processed_at:
+    type: timestamp[us, tz=UTC]
+    description: Build time, UTC
+  run_id:
+    type: string
+    description: Build time, UTC

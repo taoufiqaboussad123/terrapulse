@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TTA industry atlas</title>
+<link rel="stylesheet" href="leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#193733;font:15px system-ui}header{background:#153b37;color:white;padding:20px 25px}h1,h2,p{margin:0 0 8px}h1{font-size:25px}main{display:grid;grid-template-columns:minmax(265px,330px) 1fr;min-height:82vh}aside{padding:20px;overflow:auto;max-height:85vh}#map{height:85vh;background:#dce9e8}fieldset{border:1px solid #a9bbb6;margin:0 0 12px}fieldset label,aside>label{display:block;margin:7px 0}select{display:block;width:100%;padding:7px;margin:4px 0 12px}button{cursor:pointer}#unlocated button{display:block;background:white;border:1px solid #cad6d3;padding:8px;margin:4px 0;text-align:left;width:100%}dl{margin:0;overflow-wrap:anywhere}dt{font-weight:bold;margin-top:6px}dd{margin:0}.swatch{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px}.textile{background:#aa375f}.industry{background:#08766a}@media(max-width:700px){main{display:flex;flex-direction:column-reverse}#map{height:57vh}aside{max-height:none}}
+</style>
+<header><h1>TTA industry atlas</h1><p>Industrial estates, manufacturing sites and HCP commune statistics</p></header>
+<main><aside>
+<fieldset><legend>Layers</legend><label><input type="checkbox" id="communes" checked> Communes</label><label><input type="checkbox" id="provinces" checked> Provinces and prefectures</label><label><input type="checkbox" id="sites" checked> Industrial sites</label><label><input type="checkbox" id="basemap"> OpenStreetMap basemap</label></fieldset>
+<label>Province or prefecture<select id="province"><option value="">All territories</option></select></label>
+<label>Sector<select id="sector"><option value="">All sectors</option></select></label>
+<label>Textile sub-sector<select id="subsector"><option value="">All sub-sectors</option></select></label>
+<p><span class="swatch textile"></span>Textile activity or zone vocation</p>
+<p><span class="swatch industry"></span>Other or unspecified industry</p>
+<p>Commune shading shows CEE industry counts in bands of 0–24, 25–99, 100–249, 250–999 and 1,000+.</p>
+<p id="status" role="status">Loading the atlas…</p>
+<h2>Feature details</h2><div id="details">Select a commune, boundary or site.</div>
+<div id="unlocated"></div>
+</aside><div id="map" aria-label="Interactive map of TTA"></div></main>
+<script src="leaflet.js"></script>
+<script src="snapshot.js"></script>
+<script src="atlas.js"></script>
+</html>

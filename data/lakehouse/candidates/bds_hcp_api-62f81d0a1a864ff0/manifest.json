@@ -1,0 +1,4485 @@
+{
+  "snapshot_id": "bds_hcp_api-62f81d0a1a864ff0",
+  "status": "candidate_export",
+  "contracts_approved": true,
+  "publisher": "Haut-Commissariat au Plan (HCP)",
+  "created_at_utc": "2026-11-26T13:19:39.057048+00:00",
+  "datasets": {
+    "hcp_bds_cereal_area": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "I4343",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/I4343",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/I4343.json",
+      "source_sha256": "5400ec25ad0bf9dfc478e8cae711ae438b99d729807b735829538967dbf8639d",
+      "source_release_id": "sha256:5400ec25ad0bf9dfc478e8cae711ae438b99d729807b735829538967dbf8639d",
+      "retrieved_at": "2026-11-25T12:51:28.802404+00:00",
+      "row_count": 2859,
+      "parquet_path": "hcp_bds_cereal_area.parquet",
+      "parquet_sha256": "a34fa79c46d015bfd667dd40dfea741908648827ff262288efed9a85118b6c3b",
+      "source_indicator": {
+        "iid": 456,
+        "code": "I4343",
+        "label": "Superficie cultivée des principales céréales par région et province (ou préfecture)",
+        "metaData": {
+          "unit": "En milliers d'hectares",
+          "frequency": "AI",
+          "source": "Ministère de l'Agriculture, de la Pêche Maritime, du Développent Rural et des Eaux et Forêts",
+          "definitionFr": "Les céréales sont des plantes cultivées principalement pour leurs grains, qui constituent la base de l'alimentation humaine et animale.",
+          "footNotesFr": null,
+          "methodOfCalculationFr": null
+        },
+        "periods": [
+          "2023-2024",
+          "2022-2023",
+          "2021-2022",
+          "2020-2021",
+          "2019-2020",
+          "2018-2019",
+          "2017-2018",
+          "2016-2017",
+          "2015-2016",
+          "2014-2015"
+        ],
+        "dimensions": [
+          {
+            "id": 309,
+            "rank": 1,
+            "label": "Régions et provinces",
+            "modalites": [
+              {
+                "id": 4880,
+                "rank": 1,
+                "label": "Tanger - Tétouan - Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 4881,
+                "rank": 2,
+                "label": "Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 4882,
+                "rank": 3,
+                "label": "Chefchaouen",
+                "total": false
+              },
+              {
+                "id": 4883,
+                "rank": 4,
+                "label": "Fahs-Anjra",
+                "total": false
+              },
+              {
+                "id": 4884,
+                "rank": 5,
+                "label": "Larache",
+                "total": false
+              },
+              {
+                "id": 4885,
+                "rank": 6,
+                "label": "M'Diq-Fnideq",
+                "total": false
+              },
+              {
+                "id": 4886,
+                "rank": 7,
+                "label": "Ouezzane",
+                "total": false
+              },
+              {
+                "id": 4887,
+                "rank": 8,
+                "label": "Tanger-Assilah",
+                "total": false
+              },
+              {
+                "id": 4888,
+                "rank": 9,
+                "label": "Tétouan",
+                "total": false
+              },
+              {
+                "id": 4889,
+                "rank": 10,
+                "label": "Oriental",
+                "total": false
+              },
+              {
+                "id": 4890,
+                "rank": 11,
+                "label": "Berkane",
+                "total": false
+              },
+              {
+                "id": 4891,
+                "rank": 12,
+                "label": "Driouch",
+                "total": false
+              },
+              {
+                "id": 4892,
+                "rank": 13,
+                "label": "Figuig",
+                "total": false
+              },
+              {
+                "id": 4893,
+                "rank": 14,
+                "label": "Guercif",
+                "total": false
+              },
+              {
+                "id": 4894,
+                "rank": 15,
+                "label": "Jerada",
+                "total": false
+              },
+              {
+                "id": 4895,
+                "rank": 16,
+                "label": "Nador",
+                "total": false
+              },
+              {
+                "id": 4896,
+                "rank": 17,
+                "label": "Oujda-Angad",
+                "total": false
+              },
+              {
+                "id": 4897,
+                "rank": 18,
+                "label": "Taourirt",
+                "total": false
+              },
+              {
+                "id": 4898,
+                "rank": 19,
+                "label": "Fès - Meknès",
+                "total": false
+              },
+              {
+                "id": 4899,
+                "rank": 20,
+                "label": "Boulemane",
+                "total": false
+              },
+              {
+                "id": 4900,
+                "rank": 21,
+                "label": "El Hajeb",
+                "total": false
+              },
+              {
+                "id": 4901,
+                "rank": 22,
+                "label": "Fès",
+                "total": false
+              },
+              {
+                "id": 4902,
+                "rank": 23,
+                "label": "Ifrane",
+                "total": false
+              },
+              {
+                "id": 4903,
+                "rank": 24,
+                "label": "Meknès",
+                "total": false
+              },
+              {
+                "id": 4904,
+                "rank": 25,
+                "label": "Moulay Yacoub",
+                "total": false
+              },
+              {
+                "id": 4905,
+                "rank": 26,
+                "label": "Sefrou",
+                "total": false
+              },
+              {
+                "id": 4906,
+                "rank": 27,
+                "label": "Taounate",
+                "total": false
+              },
+              {
+                "id": 4907,
+                "rank": 28,
+                "label": "Taza",
+                "total": false
+              },
+              {
+                "id": 4908,
+                "rank": 29,
+                "label": "Rabat - Salé - Kénitra",
+                "total": false
+              },
+              {
+                "id": 4909,
+                "rank": 30,
+                "label": "Kénitra",
+                "total": false
+              },
+              {
+                "id": 4910,
+                "rank": 31,
+                "label": "Khémisset",
+                "total": false
+              },
+              {
+                "id": 4911,
+                "rank": 32,
+                "label": "Salé",
+                "total": false
+              },
+              {
+                "id": 4912,
+                "rank": 33,
+                "label": "Sidi Kacem",
+                "total": false
+              },
+              {
+                "id": 4913,
+                "rank": 34,
+                "label": "Sidi Slimane",
+                "total": false
+              },
+              {
+                "id": 4914,
+                "rank": 35,
+                "label": "Skhirate-Témara",
+                "total": false
+              },
+              {
+                "id": 4915,
+                "rank": 36,
+                "label": "Béni  Mellal - Khénifra",
+                "total": false
+              },
+              {
+                "id": 4916,
+                "rank": 37,
+                "label": "Azilal",
+                "total": false
+              },
+              {
+                "id": 4917,
+                "rank": 38,
+                "label": "Béni  Mellal",
+                "total": false
+              },
+              {
+                "id": 4918,
+                "rank": 39,
+                "label": "Fquih Ben Salah",
+                "total": false
+              },
+              {
+                "id": 4919,
+                "rank": 40,
+                "label": "Khénifra",
+                "total": false
+              },
+              {
+                "id": 4920,
+                "rank": 41,
+                "label": "Khouribga",
+                "total": false
+              },
+              {
+                "id": 4921,
+                "rank": 42,
+                "label": "Casablanca- Settat",
+                "total": false
+              },
+              {
+                "id": 4922,
+                "rank": 43,
+                "label": "Benslimane",
+                "total": false
+              },
+              {
+                "id": 4923,
+                "rank": 44,
+                "label": "Berrechid",
+                "total": false
+              },
+              {
+                "id": 4924,
+                "rank": 45,
+                "label": "El Jadida",
+                "total": false
+              },
+              {
+                "id": 4925,
+                "rank": 46,
+                "label": "Mediona",
+                "total": false
+              },
+              {
+                "id": 4926,
+                "rank": 47,
+                "label": "Mohammadia",
+                "total": false
+              },
+              {
+                "id": 4927,
+                "rank": 48,
+                "label": "Nouaceur",
+                "total": false
+              },
+              {
+                "id": 4928,
+                "rank": 49,
+                "label": "Settat",
+                "total": false
+              },
+              {
+                "id": 4929,
+                "rank": 50,
+                "label": "Sidi Bennour",
+                "total": false
+              },
+              {
+                "id": 4930,
+                "rank": 51,
+                "label": "Marrakech - Safi",
+                "total": false
+              },
+              {
+                "id": 4931,
+                "rank": 52,
+                "label": "Al Haouz",
+                "total": false
+              },
+              {
+                "id": 4932,
+                "rank": 53,
+                "label": "Chichaoua",
+                "total": false
+              },
+              {
+                "id": 4933,
+                "rank": 54,
+                "label": "El Kelâa des Sraghna",
+                "total": false
+              },
+              {
+                "id": 4934,
+                "rank": 55,
+                "label": "Essaouira",
+                "total": false
+              },
+              {
+                "id": 4935,
+                "rank": 56,
+                "label": "Marrakech",
+                "total": false
+              },
+              {
+                "id": 4936,
+                "rank": 57,
+                "label": "Rehamna",
+                "total": false
+              },
+              {
+                "id": 4937,
+                "rank": 58,
+                "label": "Safi",
+                "total": false
+              },
+              {
+                "id": 4938,
+                "rank": 59,
+                "label": "Youssoufia",
+                "total": false
+              },
+              {
+                "id": 4939,
+                "rank": 60,
+                "label": "Drâa- Tafilalet",
+                "total": false
+              },
+              {
+                "id": 4940,
+                "rank": 61,
+                "label": "Errachidia",
+                "total": false
+              },
+              {
+                "id": 4941,
+                "rank": 62,
+                "label": "Midelt",
+                "total": false
+              },
+              {
+                "id": 4942,
+                "rank": 63,
+                "label": "Ouarzazate",
+                "total": false
+              },
+              {
+                "id": 4943,
+                "rank": 64,
+                "label": "Tinghir",
+                "total": false
+              },
+              {
+                "id": 4944,
+                "rank": 65,
+                "label": "Zagora",
+                "total": false
+              },
+              {
+                "id": 4945,
+                "rank": 66,
+                "label": "Souss - Massa",
+                "total": false
+              },
+              {
+                "id": 4946,
+                "rank": 67,
+                "label": "Agadir-Ida-Ou-Tanane",
+                "total": false
+              },
+              {
+                "id": 4947,
+                "rank": 68,
+                "label": "Chtouka-Aït Baha",
+                "total": false
+              },
+              {
+                "id": 4948,
+                "rank": 69,
+                "label": "Inezgane-Aït Melloul",
+                "total": false
+              },
+              {
+                "id": 4949,
+                "rank": 70,
+                "label": "Taroudant",
+                "total": false
+              },
+              {
+                "id": 4950,
+                "rank": 71,
+                "label": "Tata",
+                "total": false
+              },
+              {
+                "id": 4951,
+                "rank": 72,
+                "label": "Tiznit",
+                "total": false
+              },
+              {
+                "id": 4952,
+                "rank": 73,
+                "label": "Guelmim - Oued Noun",
+                "total": false
+              },
+              {
+                "id": 4953,
+                "rank": 74,
+                "label": "Assa-Zag",
+                "total": false
+              },
+              {
+                "id": 4954,
+                "rank": 75,
+                "label": "Guelmim",
+                "total": false
+              },
+              {
+                "id": 4955,
+                "rank": 76,
+                "label": "Sidi Ifni",
+                "total": false
+              },
+              {
+                "id": 4956,
+                "rank": 77,
+                "label": "Tan-tan",
+                "total": false
+              },
+              {
+                "id": 4957,
+                "rank": 78,
+                "label": "Total",
+                "total": true
+              }
+            ]
+          },
+          {
+            "id": 310,
+            "rank": 2,
+            "label": "Type de céréale",
+            "modalites": [
+              {
+                "id": 4958,
+                "rank": 1,
+                "label": "Blé dur",
+                "total": false
+              },
+              {
+                "id": 4959,
+                "rank": 2,
+                "label": "Blé tendre",
+                "total": false
+              },
+              {
+                "id": 4960,
+                "rank": 3,
+                "label": "Orge",
+                "total": false
+              },
+              {
+                "id": 4961,
+                "rank": 4,
+                "label": "Maïs",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1794924397882
+      },
+      "source_footnotes": {}
+    },
+    "hcp_bds_cereal_production": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "I4341",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/I4341",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/I4341.json",
+      "source_sha256": "481de07f054163c8a3af24c36214db26aea289a31b5ab1bb20e04d657370ce6b",
+      "source_release_id": "sha256:481de07f054163c8a3af24c36214db26aea289a31b5ab1bb20e04d657370ce6b",
+      "retrieved_at": "2026-11-25T12:51:33.736956+00:00",
+      "row_count": 2818,
+      "parquet_path": "hcp_bds_cereal_production.parquet",
+      "parquet_sha256": "22fd66f2be8905b81ffda6ad42f800fae79088a686b4fc6ecdf756647615d0b2",
+      "source_indicator": {
+        "iid": 458,
+        "code": "I4341",
+        "label": "Production des principales céréales par région et province (ou préfecture)",
+        "metaData": {
+          "unit": "En milliers de quintaux",
+          "frequency": "AI",
+          "source": "Ministère de l'Agriculture, de la Pêche Maritime, du Développent Rural et des Eaux et Forêts",
+          "definitionFr": "ND",
+          "footNotesFr": null,
+          "methodOfCalculationFr": null
+        },
+        "periods": [
+          "2023-2024",
+          "2022-2023",
+          "2021-2022",
+          "2020-2021",
+          "2019-2020",
+          "2018-2019",
+          "2017-2018",
+          "2016-2017",
+          "2015-2016",
+          "2014-2015"
+        ],
+        "dimensions": [
+          {
+            "id": 313,
+            "rank": 1,
+            "label": "Régions et provinces",
+            "modalites": [
+              {
+                "id": 5033,
+                "rank": 1,
+                "label": "Tanger - Tétouan - Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 5034,
+                "rank": 2,
+                "label": "Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 5035,
+                "rank": 3,
+                "label": "Chefchaouen",
+                "total": false
+              },
+              {
+                "id": 5036,
+                "rank": 4,
+                "label": "Fahs-Anjra",
+                "total": false
+              },
+              {
+                "id": 5037,
+                "rank": 5,
+                "label": "Larache",
+                "total": false
+              },
+              {
+                "id": 5038,
+                "rank": 6,
+                "label": "M'Diq-Fnideq",
+                "total": false
+              },
+              {
+                "id": 5039,
+                "rank": 7,
+                "label": "Ouezzane",
+                "total": false
+              },
+              {
+                "id": 5040,
+                "rank": 8,
+                "label": "Tanger-Assilah",
+                "total": false
+              },
+              {
+                "id": 5041,
+                "rank": 9,
+                "label": "Tétouan",
+                "total": false
+              },
+              {
+                "id": 5042,
+                "rank": 10,
+                "label": "L'Oriental",
+                "total": false
+              },
+              {
+                "id": 5043,
+                "rank": 11,
+                "label": "Berkane",
+                "total": false
+              },
+              {
+                "id": 5044,
+                "rank": 12,
+                "label": "Driouch",
+                "total": false
+              },
+              {
+                "id": 5045,
+                "rank": 13,
+                "label": "Figuig",
+                "total": false
+              },
+              {
+                "id": 5046,
+                "rank": 14,
+                "label": "Guercif",
+                "total": false
+              },
+              {
+                "id": 5047,
+                "rank": 15,
+                "label": "Jerada",
+                "total": false
+              },
+              {
+                "id": 5048,
+                "rank": 16,
+                "label": "Nador",
+                "total": false
+              },
+              {
+                "id": 5049,
+                "rank": 17,
+                "label": "Oujda-Angad",
+                "total": false
+              },
+              {
+                "id": 5050,
+                "rank": 18,
+                "label": "Taourirt",
+                "total": false
+              },
+              {
+                "id": 5051,
+                "rank": 19,
+                "label": "Fès - Meknès",
+                "total": false
+              },
+              {
+                "id": 5052,
+                "rank": 20,
+                "label": "Boulemane",
+                "total": false
+              },
+              {
+                "id": 5053,
+                "rank": 21,
+                "label": "El Hajeb",
+                "total": false
+              },
+              {
+                "id": 5054,
+                "rank": 22,
+                "label": "Fès",
+                "total": false
+              },
+              {
+                "id": 5055,
+                "rank": 23,
+                "label": "Ifrane",
+                "total": false
+              },
+              {
+                "id": 5056,
+                "rank": 24,
+                "label": "Meknès",
+                "total": false
+              },
+              {
+                "id": 5057,
+                "rank": 25,
+                "label": "Moulay Yacoub",
+                "total": false
+              },
+              {
+                "id": 5058,
+                "rank": 26,
+                "label": "Sefrou",
+                "total": false
+              },
+              {
+                "id": 5059,
+                "rank": 27,
+                "label": "Taounate",
+                "total": false
+              },
+              {
+                "id": 5060,
+                "rank": 28,
+                "label": "Taza",
+                "total": false
+              },
+              {
+                "id": 5061,
+                "rank": 29,
+                "label": "Rabat - Salé - Kénitra",
+                "total": false
+              },
+              {
+                "id": 5062,
+                "rank": 30,
+                "label": "Kénitra",
+                "total": false
+              },
+              {
+                "id": 5063,
+                "rank": 31,
+                "label": "Khémisset",
+                "total": false
+              },
+              {
+                "id": 5064,
+                "rank": 32,
+                "label": "Salé",
+                "total": false
+              },
+              {
+                "id": 5065,
+                "rank": 33,
+                "label": "Sidi Kacem",
+                "total": false
+              },
+              {
+                "id": 5066,
+                "rank": 34,
+                "label": "Sidi Slimane",
+                "total": false
+              },
+              {
+                "id": 5067,
+                "rank": 35,
+                "label": "Skhirate-Témara",
+                "total": false
+              },
+              {
+                "id": 5068,
+                "rank": 36,
+                "label": "Béni  Mellal - Khénifra",
+                "total": false
+              },
+              {
+                "id": 5069,
+                "rank": 37,
+                "label": "Azilal",
+                "total": false
+              },
+              {
+                "id": 5070,
+                "rank": 38,
+                "label": "Béni  Mellal",
+                "total": false
+              },
+              {
+                "id": 5071,
+                "rank": 39,
+                "label": "Fquih Ben Salah",
+                "total": false
+              },
+              {
+                "id": 5072,
+                "rank": 40,
+                "label": "Khénifra",
+                "total": false
+              },
+              {
+                "id": 5073,
+                "rank": 41,
+                "label": "Khouribga",
+                "total": false
+              },
+              {
+                "id": 5074,
+                "rank": 42,
+                "label": "Casablanca- Settat",
+                "total": false
+              },
+              {
+                "id": 5075,
+                "rank": 43,
+                "label": "Benslimane",
+                "total": false
+              },
+              {
+                "id": 5076,
+                "rank": 44,
+                "label": "Berrechid",
+                "total": false
+              },
+              {
+                "id": 5077,
+                "rank": 45,
+                "label": "El Jadida",
+                "total": false
+              },
+              {
+                "id": 5078,
+                "rank": 46,
+                "label": "Mediona",
+                "total": false
+              },
+              {
+                "id": 5079,
+                "rank": 47,
+                "label": "Mohammadia",
+                "total": false
+              },
+              {
+                "id": 5080,
+                "rank": 48,
+                "label": "Nouaceur",
+                "total": false
+              },
+              {
+                "id": 5081,
+                "rank": 49,
+                "label": "Settat",
+                "total": false
+              },
+              {
+                "id": 5082,
+                "rank": 50,
+                "label": "Sidi Bennour",
+                "total": false
+              },
+              {
+                "id": 5083,
+                "rank": 51,
+                "label": "Marrakech - Safi",
+                "total": false
+              },
+              {
+                "id": 5084,
+                "rank": 52,
+                "label": "Al Haouz",
+                "total": false
+              },
+              {
+                "id": 5085,
+                "rank": 53,
+                "label": "Chichaoua",
+                "total": false
+              },
+              {
+                "id": 5086,
+                "rank": 54,
+                "label": "El Kelâa des Sraghna",
+                "total": false
+              },
+              {
+                "id": 5087,
+                "rank": 55,
+                "label": "Essaouira",
+                "total": false
+              },
+              {
+                "id": 5088,
+                "rank": 56,
+                "label": "Marrakech",
+                "total": false
+              },
+              {
+                "id": 5089,
+                "rank": 57,
+                "label": "Rehamna",
+                "total": false
+              },
+              {
+                "id": 5090,
+                "rank": 58,
+                "label": "Safi",
+                "total": false
+              },
+              {
+                "id": 5091,
+                "rank": 59,
+                "label": "Youssoufia",
+                "total": false
+              },
+              {
+                "id": 5092,
+                "rank": 60,
+                "label": "Drâa- Tafilalet",
+                "total": false
+              },
+              {
+                "id": 5093,
+                "rank": 61,
+                "label": "Errachidia",
+                "total": false
+              },
+              {
+                "id": 5094,
+                "rank": 62,
+                "label": "Midelt",
+                "total": false
+              },
+              {
+                "id": 5095,
+                "rank": 63,
+                "label": "Ouarzazate",
+                "total": false
+              },
+              {
+                "id": 5096,
+                "rank": 64,
+                "label": "Tinghir",
+                "total": false
+              },
+              {
+                "id": 5097,
+                "rank": 65,
+                "label": "Zagora",
+                "total": false
+              },
+              {
+                "id": 5098,
+                "rank": 66,
+                "label": "Souss - Massa",
+                "total": false
+              },
+              {
+                "id": 5099,
+                "rank": 67,
+                "label": "Agadir-Ida-Ou-Tanane",
+                "total": false
+              },
+              {
+                "id": 5100,
+                "rank": 68,
+                "label": "Chtouka-Aït Baha",
+                "total": false
+              },
+              {
+                "id": 5101,
+                "rank": 69,
+                "label": "Inezgane-Aït Melloul",
+                "total": false
+              },
+              {
+                "id": 5102,
+                "rank": 70,
+                "label": "Taroudant",
+                "total": false
+              },
+              {
+                "id": 5103,
+                "rank": 71,
+                "label": "Tata",
+                "total": false
+              },
+              {
+                "id": 5104,
+                "rank": 72,
+                "label": "Tiznit",
+                "total": false
+              },
+              {
+                "id": 5105,
+                "rank": 73,
+                "label": "Guelmim - Oued Noun",
+                "total": false
+              },
+              {
+                "id": 5106,
+                "rank": 74,
+                "label": "Assa-Zag",
+                "total": false
+              },
+              {
+                "id": 5107,
+                "rank": 75,
+                "label": "Guelmim",
+                "total": false
+              },
+              {
+                "id": 5108,
+                "rank": 76,
+                "label": "Sidi Ifni",
+                "total": false
+              },
+              {
+                "id": 5109,
+                "rank": 77,
+                "label": "Tan-Tan",
+                "total": false
+              },
+              {
+                "id": 5110,
+                "rank": 78,
+                "label": "Total",
+                "total": true
+              }
+            ]
+          },
+          {
+            "id": 314,
+            "rank": 2,
+            "label": "Type de céréale",
+            "modalites": [
+              {
+                "id": 5111,
+                "rank": 1,
+                "label": "Blé dur",
+                "total": false
+              },
+              {
+                "id": 5112,
+                "rank": 2,
+                "label": "Blé tendre",
+                "total": false
+              },
+              {
+                "id": 5113,
+                "rank": 3,
+                "label": "Orge",
+                "total": false
+              },
+              {
+                "id": 5114,
+                "rank": 4,
+                "label": "Maïs",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1793635517340
+      },
+      "source_footnotes": {}
+    },
+    "hcp_bds_ene_activity": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "IMT_TXACT_02",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/IMT_TXACT_02",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/IMT_TXACT_02.json",
+      "source_sha256": "a06f80194475f2651efe3cc7680d0b1eb2717c78728c043a7672b308fda6f557",
+      "source_release_id": "sha256:a06f80194475f2651efe3cc7680d0b1eb2717c78728c043a7672b308fda6f557",
+      "retrieved_at": "2026-11-25T12:54:45.921086+00:00",
+      "row_count": 1898,
+      "parquet_path": "hcp_bds_ene_activity.parquet",
+      "parquet_sha256": "4f067de30aca0cf36df4552a78c1ee8c64f054774fdcebf76ba479b50b49af04",
+      "source_indicator": {
+        "iid": 912,
+        "code": "IMT_TXACT_02",
+        "label": "Taux d'activité selon les Provinces/Préfectures et le Milieu",
+        "metaData": {
+          "unit": "POURCENTAGE",
+          "frequency": "AS",
+          "source": "MAR_HCP ENQUETE NATIONALE SUR L'EMPLOI ",
+          "definitionFr": "Taux d'activité selon les Provinces/Préfectures et le Milieu",
+          "footNotesFr": "",
+          "methodOfCalculationFr": ""
+        },
+        "periods": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017"
+        ],
+        "dimensions": [
+          {
+            "id": 1,
+            "rank": 1,
+            "label": "Milieu",
+            "modalites": [
+              {
+                "id": 1,
+                "rank": 1,
+                "label": "National",
+                "total": true
+              },
+              {
+                "id": 2,
+                "rank": 2,
+                "label": "Urbain",
+                "total": false
+              },
+              {
+                "id": 3,
+                "rank": 3,
+                "label": "Rural",
+                "total": false
+              }
+            ]
+          },
+          {
+            "id": 763,
+            "rank": null,
+            "label": "Provinces/Préfectures",
+            "modalites": [
+              {
+                "id": 11309,
+                "rank": 1,
+                "label": "Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 11290,
+                "rank": 2,
+                "label": "Chefchaouen",
+                "total": false
+              },
+              {
+                "id": 11281,
+                "rank": 3,
+                "label": "Fahs-Anjra",
+                "total": false
+              },
+              {
+                "id": 11287,
+                "rank": 4,
+                "label": "Larache",
+                "total": false
+              },
+              {
+                "id": 11297,
+                "rank": 5,
+                "label": "Ouezzane",
+                "total": false
+              },
+              {
+                "id": 11273,
+                "rank": 6,
+                "label": "Tanger-Assilah",
+                "total": false
+              },
+              {
+                "id": 11296,
+                "rank": 7,
+                "label": "Tétouan",
+                "total": false
+              },
+              {
+                "id": 11306,
+                "rank": 8,
+                "label": "M'Diq-Fnideq",
+                "total": false
+              },
+              {
+                "id": 11314,
+                "rank": 9,
+                "label": "Berkane",
+                "total": false
+              },
+              {
+                "id": 11277,
+                "rank": 10,
+                "label": "Driouch",
+                "total": false
+              },
+              {
+                "id": 11324,
+                "rank": 11,
+                "label": "Figuig",
+                "total": false
+              },
+              {
+                "id": 11325,
+                "rank": 12,
+                "label": "Guercif",
+                "total": false
+              },
+              {
+                "id": 11299,
+                "rank": 13,
+                "label": "Jerada",
+                "total": false
+              },
+              {
+                "id": 11266,
+                "rank": 14,
+                "label": "Nador",
+                "total": false
+              },
+              {
+                "id": 11284,
+                "rank": 15,
+                "label": "Oujda-Angad",
+                "total": false
+              },
+              {
+                "id": 11315,
+                "rank": 16,
+                "label": "Taourirt",
+                "total": false
+              },
+              {
+                "id": 11322,
+                "rank": 17,
+                "label": "Meknès",
+                "total": false
+              },
+              {
+                "id": 11308,
+                "rank": 18,
+                "label": "Boulemane",
+                "total": false
+              },
+              {
+                "id": 11261,
+                "rank": 19,
+                "label": "El Hajeb",
+                "total": false
+              },
+              {
+                "id": 11267,
+                "rank": 20,
+                "label": "Fès",
+                "total": false
+              },
+              {
+                "id": 11276,
+                "rank": 21,
+                "label": "Ifrane",
+                "total": false
+              },
+              {
+                "id": 11312,
+                "rank": 22,
+                "label": "Sefrou",
+                "total": false
+              },
+              {
+                "id": 11310,
+                "rank": 23,
+                "label": "Taounate",
+                "total": false
+              },
+              {
+                "id": 11271,
+                "rank": 24,
+                "label": "Taza",
+                "total": false
+              },
+              {
+                "id": 11304,
+                "rank": 25,
+                "label": "Moulay Yacoub",
+                "total": false
+              },
+              {
+                "id": 11264,
+                "rank": 26,
+                "label": "Kénitra",
+                "total": false
+              },
+              {
+                "id": 11283,
+                "rank": 27,
+                "label": "Khémisset",
+                "total": false
+              },
+              {
+                "id": 11303,
+                "rank": 28,
+                "label": "Rabat",
+                "total": false
+              },
+              {
+                "id": 11291,
+                "rank": 29,
+                "label": "Salé",
+                "total": false
+              },
+              {
+                "id": 11293,
+                "rank": 30,
+                "label": "Sidi Kacem",
+                "total": false
+              },
+              {
+                "id": 11307,
+                "rank": 31,
+                "label": "Sidi Slimane",
+                "total": false
+              },
+              {
+                "id": 11285,
+                "rank": 32,
+                "label": "Skhirate-Témara",
+                "total": false
+              },
+              {
+                "id": 11317,
+                "rank": 33,
+                "label": "Azilal",
+                "total": false
+              },
+              {
+                "id": 11268,
+                "rank": 34,
+                "label": "Béni Mellal",
+                "total": false
+              },
+              {
+                "id": 11313,
+                "rank": 35,
+                "label": "Fquih Ben Salah",
+                "total": false
+              },
+              {
+                "id": 11300,
+                "rank": 36,
+                "label": "Khénifra",
+                "total": false
+              },
+              {
+                "id": 11288,
+                "rank": 37,
+                "label": "Khouribga",
+                "total": false
+              },
+              {
+                "id": 11254,
+                "rank": 38,
+                "label": "Benslimane",
+                "total": false
+              },
+              {
+                "id": 11259,
+                "rank": 39,
+                "label": "Berrechid",
+                "total": false
+              },
+              {
+                "id": 11319,
+                "rank": 40,
+                "label": "Casablanca",
+                "total": false
+              },
+              {
+                "id": 11311,
+                "rank": 41,
+                "label": "El Jadida",
+                "total": false
+              },
+              {
+                "id": 11320,
+                "rank": 42,
+                "label": "Médiouna",
+                "total": false
+              },
+              {
+                "id": 11326,
+                "rank": 43,
+                "label": "Mohammadia",
+                "total": false
+              },
+              {
+                "id": 11301,
+                "rank": 44,
+                "label": "Nouaceur",
+                "total": false
+              },
+              {
+                "id": 11253,
+                "rank": 45,
+                "label": "Settat",
+                "total": false
+              },
+              {
+                "id": 11327,
+                "rank": 46,
+                "label": "Sidi Bennour",
+                "total": false
+              },
+              {
+                "id": 11275,
+                "rank": 47,
+                "label": "Al Haouz",
+                "total": false
+              },
+              {
+                "id": 11282,
+                "rank": 48,
+                "label": "Chichaoua",
+                "total": false
+              },
+              {
+                "id": 11298,
+                "rank": 49,
+                "label": "El Kelâa des Sraghna",
+                "total": false
+              },
+              {
+                "id": 11256,
+                "rank": 50,
+                "label": "Essaouira",
+                "total": false
+              },
+              {
+                "id": 11305,
+                "rank": 51,
+                "label": "Marrakech",
+                "total": false
+              },
+              {
+                "id": 11260,
+                "rank": 52,
+                "label": "Rehamna",
+                "total": false
+              },
+              {
+                "id": 11257,
+                "rank": 53,
+                "label": "Safi",
+                "total": false
+              },
+              {
+                "id": 11294,
+                "rank": 54,
+                "label": "Youssoufia",
+                "total": false
+              },
+              {
+                "id": 11316,
+                "rank": 55,
+                "label": "Errachidia",
+                "total": false
+              },
+              {
+                "id": 11302,
+                "rank": 56,
+                "label": "Midelt",
+                "total": false
+              },
+              {
+                "id": 11265,
+                "rank": 57,
+                "label": "Ouarzazate",
+                "total": false
+              },
+              {
+                "id": 11289,
+                "rank": 58,
+                "label": "Tinghir",
+                "total": false
+              },
+              {
+                "id": 11279,
+                "rank": 59,
+                "label": "Zagora",
+                "total": false
+              },
+              {
+                "id": 11269,
+                "rank": 60,
+                "label": "Agadir-Ida-Ou-Tanane",
+                "total": false
+              },
+              {
+                "id": 11323,
+                "rank": 61,
+                "label": "Chtouka-Ait Baha",
+                "total": false
+              },
+              {
+                "id": 11321,
+                "rank": 62,
+                "label": "Inezgane-Ait Melloul",
+                "total": false
+              },
+              {
+                "id": 11270,
+                "rank": 63,
+                "label": "Taroudannt",
+                "total": false
+              },
+              {
+                "id": 11255,
+                "rank": 64,
+                "label": "Tata",
+                "total": false
+              },
+              {
+                "id": 11272,
+                "rank": 65,
+                "label": "Tiznit",
+                "total": false
+              },
+              {
+                "id": 11318,
+                "rank": 66,
+                "label": "Assa-Zag",
+                "total": false
+              },
+              {
+                "id": 11292,
+                "rank": 67,
+                "label": "Guelmim",
+                "total": false
+              },
+              {
+                "id": 11263,
+                "rank": 68,
+                "label": "Sidi Ifni",
+                "total": false
+              },
+              {
+                "id": 11274,
+                "rank": 69,
+                "label": "Tan-Tan",
+                "total": false
+              },
+              {
+                "id": 11295,
+                "rank": 70,
+                "label": "Boujdour",
+                "total": false
+              },
+              {
+                "id": 11286,
+                "rank": 71,
+                "label": "Es-Semara",
+                "total": false
+              },
+              {
+                "id": 11278,
+                "rank": 72,
+                "label": "Laâyoune",
+                "total": false
+              },
+              {
+                "id": 11258,
+                "rank": 73,
+                "label": "Tarfaya",
+                "total": false
+              },
+              {
+                "id": 11262,
+                "rank": 75,
+                "label": "Oued Ed-Dahab",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1783607813446
+      },
+      "source_footnotes": {}
+    },
+    "hcp_bds_ene_employment": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "IMT_TXEMP_02",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/IMT_TXEMP_02",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/IMT_TXEMP_02.json",
+      "source_sha256": "e4682daa36385621d2117f253ea713ef6ea0301b63afb56678c3536a31c873cb",
+      "source_release_id": "sha256:e4682daa36385621d2117f253ea713ef6ea0301b63afb56678c3536a31c873cb",
+      "retrieved_at": "2026-11-25T12:54:47.083772+00:00",
+      "row_count": 1891,
+      "parquet_path": "hcp_bds_ene_employment.parquet",
+      "parquet_sha256": "7371b71a2fbb6a31a33864e9b50e59f62aeb654c7e30fecd979d7c8e4d5400e9",
+      "source_indicator": {
+        "iid": 914,
+        "code": "IMT_TXEMP_02",
+        "label": "Taux d'emploi selon les Provinces/Préfectures et le Milieu",
+        "metaData": {
+          "unit": "POURCENTAGE",
+          "frequency": "AS",
+          "source": "MAR_HCP ENQUETE NATIONALE SUR L'EMPLOI ",
+          "definitionFr": "Taux d'emploi selon les Provinces/Préfectures et le Milieu",
+          "footNotesFr": "",
+          "methodOfCalculationFr": ""
+        },
+        "periods": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017"
+        ],
+        "dimensions": [
+          {
+            "id": 1,
+            "rank": 1,
+            "label": "Milieu",
+            "modalites": [
+              {
+                "id": 1,
+                "rank": 1,
+                "label": "National",
+                "total": true
+              },
+              {
+                "id": 2,
+                "rank": 2,
+                "label": "Urbain",
+                "total": false
+              },
+              {
+                "id": 3,
+                "rank": 3,
+                "label": "Rural",
+                "total": false
+              }
+            ]
+          },
+          {
+            "id": 763,
+            "rank": null,
+            "label": "Provinces/Préfectures",
+            "modalites": [
+              {
+                "id": 11309,
+                "rank": 1,
+                "label": "Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 11290,
+                "rank": 2,
+                "label": "Chefchaouen",
+                "total": false
+              },
+              {
+                "id": 11281,
+                "rank": 3,
+                "label": "Fahs-Anjra",
+                "total": false
+              },
+              {
+                "id": 11287,
+                "rank": 4,
+                "label": "Larache",
+                "total": false
+              },
+              {
+                "id": 11297,
+                "rank": 5,
+                "label": "Ouezzane",
+                "total": false
+              },
+              {
+                "id": 11273,
+                "rank": 6,
+                "label": "Tanger-Assilah",
+                "total": false
+              },
+              {
+                "id": 11296,
+                "rank": 7,
+                "label": "Tétouan",
+                "total": false
+              },
+              {
+                "id": 11306,
+                "rank": 8,
+                "label": "M'Diq-Fnideq",
+                "total": false
+              },
+              {
+                "id": 11314,
+                "rank": 9,
+                "label": "Berkane",
+                "total": false
+              },
+              {
+                "id": 11277,
+                "rank": 10,
+                "label": "Driouch",
+                "total": false
+              },
+              {
+                "id": 11324,
+                "rank": 11,
+                "label": "Figuig",
+                "total": false
+              },
+              {
+                "id": 11325,
+                "rank": 12,
+                "label": "Guercif",
+                "total": false
+              },
+              {
+                "id": 11299,
+                "rank": 13,
+                "label": "Jerada",
+                "total": false
+              },
+              {
+                "id": 11266,
+                "rank": 14,
+                "label": "Nador",
+                "total": false
+              },
+              {
+                "id": 11284,
+                "rank": 15,
+                "label": "Oujda-Angad",
+                "total": false
+              },
+              {
+                "id": 11315,
+                "rank": 16,
+                "label": "Taourirt",
+                "total": false
+              },
+              {
+                "id": 11322,
+                "rank": 17,
+                "label": "Meknès",
+                "total": false
+              },
+              {
+                "id": 11308,
+                "rank": 18,
+                "label": "Boulemane",
+                "total": false
+              },
+              {
+                "id": 11261,
+                "rank": 19,
+                "label": "El Hajeb",
+                "total": false
+              },
+              {
+                "id": 11267,
+                "rank": 20,
+                "label": "Fès",
+                "total": false
+              },
+              {
+                "id": 11276,
+                "rank": 21,
+                "label": "Ifrane",
+                "total": false
+              },
+              {
+                "id": 11312,
+                "rank": 22,
+                "label": "Sefrou",
+                "total": false
+              },
+              {
+                "id": 11310,
+                "rank": 23,
+                "label": "Taounate",
+                "total": false
+              },
+              {
+                "id": 11271,
+                "rank": 24,
+                "label": "Taza",
+                "total": false
+              },
+              {
+                "id": 11304,
+                "rank": 25,
+                "label": "Moulay Yacoub",
+                "total": false
+              },
+              {
+                "id": 11264,
+                "rank": 26,
+                "label": "Kénitra",
+                "total": false
+              },
+              {
+                "id": 11283,
+                "rank": 27,
+                "label": "Khémisset",
+                "total": false
+              },
+              {
+                "id": 11303,
+                "rank": 28,
+                "label": "Rabat",
+                "total": false
+              },
+              {
+                "id": 11291,
+                "rank": 29,
+                "label": "Salé",
+                "total": false
+              },
+              {
+                "id": 11293,
+                "rank": 30,
+                "label": "Sidi Kacem",
+                "total": false
+              },
+              {
+                "id": 11307,
+                "rank": 31,
+                "label": "Sidi Slimane",
+                "total": false
+              },
+              {
+                "id": 11285,
+                "rank": 32,
+                "label": "Skhirate-Témara",
+                "total": false
+              },
+              {
+                "id": 11317,
+                "rank": 33,
+                "label": "Azilal",
+                "total": false
+              },
+              {
+                "id": 11268,
+                "rank": 34,
+                "label": "Béni Mellal",
+                "total": false
+              },
+              {
+                "id": 11313,
+                "rank": 35,
+                "label": "Fquih Ben Salah",
+                "total": false
+              },
+              {
+                "id": 11300,
+                "rank": 36,
+                "label": "Khénifra",
+                "total": false
+              },
+              {
+                "id": 11288,
+                "rank": 37,
+                "label": "Khouribga",
+                "total": false
+              },
+              {
+                "id": 11254,
+                "rank": 38,
+                "label": "Benslimane",
+                "total": false
+              },
+              {
+                "id": 11259,
+                "rank": 39,
+                "label": "Berrechid",
+                "total": false
+              },
+              {
+                "id": 11319,
+                "rank": 40,
+                "label": "Casablanca",
+                "total": false
+              },
+              {
+                "id": 11311,
+                "rank": 41,
+                "label": "El Jadida",
+                "total": false
+              },
+              {
+                "id": 11320,
+                "rank": 42,
+                "label": "Médiouna",
+                "total": false
+              },
+              {
+                "id": 11326,
+                "rank": 43,
+                "label": "Mohammadia",
+                "total": false
+              },
+              {
+                "id": 11301,
+                "rank": 44,
+                "label": "Nouaceur",
+                "total": false
+              },
+              {
+                "id": 11253,
+                "rank": 45,
+                "label": "Settat",
+                "total": false
+              },
+              {
+                "id": 11327,
+                "rank": 46,
+                "label": "Sidi Bennour",
+                "total": false
+              },
+              {
+                "id": 11275,
+                "rank": 47,
+                "label": "Al Haouz",
+                "total": false
+              },
+              {
+                "id": 11282,
+                "rank": 48,
+                "label": "Chichaoua",
+                "total": false
+              },
+              {
+                "id": 11298,
+                "rank": 49,
+                "label": "El Kelâa des Sraghna",
+                "total": false
+              },
+              {
+                "id": 11256,
+                "rank": 50,
+                "label": "Essaouira",
+                "total": false
+              },
+              {
+                "id": 11305,
+                "rank": 51,
+                "label": "Marrakech",
+                "total": false
+              },
+              {
+                "id": 11260,
+                "rank": 52,
+                "label": "Rehamna",
+                "total": false
+              },
+              {
+                "id": 11257,
+                "rank": 53,
+                "label": "Safi",
+                "total": false
+              },
+              {
+                "id": 11294,
+                "rank": 54,
+                "label": "Youssoufia",
+                "total": false
+              },
+              {
+                "id": 11316,
+                "rank": 55,
+                "label": "Errachidia",
+                "total": false
+              },
+              {
+                "id": 11302,
+                "rank": 56,
+                "label": "Midelt",
+                "total": false
+              },
+              {
+                "id": 11265,
+                "rank": 57,
+                "label": "Ouarzazate",
+                "total": false
+              },
+              {
+                "id": 11289,
+                "rank": 58,
+                "label": "Tinghir",
+                "total": false
+              },
+              {
+                "id": 11279,
+                "rank": 59,
+                "label": "Zagora",
+                "total": false
+              },
+              {
+                "id": 11269,
+                "rank": 60,
+                "label": "Agadir-Ida-Ou-Tanane",
+                "total": false
+              },
+              {
+                "id": 11323,
+                "rank": 61,
+                "label": "Chtouka-Ait Baha",
+                "total": false
+              },
+              {
+                "id": 11321,
+                "rank": 62,
+                "label": "Inezgane-Ait Melloul",
+                "total": false
+              },
+              {
+                "id": 11270,
+                "rank": 63,
+                "label": "Taroudannt",
+                "total": false
+              },
+              {
+                "id": 11255,
+                "rank": 64,
+                "label": "Tata",
+                "total": false
+              },
+              {
+                "id": 11272,
+                "rank": 65,
+                "label": "Tiznit",
+                "total": false
+              },
+              {
+                "id": 11318,
+                "rank": 66,
+                "label": "Assa-Zag",
+                "total": false
+              },
+              {
+                "id": 11292,
+                "rank": 67,
+                "label": "Guelmim",
+                "total": false
+              },
+              {
+                "id": 11263,
+                "rank": 68,
+                "label": "Sidi Ifni",
+                "total": false
+              },
+              {
+                "id": 11274,
+                "rank": 69,
+                "label": "Tan-Tan",
+                "total": false
+              },
+              {
+                "id": 11295,
+                "rank": 70,
+                "label": "Boujdour",
+                "total": false
+              },
+              {
+                "id": 11286,
+                "rank": 71,
+                "label": "Es-Semara",
+                "total": false
+              },
+              {
+                "id": 11278,
+                "rank": 72,
+                "label": "Laâyoune",
+                "total": false
+              },
+              {
+                "id": 11258,
+                "rank": 73,
+                "label": "Tarfaya",
+                "total": false
+              },
+              {
+                "id": 11262,
+                "rank": 75,
+                "label": "Oued Ed-Dahab",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1783681191892
+      },
+      "source_footnotes": {}
+    },
+    "hcp_bds_ene_unemployment": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "IMT_TXCH_02",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/IMT_TXCH_02",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/IMT_TXCH_02.json",
+      "source_sha256": "dd47588c5b10fa23ec0930d89ca50efe6735d6fd1de0f2aeabe71cf22425783a",
+      "source_release_id": "sha256:dd47588c5b10fa23ec0930d89ca50efe6735d6fd1de0f2aeabe71cf22425783a",
+      "retrieved_at": "2026-11-25T12:54:39.011854+00:00",
+      "row_count": 1374,
+      "parquet_path": "hcp_bds_ene_unemployment.parquet",
+      "parquet_sha256": "4137ac7a68e6f1609a931a583c05ff84aa6b2cbbaf1d46f0a1827a50a38b2b33",
+      "source_indicator": {
+        "iid": 913,
+        "code": "IMT_TXCH_02",
+        "label": "Taux de chômage selon les Provinces/Préfectures et le Milieu",
+        "metaData": {
+          "unit": "POURCENTAGE",
+          "frequency": "AS",
+          "source": "MAR_HCP ENQUETE NATIONALE SUR L'EMPLOI ",
+          "definitionFr": "Taux de chômage selon les Provinces/Préfectures et le Milieu",
+          "footNotesFr": "",
+          "methodOfCalculationFr": ""
+        },
+        "periods": [
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017"
+        ],
+        "dimensions": [
+          {
+            "id": 1,
+            "rank": 1,
+            "label": "Milieu",
+            "modalites": [
+              {
+                "id": 1,
+                "rank": 1,
+                "label": "National",
+                "total": true
+              },
+              {
+                "id": 2,
+                "rank": 2,
+                "label": "Urbain",
+                "total": false
+              },
+              {
+                "id": 3,
+                "rank": 3,
+                "label": "Rural",
+                "total": false
+              }
+            ]
+          },
+          {
+            "id": 763,
+            "rank": null,
+            "label": "Provinces/Préfectures",
+            "modalites": [
+              {
+                "id": 11309,
+                "rank": 1,
+                "label": "Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 11290,
+                "rank": 2,
+                "label": "Chefchaouen",
+                "total": false
+              },
+              {
+                "id": 11287,
+                "rank": 4,
+                "label": "Larache",
+                "total": false
+              },
+              {
+                "id": 11297,
+                "rank": 5,
+                "label": "Ouezzane",
+                "total": false
+              },
+              {
+                "id": 11273,
+                "rank": 6,
+                "label": "Tanger-Assilah",
+                "total": false
+              },
+              {
+                "id": 11296,
+                "rank": 7,
+                "label": "Tétouan",
+                "total": false
+              },
+              {
+                "id": 11306,
+                "rank": 8,
+                "label": "M'Diq-Fnideq",
+                "total": false
+              },
+              {
+                "id": 11314,
+                "rank": 9,
+                "label": "Berkane",
+                "total": false
+              },
+              {
+                "id": 11277,
+                "rank": 10,
+                "label": "Driouch",
+                "total": false
+              },
+              {
+                "id": 11324,
+                "rank": 11,
+                "label": "Figuig",
+                "total": false
+              },
+              {
+                "id": 11325,
+                "rank": 12,
+                "label": "Guercif",
+                "total": false
+              },
+              {
+                "id": 11299,
+                "rank": 13,
+                "label": "Jerada",
+                "total": false
+              },
+              {
+                "id": 11266,
+                "rank": 14,
+                "label": "Nador",
+                "total": false
+              },
+              {
+                "id": 11284,
+                "rank": 15,
+                "label": "Oujda-Angad",
+                "total": false
+              },
+              {
+                "id": 11315,
+                "rank": 16,
+                "label": "Taourirt",
+                "total": false
+              },
+              {
+                "id": 11322,
+                "rank": 17,
+                "label": "Meknès",
+                "total": false
+              },
+              {
+                "id": 11308,
+                "rank": 18,
+                "label": "Boulemane",
+                "total": false
+              },
+              {
+                "id": 11261,
+                "rank": 19,
+                "label": "El Hajeb",
+                "total": false
+              },
+              {
+                "id": 11267,
+                "rank": 20,
+                "label": "Fès",
+                "total": false
+              },
+              {
+                "id": 11276,
+                "rank": 21,
+                "label": "Ifrane",
+                "total": false
+              },
+              {
+                "id": 11312,
+                "rank": 22,
+                "label": "Sefrou",
+                "total": false
+              },
+              {
+                "id": 11310,
+                "rank": 23,
+                "label": "Taounate",
+                "total": false
+              },
+              {
+                "id": 11271,
+                "rank": 24,
+                "label": "Taza",
+                "total": false
+              },
+              {
+                "id": 11304,
+                "rank": 25,
+                "label": "Moulay Yacoub",
+                "total": false
+              },
+              {
+                "id": 11264,
+                "rank": 26,
+                "label": "Kénitra",
+                "total": false
+              },
+              {
+                "id": 11283,
+                "rank": 27,
+                "label": "Khémisset",
+                "total": false
+              },
+              {
+                "id": 11303,
+                "rank": 28,
+                "label": "Rabat",
+                "total": false
+              },
+              {
+                "id": 11291,
+                "rank": 29,
+                "label": "Salé",
+                "total": false
+              },
+              {
+                "id": 11293,
+                "rank": 30,
+                "label": "Sidi Kacem",
+                "total": false
+              },
+              {
+                "id": 11307,
+                "rank": 31,
+                "label": "Sidi Slimane",
+                "total": false
+              },
+              {
+                "id": 11285,
+                "rank": 32,
+                "label": "Skhirate-Témara",
+                "total": false
+              },
+              {
+                "id": 11317,
+                "rank": 33,
+                "label": "Azilal",
+                "total": false
+              },
+              {
+                "id": 11268,
+                "rank": 34,
+                "label": "Béni Mellal",
+                "total": false
+              },
+              {
+                "id": 11313,
+                "rank": 35,
+                "label": "Fquih Ben Salah",
+                "total": false
+              },
+              {
+                "id": 11300,
+                "rank": 36,
+                "label": "Khénifra",
+                "total": false
+              },
+              {
+                "id": 11288,
+                "rank": 37,
+                "label": "Khouribga",
+                "total": false
+              },
+              {
+                "id": 11254,
+                "rank": 38,
+                "label": "Benslimane",
+                "total": false
+              },
+              {
+                "id": 11259,
+                "rank": 39,
+                "label": "Berrechid",
+                "total": false
+              },
+              {
+                "id": 11319,
+                "rank": 40,
+                "label": "Casablanca",
+                "total": false
+              },
+              {
+                "id": 11311,
+                "rank": 41,
+                "label": "El Jadida",
+                "total": false
+              },
+              {
+                "id": 11320,
+                "rank": 42,
+                "label": "Médiouna",
+                "total": false
+              },
+              {
+                "id": 11326,
+                "rank": 43,
+                "label": "Mohammadia",
+                "total": false
+              },
+              {
+                "id": 11301,
+                "rank": 44,
+                "label": "Nouaceur",
+                "total": false
+              },
+              {
+                "id": 11253,
+                "rank": 45,
+                "label": "Settat",
+                "total": false
+              },
+              {
+                "id": 11327,
+                "rank": 46,
+                "label": "Sidi Bennour",
+                "total": false
+              },
+              {
+                "id": 11275,
+                "rank": 47,
+                "label": "Al Haouz",
+                "total": false
+              },
+              {
+                "id": 11282,
+                "rank": 48,
+                "label": "Chichaoua",
+                "total": false
+              },
+              {
+                "id": 11298,
+                "rank": 49,
+                "label": "El Kelâa des Sraghna",
+                "total": false
+              },
+              {
+                "id": 11256,
+                "rank": 50,
+                "label": "Essaouira",
+                "total": false
+              },
+              {
+                "id": 11305,
+                "rank": 51,
+                "label": "Marrakech",
+                "total": false
+              },
+              {
+                "id": 11260,
+                "rank": 52,
+                "label": "Rehamna",
+                "total": false
+              },
+              {
+                "id": 11257,
+                "rank": 53,
+                "label": "Safi",
+                "total": false
+              },
+              {
+                "id": 11294,
+                "rank": 54,
+                "label": "Youssoufia",
+                "total": false
+              },
+              {
+                "id": 11316,
+                "rank": 55,
+                "label": "Errachidia",
+                "total": false
+              },
+              {
+                "id": 11302,
+                "rank": 56,
+                "label": "Midelt",
+                "total": false
+              },
+              {
+                "id": 11265,
+                "rank": 57,
+                "label": "Ouarzazate",
+                "total": false
+              },
+              {
+                "id": 11289,
+                "rank": 58,
+                "label": "Tinghir",
+                "total": false
+              },
+              {
+                "id": 11279,
+                "rank": 59,
+                "label": "Zagora",
+                "total": false
+              },
+              {
+                "id": 11269,
+                "rank": 60,
+                "label": "Agadir-Ida-Ou-Tanane",
+                "total": false
+              },
+              {
+                "id": 11323,
+                "rank": 61,
+                "label": "Chtouka-Ait Baha",
+                "total": false
+              },
+              {
+                "id": 11321,
+                "rank": 62,
+                "label": "Inezgane-Ait Melloul",
+                "total": false
+              },
+              {
+                "id": 11270,
+                "rank": 63,
+                "label": "Taroudannt",
+                "total": false
+              },
+              {
+                "id": 11255,
+                "rank": 64,
+                "label": "Tata",
+                "total": false
+              },
+              {
+                "id": 11272,
+                "rank": 65,
+                "label": "Tiznit",
+                "total": false
+              },
+              {
+                "id": 11292,
+                "rank": 67,
+                "label": "Guelmim",
+                "total": false
+              },
+              {
+                "id": 11263,
+                "rank": 68,
+                "label": "Sidi Ifni",
+                "total": false
+              },
+              {
+                "id": 11274,
+                "rank": 69,
+                "label": "Tan-Tan",
+                "total": false
+              },
+              {
+                "id": 11295,
+                "rank": 70,
+                "label": "Boujdour",
+                "total": false
+              },
+              {
+                "id": 11286,
+                "rank": 71,
+                "label": "Es-Semara",
+                "total": false
+              },
+              {
+                "id": 11278,
+                "rank": 72,
+                "label": "Laâyoune",
+                "total": false
+              },
+              {
+                "id": 11262,
+                "rank": 75,
+                "label": "Oued Ed-Dahab",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1783609374359
+      },
+      "source_footnotes": {}
+    },
+    "hcp_bds_national_gdp": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "I4276",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/I4276",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/I4276.json",
+      "source_sha256": "9544e75eff4cf705b761b94e5f9753b8af366939b7443409e93e983405a177b7",
+      "source_release_id": "sha256:9544e75eff4cf705b761b94e5f9753b8af366939b7443409e93e983405a177b7",
+      "retrieved_at": "2026-11-25T12:51:12.647987+00:00",
+      "row_count": 350,
+      "parquet_path": "hcp_bds_national_gdp.parquet",
+      "parquet_sha256": "65166e364098cbeb72ad21bbaab055e980494f78da31daa6070f415144853b8c",
+      "source_indicator": {
+        "iid": 72,
+        "code": "I4276",
+        "label": "Décomposition du PIB (CVS) aux prix de l'année precedente chainés (Trimestrielle Base 2014)",
+        "metaData": {
+          "unit": "En millions de dhs",
+          "frequency": "T",
+          "source": "HCP-Direction de la comptabilité nationale",
+          "definitionFr": "Optique dépense : Le PIB au prix de marché est la somme des emplois finals de biens et de services (dépenses de consommation finale, formation brute de capital fixe, variation des stocks et exportations moins importations de biens et services).",
+          "footNotesFr": null,
+          "methodOfCalculationFr": null
+        },
+        "periods": [
+          "2026T2",
+          "2026T1",
+          "2025T4",
+          "2025T3",
+          "2025T2",
+          "2025T1",
+          "2024T4",
+          "2024T3",
+          "2024T2",
+          "2024T1",
+          "2023T4",
+          "2023T3",
+          "2023T2",
+          "2023T1",
+          "2022T4",
+          "2022T3",
+          "2022T2",
+          "2022T1",
+          "2021T4",
+          "2021T3",
+          "2021T2",
+          "2021T1",
+          "2020T4",
+          "2020T3",
+          "2020T2",
+          "2020T1",
+          "2019T4",
+          "2019T3",
+          "2019T2",
+          "2019T1",
+          "2018T4",
+          "2018T3",
+          "2018T2",
+          "2018T1",
+          "2017T4",
+          "2017T3",
+          "2017T2",
+          "2017T1",
+          "2016T4",
+          "2016T3",
+          "2016T2",
+          "2016T1",
+          "2015T4",
+          "2015T3",
+          "2015T2",
+          "2015T1",
+          "2014T4",
+          "2014T3",
+          "2014T2",
+          "2014T1"
+        ],
+        "dimensions": [
+          {
+            "id": 71,
+            "rank": 1,
+            "label": "Décomposition du PIB",
+            "modalites": [
+              {
+                "id": 725,
+                "rank": 1,
+                "label": "Produit intérieur brut PIB",
+                "total": true
+              },
+              {
+                "id": 726,
+                "rank": 2,
+                "label": "Importations de biens et services",
+                "total": false
+              },
+              {
+                "id": 727,
+                "rank": 3,
+                "label": "Dépenses de consommation finale des ménages",
+                "total": false
+              },
+              {
+                "id": 728,
+                "rank": 4,
+                "label": "Dépenses de Consommation Finale des Administrations Publique",
+                "total": false
+              },
+              {
+                "id": 729,
+                "rank": 5,
+                "label": "CF ISBL",
+                "total": false
+              },
+              {
+                "id": 730,
+                "rank": 6,
+                "label": "Formation Brute de Capital",
+                "total": false
+              },
+              {
+                "id": 731,
+                "rank": 7,
+                "label": "Exportations de biens et services",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1792057564937
+      },
+      "source_footnotes": {}
+    },
+    "hcp_bds_population_projection": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "I2782",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/I2782",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/I2782.json",
+      "source_sha256": "29ebacf494f0f5465b3023ef79fb3d7c8a23bc1854af7eaf712fd87dcd27f571",
+      "source_release_id": "sha256:29ebacf494f0f5465b3023ef79fb3d7c8a23bc1854af7eaf712fd87dcd27f571",
+      "retrieved_at": "2026-11-25T12:50:53.036541+00:00",
+      "row_count": 3825,
+      "parquet_path": "hcp_bds_population_projection.parquet",
+      "parquet_sha256": "3d7f78931e7a13572a28ae97ff5fee697da260171591c0cc5999ea9dd831c8ea",
+      "source_indicator": {
+        "iid": 486,
+        "code": "I2782",
+        "label": "Projections de la population des provinces et prefectures ",
+        "metaData": {
+          "unit": "Nombre",
+          "frequency": "AS",
+          "source": "Haut commissariat au plan",
+          "definitionFr": "ND",
+          "footNotesFr": null,
+          "methodOfCalculationFr": null
+        },
+        "periods": [
+          "2030",
+          "2029",
+          "2028",
+          "2027",
+          "2026",
+          "2025",
+          "2024",
+          "2023",
+          "2022",
+          "2021",
+          "2020",
+          "2019",
+          "2018",
+          "2017",
+          "2016",
+          "2015",
+          "2014"
+        ],
+        "dimensions": [
+          {
+            "id": 350,
+            "rank": 1,
+            "label": "Milieu",
+            "modalites": [
+              {
+                "id": 5402,
+                "rank": 1,
+                "label": "National",
+                "total": true
+              },
+              {
+                "id": 5403,
+                "rank": 2,
+                "label": "Urbain",
+                "total": false
+              },
+              {
+                "id": 5404,
+                "rank": 3,
+                "label": "Rural",
+                "total": false
+              }
+            ]
+          },
+          {
+            "id": 351,
+            "rank": 2,
+            "label": "Province",
+            "modalites": [
+              {
+                "id": 5405,
+                "rank": 1,
+                "label": "Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 5406,
+                "rank": 2,
+                "label": "Chefchaouen",
+                "total": false
+              },
+              {
+                "id": 5407,
+                "rank": 3,
+                "label": "Fahs-Anjra",
+                "total": false
+              },
+              {
+                "id": 5408,
+                "rank": 4,
+                "label": "Larache",
+                "total": false
+              },
+              {
+                "id": 5409,
+                "rank": 5,
+                "label": "Ouezzane",
+                "total": false
+              },
+              {
+                "id": 5410,
+                "rank": 6,
+                "label": "Tanger-Assilah",
+                "total": false
+              },
+              {
+                "id": 5411,
+                "rank": 7,
+                "label": "Tétouan",
+                "total": false
+              },
+              {
+                "id": 5412,
+                "rank": 8,
+                "label": "M'Diq-Fnideq",
+                "total": false
+              },
+              {
+                "id": 5413,
+                "rank": 9,
+                "label": "Berkane",
+                "total": false
+              },
+              {
+                "id": 5414,
+                "rank": 10,
+                "label": "Driouch",
+                "total": false
+              },
+              {
+                "id": 5415,
+                "rank": 11,
+                "label": "Figuig",
+                "total": false
+              },
+              {
+                "id": 5416,
+                "rank": 12,
+                "label": "Guercif",
+                "total": false
+              },
+              {
+                "id": 5417,
+                "rank": 13,
+                "label": "Jerada",
+                "total": false
+              },
+              {
+                "id": 5418,
+                "rank": 14,
+                "label": "Nador",
+                "total": false
+              },
+              {
+                "id": 5419,
+                "rank": 15,
+                "label": "Oujda-Angad",
+                "total": false
+              },
+              {
+                "id": 5420,
+                "rank": 16,
+                "label": "Taourirt",
+                "total": false
+              },
+              {
+                "id": 5421,
+                "rank": 17,
+                "label": "Meknès",
+                "total": false
+              },
+              {
+                "id": 5422,
+                "rank": 18,
+                "label": "Boulemane",
+                "total": false
+              },
+              {
+                "id": 5423,
+                "rank": 19,
+                "label": "El  Hajeb",
+                "total": false
+              },
+              {
+                "id": 5424,
+                "rank": 20,
+                "label": "Fès",
+                "total": false
+              },
+              {
+                "id": 5425,
+                "rank": 21,
+                "label": "Ifrane",
+                "total": false
+              },
+              {
+                "id": 5426,
+                "rank": 22,
+                "label": "Sefrou",
+                "total": false
+              },
+              {
+                "id": 5427,
+                "rank": 23,
+                "label": "Taounate",
+                "total": false
+              },
+              {
+                "id": 5428,
+                "rank": 24,
+                "label": "Taza",
+                "total": false
+              },
+              {
+                "id": 5429,
+                "rank": 25,
+                "label": "Moulay Yacoub",
+                "total": false
+              },
+              {
+                "id": 5430,
+                "rank": 26,
+                "label": "Kénitra",
+                "total": false
+              },
+              {
+                "id": 5431,
+                "rank": 27,
+                "label": "Khémisset",
+                "total": false
+              },
+              {
+                "id": 5432,
+                "rank": 28,
+                "label": "Rabat",
+                "total": false
+              },
+              {
+                "id": 5433,
+                "rank": 29,
+                "label": "Salé",
+                "total": false
+              },
+              {
+                "id": 5434,
+                "rank": 30,
+                "label": "Sidi Kacem",
+                "total": false
+              },
+              {
+                "id": 5435,
+                "rank": 31,
+                "label": "Sidi Slimane",
+                "total": false
+              },
+              {
+                "id": 5436,
+                "rank": 32,
+                "label": "Skhirate- Témara",
+                "total": false
+              },
+              {
+                "id": 5437,
+                "rank": 33,
+                "label": "Azilal",
+                "total": false
+              },
+              {
+                "id": 5438,
+                "rank": 34,
+                "label": "Béni Mellal",
+                "total": false
+              },
+              {
+                "id": 5439,
+                "rank": 35,
+                "label": "Fquih Ben Salah",
+                "total": false
+              },
+              {
+                "id": 5440,
+                "rank": 36,
+                "label": "Khénifra",
+                "total": false
+              },
+              {
+                "id": 5441,
+                "rank": 37,
+                "label": "Khouribga",
+                "total": false
+              },
+              {
+                "id": 5442,
+                "rank": 38,
+                "label": "Benslimane",
+                "total": false
+              },
+              {
+                "id": 5443,
+                "rank": 39,
+                "label": "Berrechid",
+                "total": false
+              },
+              {
+                "id": 5444,
+                "rank": 40,
+                "label": "Casablanca",
+                "total": false
+              },
+              {
+                "id": 5445,
+                "rank": 41,
+                "label": "El Jadida",
+                "total": false
+              },
+              {
+                "id": 5446,
+                "rank": 42,
+                "label": "Médiouna",
+                "total": false
+              },
+              {
+                "id": 5447,
+                "rank": 43,
+                "label": "Mohammadia",
+                "total": false
+              },
+              {
+                "id": 5448,
+                "rank": 44,
+                "label": "Nouaceur",
+                "total": false
+              },
+              {
+                "id": 5449,
+                "rank": 45,
+                "label": "Settat",
+                "total": false
+              },
+              {
+                "id": 5450,
+                "rank": 46,
+                "label": "Sidi Bennour",
+                "total": false
+              },
+              {
+                "id": 5451,
+                "rank": 47,
+                "label": "Al  Haouz",
+                "total": false
+              },
+              {
+                "id": 5452,
+                "rank": 48,
+                "label": "Chichaoua",
+                "total": false
+              },
+              {
+                "id": 5453,
+                "rank": 49,
+                "label": "El Kelâa des  Sraghna",
+                "total": false
+              },
+              {
+                "id": 5454,
+                "rank": 50,
+                "label": "Essaouira",
+                "total": false
+              },
+              {
+                "id": 5455,
+                "rank": 51,
+                "label": "Marrakech",
+                "total": false
+              },
+              {
+                "id": 5456,
+                "rank": 52,
+                "label": "Rehamna",
+                "total": false
+              },
+              {
+                "id": 5457,
+                "rank": 53,
+                "label": "Safi",
+                "total": false
+              },
+              {
+                "id": 5458,
+                "rank": 54,
+                "label": "Youssoufia",
+                "total": false
+              },
+              {
+                "id": 5459,
+                "rank": 55,
+                "label": "Errachidia",
+                "total": false
+              },
+              {
+                "id": 5460,
+                "rank": 56,
+                "label": "Midelt",
+                "total": false
+              },
+              {
+                "id": 5461,
+                "rank": 57,
+                "label": "Ouarzazate",
+                "total": false
+              },
+              {
+                "id": 5462,
+                "rank": 58,
+                "label": "Tinghir",
+                "total": false
+              },
+              {
+                "id": 5463,
+                "rank": 59,
+                "label": "Zagora",
+                "total": false
+              },
+              {
+                "id": 5464,
+                "rank": 60,
+                "label": "Agadir-Ida -Ou-Tanane",
+                "total": false
+              },
+              {
+                "id": 5465,
+                "rank": 61,
+                "label": "Chtouka- Ait Baha",
+                "total": false
+              },
+              {
+                "id": 5466,
+                "rank": 62,
+                "label": "Inezgane- Ait Melloul",
+                "total": false
+              },
+              {
+                "id": 5467,
+                "rank": 63,
+                "label": "Taroudannt",
+                "total": false
+              },
+              {
+                "id": 5468,
+                "rank": 64,
+                "label": "Tata",
+                "total": false
+              },
+              {
+                "id": 5469,
+                "rank": 65,
+                "label": "Tiznit",
+                "total": false
+              },
+              {
+                "id": 5470,
+                "rank": 66,
+                "label": "Assa-Zag",
+                "total": false
+              },
+              {
+                "id": 5471,
+                "rank": 67,
+                "label": "Guelmim",
+                "total": false
+              },
+              {
+                "id": 5472,
+                "rank": 68,
+                "label": "Sidi Ifni",
+                "total": false
+              },
+              {
+                "id": 5473,
+                "rank": 69,
+                "label": "Tan-Tan",
+                "total": false
+              },
+              {
+                "id": 5474,
+                "rank": 70,
+                "label": "Boujdour",
+                "total": false
+              },
+              {
+                "id": 5475,
+                "rank": 71,
+                "label": "Es-Semara",
+                "total": false
+              },
+              {
+                "id": 5476,
+                "rank": 72,
+                "label": "Laâyoune",
+                "total": false
+              },
+              {
+                "id": 5477,
+                "rank": 73,
+                "label": "Tarfaya",
+                "total": false
+              },
+              {
+                "id": 5478,
+                "rank": 74,
+                "label": "Aousserd",
+                "total": false
+              },
+              {
+                "id": 5479,
+                "rank": 75,
+                "label": "Oued Ed-Dahab",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1765783800000
+      },
+      "source_footnotes": {}
+    },
+    "ipc": {
+      "contract_version": "1.0.0",
+      "contract_status": "approved",
+      "publication_allowed": true,
+      "source_indicator_id": "I4166",
+      "source_url": "https://bds.hcp.ma/api/v1/indicators/I4166",
+      "source_archive": "data-acquisition/research/local/bds_hcp_api/pulling-indicators-inventory/hcp/archive/I4166.json",
+      "source_sha256": "b8c6caed041e70b53c7d30f4a2c2a9c398f0313bfe65d36853a622b8a71003d9",
+      "source_release_id": "sha256:b8c6caed041e70b53c7d30f4a2c2a9c398f0313bfe65d36853a622b8a71003d9",
+      "retrieved_at": "2026-11-25T12:43:40.069297+00:00",
+      "row_count": 310072,
+      "parquet_path": "ipc.parquet",
+      "parquet_sha256": "787efe47030560ff5baeae5d0b66cf6314a29267cebcd0c2f0081fd3d8226f36",
+      "source_indicator": {
+        "iid": 77,
+        "code": "I4166",
+        "label": "Indice des prix à la consommation (Mensuel) (Base 100 2017)",
+        "metaData": {
+          "unit": "Indice",
+          "frequency": "M",
+          "source": "Division des Indices Statistiques (HCP)",
+          "definitionFr": "L'indice des prix à la consommation (base 100 : 2017) mesure la variation relative des prix à la consommation d’un panier fixe de produits consommés par les ménages marocains.",
+          "footNotesFr": null,
+          "methodOfCalculationFr": null
+        },
+        "periods": [
+          "2026M5",
+          "2026M4",
+          "2026M3",
+          "2026M2",
+          "2026M1",
+          "2025M12",
+          "2025M11",
+          "2025M10",
+          "2025M9",
+          "2025M8",
+          "2025M7",
+          "2025M6",
+          "2025M5",
+          "2025M4",
+          "2025M3",
+          "2025M2",
+          "2025M1",
+          "2024M12",
+          "2024M11",
+          "2024M10",
+          "2024M9",
+          "2024M8",
+          "2024M7",
+          "2024M6",
+          "2024M5",
+          "2024M4",
+          "2024M3",
+          "2024M2",
+          "2024M1",
+          "2023M12",
+          "2023M11",
+          "2023M10",
+          "2023M9",
+          "2023M8",
+          "2023M7",
+          "2023M6",
+          "2023M5",
+          "2023M4",
+          "2023M3",
+          "2023M2",
+          "2023M1",
+          "2022M12",
+          "2022M11",
+          "2022M10",
+          "2022M9",
+          "2022M8",
+          "2022M7",
+          "2022M6",
+          "2022M5",
+          "2022M4",
+          "2022M3",
+          "2022M2",
+          "2022M1",
+          "2021M12",
+          "2021M11",
+          "2021M10",
+          "2021M9",
+          "2021M8",
+          "2021M7",
+          "2021M6",
+          "2021M5",
+          "2021M4",
+          "2021M3",
+          "2021M2",
+          "2021M1",
+          "2020M12",
+          "2020M11",
+          "2020M10",
+          "2020M9",
+          "2020M8",
+          "2020M7",
+          "2020M6",
+          "2020M5",
+          "2020M4",
+          "2020M3",
+          "2020M2",
+          "2020M1",
+          "2019M12",
+          "2019M11",
+          "2019M10",
+          "2019M9",
+          "2019M8",
+          "2019M7",
+          "2019M6",
+          "2019M5",
+          "2019M4",
+          "2019M3",
+          "2019M2",
+          "2019M1",
+          "2018M12",
+          "2018M11",
+          "2018M10",
+          "2018M9",
+          "2018M8",
+          "2018M7",
+          "2018M6",
+          "2018M5",
+          "2018M4",
+          "2018M3",
+          "2018M2",
+          "2018M1",
+          "2017M12",
+          "2017M11",
+          "2017M10",
+          "2017M9",
+          "2017M8",
+          "2017M7",
+          "2017M6",
+          "2017M5",
+          "2017M4",
+          "2017M3",
+          "2017M2",
+          "2017M1"
+        ],
+        "dimensions": [
+          {
+            "id": 78,
+            "rank": 1,
+            "label": "Villes",
+            "modalites": [
+              {
+                "id": 954,
+                "rank": 1,
+                "label": "Agadir",
+                "total": false
+              },
+              {
+                "id": 955,
+                "rank": 2,
+                "label": "Casablanca",
+                "total": false
+              },
+              {
+                "id": 956,
+                "rank": 3,
+                "label": "Fès",
+                "total": false
+              },
+              {
+                "id": 957,
+                "rank": 4,
+                "label": "Kénitra",
+                "total": false
+              },
+              {
+                "id": 958,
+                "rank": 5,
+                "label": "Marrakech",
+                "total": false
+              },
+              {
+                "id": 959,
+                "rank": 6,
+                "label": "Oujda",
+                "total": false
+              },
+              {
+                "id": 960,
+                "rank": 7,
+                "label": "Rabat",
+                "total": false
+              },
+              {
+                "id": 961,
+                "rank": 8,
+                "label": "Tétouan",
+                "total": false
+              },
+              {
+                "id": 962,
+                "rank": 9,
+                "label": "Meknès",
+                "total": false
+              },
+              {
+                "id": 963,
+                "rank": 10,
+                "label": "Tanger",
+                "total": false
+              },
+              {
+                "id": 964,
+                "rank": 11,
+                "label": "Laâyoune",
+                "total": false
+              },
+              {
+                "id": 965,
+                "rank": 12,
+                "label": "Dakhla",
+                "total": false
+              },
+              {
+                "id": 966,
+                "rank": 13,
+                "label": "Guelmim",
+                "total": false
+              },
+              {
+                "id": 967,
+                "rank": 14,
+                "label": "Settat",
+                "total": false
+              },
+              {
+                "id": 968,
+                "rank": 15,
+                "label": "Safi",
+                "total": false
+              },
+              {
+                "id": 969,
+                "rank": 16,
+                "label": "Béni Mellal",
+                "total": false
+              },
+              {
+                "id": 970,
+                "rank": 17,
+                "label": "Al Hoceima",
+                "total": false
+              },
+              {
+                "id": 971,
+                "rank": 18,
+                "label": "Errachidia",
+                "total": false
+              },
+              {
+                "id": 972,
+                "rank": 19,
+                "label": "National",
+                "total": true
+              }
+            ]
+          },
+          {
+            "id": 79,
+            "rank": 2,
+            "label": "Divisions et groupes de produits",
+            "modalites": [
+              {
+                "id": 973,
+                "rank": 1,
+                "label": "(GR) GENERAL",
+                "total": true
+              },
+              {
+                "id": 974,
+                "rank": 2,
+                "label": "(01) PRODUITS ALIMENTAIRES ET BOISSONS NON ALCOOLISÉES",
+                "total": false
+              },
+              {
+                "id": 975,
+                "rank": 3,
+                "label": "(011) PRODUITS ALIMENTAIRES",
+                "total": false
+              },
+              {
+                "id": 976,
+                "rank": 4,
+                "label": "(0111) PAIN ET CEREALES",
+                "total": false
+              },
+              {
+                "id": 977,
+                "rank": 5,
+                "label": "(0112) VIANDE",
+                "total": false
+              },
+              {
+                "id": 978,
+                "rank": 6,
+                "label": "(0113) POISSON ET FRUITS DE MER",
+                "total": false
+              },
+              {
+                "id": 979,
+                "rank": 7,
+                "label": "(0114) LAIT, FROMAGE ET OEUFS",
+                "total": false
+              },
+              {
+                "id": 980,
+                "rank": 8,
+                "label": "(0115) HUILES ET GRAISSES",
+                "total": false
+              },
+              {
+                "id": 981,
+                "rank": 9,
+                "label": "(0116) FRUITS",
+                "total": false
+              },
+              {
+                "id": 982,
+                "rank": 10,
+                "label": "(0117) LEGUMES",
+                "total": false
+              },
+              {
+                "id": 983,
+                "rank": 11,
+                "label": "(0118) SUCRE, CONFITURE, MIEL, CHOCOLAT ET CONFESERIE",
+                "total": false
+              },
+              {
+                "id": 984,
+                "rank": 12,
+                "label": "(0119) PRODUITS ALIMENTAIRES N.C.A.",
+                "total": false
+              },
+              {
+                "id": 985,
+                "rank": 13,
+                "label": "(012) BOISSONS NON ALCOOLISÉES",
+                "total": false
+              },
+              {
+                "id": 986,
+                "rank": 14,
+                "label": "(0121) CAFE, THE ET CACAO",
+                "total": false
+              },
+              {
+                "id": 987,
+                "rank": 15,
+                "label": "(0122) EAUX MINERALES, BOISSONS RAFRAICHISSANTES, JUS DE FRUITS ET DE LEGUMES (ND)",
+                "total": false
+              },
+              {
+                "id": 988,
+                "rank": 16,
+                "label": "(02) BOISSONS ALCOOLISÉES, TABAC ET STUPÉFIANTS",
+                "total": false
+              },
+              {
+                "id": 989,
+                "rank": 17,
+                "label": "(021) BOISSONS ALCOOLISÉES",
+                "total": false
+              },
+              {
+                "id": 990,
+                "rank": 18,
+                "label": "(0211) SPIRITUEUX",
+                "total": false
+              },
+              {
+                "id": 991,
+                "rank": 19,
+                "label": "(0212) VIN ET BOISSONS FERMENTÉES",
+                "total": false
+              },
+              {
+                "id": 992,
+                "rank": 20,
+                "label": "(0213) BIÈRE",
+                "total": false
+              },
+              {
+                "id": 993,
+                "rank": 21,
+                "label": "(022) TABAC",
+                "total": false
+              },
+              {
+                "id": 994,
+                "rank": 22,
+                "label": "(0220) TABAC",
+                "total": false
+              },
+              {
+                "id": 995,
+                "rank": 23,
+                "label": "(03) ARTICLES D'HABILLEMENT ET CHAUSSURES",
+                "total": false
+              },
+              {
+                "id": 996,
+                "rank": 24,
+                "label": "(031) ARTICLES D'HABILLEMENT",
+                "total": false
+              },
+              {
+                "id": 997,
+                "rank": 25,
+                "label": "(0311) TISSUS POUR HABILLEMENT",
+                "total": false
+              },
+              {
+                "id": 998,
+                "rank": 26,
+                "label": "(0312) VETEMENTS",
+                "total": false
+              },
+              {
+                "id": 999,
+                "rank": 27,
+                "label": "(0313) AUTRES ARTICLES ET ACCESSOIRES D'HABILLEMENT",
+                "total": false
+              },
+              {
+                "id": 1000,
+                "rank": 28,
+                "label": "(0314) NETTOYAGE, REPARATION ET LOCATION D'ARTICLES D'HABILLEMENT",
+                "total": false
+              },
+              {
+                "id": 1001,
+                "rank": 29,
+                "label": "(032) CHAUSSURES",
+                "total": false
+              },
+              {
+                "id": 1002,
+                "rank": 30,
+                "label": "(0321) CHAUSSURES DIVERSES",
+                "total": false
+              },
+              {
+                "id": 1003,
+                "rank": 31,
+                "label": "(0322) CORDONNERIE",
+                "total": false
+              },
+              {
+                "id": 1004,
+                "rank": 32,
+                "label": "(04) LOGEMENT, EAU, GAZ, ELECTRICITE ET AUTRES COMBUSTIBLES",
+                "total": false
+              },
+              {
+                "id": 1005,
+                "rank": 33,
+                "label": "(041) LOYERS EFFECTIFS",
+                "total": false
+              },
+              {
+                "id": 1006,
+                "rank": 34,
+                "label": "(0411) LOYERS EFFECTIVEMENT PAYES PAR LES LOCATAIRES",
+                "total": false
+              },
+              {
+                "id": 1007,
+                "rank": 35,
+                "label": "(043) ENTRETIEN ET REPARATION DE LOGEMENT",
+                "total": false
+              },
+              {
+                "id": 1008,
+                "rank": 36,
+                "label": "(0431) FOURNITURES POUR TRAVAUX D'ENTRETIEN ET DE REPARATION DES LOGEMENT",
+                "total": false
+              },
+              {
+                "id": 1009,
+                "rank": 37,
+                "label": "(0432) SERVICES CONCERNANT L'ENTRETIEN ET LES RÉPARATIONS DU LOGEMENT",
+                "total": false
+              },
+              {
+                "id": 1010,
+                "rank": 38,
+                "label": "(044) ALIMENTATION EN EAU ET SERVICES DIVERS LIÉS AU LOGEMENT",
+                "total": false
+              },
+              {
+                "id": 1011,
+                "rank": 39,
+                "label": "(0441) ALIMENTATION EN EAU ET ASSAINISSEMENT",
+                "total": false
+              },
+              {
+                "id": 1012,
+                "rank": 40,
+                "label": "(0442) Collecte des ordures ménagères",
+                "total": false
+              },
+              {
+                "id": 1013,
+                "rank": 41,
+                "label": "(0444) Services divers liés au logement n.c.a",
+                "total": false
+              },
+              {
+                "id": 1014,
+                "rank": 42,
+                "label": "(045) ELECTRICITE, GAZ ET AUTRES COMBUSTIBLES",
+                "total": false
+              },
+              {
+                "id": 1015,
+                "rank": 43,
+                "label": "(0451) ELECTRICITE",
+                "total": false
+              },
+              {
+                "id": 1016,
+                "rank": 44,
+                "label": "(0452) GAZ",
+                "total": false
+              },
+              {
+                "id": 1017,
+                "rank": 45,
+                "label": "(0454) COMBUSTIBLES SOLIDES",
+                "total": false
+              },
+              {
+                "id": 1018,
+                "rank": 46,
+                "label": "(05) MEUBLES, ARTICLES DE MENAGE ET ENTRETIEN COURANT DU FOYER",
+                "total": false
+              },
+              {
+                "id": 1019,
+                "rank": 47,
+                "label": "(051) MEUBLES, ARTICLES D'AMEUBLEMENT, TAPIS ET AUTRES REVETEMENTS",
+                "total": false
+              },
+              {
+                "id": 1020,
+                "rank": 48,
+                "label": "(0511) MEUBLES ET ARTICLES D'AMEUBLEMENT",
+                "total": false
+              },
+              {
+                "id": 1021,
+                "rank": 49,
+                "label": "(0512) TAPIS ET REVÊTEMENTS DE SOL DIVERS",
+                "total": false
+              },
+              {
+                "id": 1022,
+                "rank": 50,
+                "label": "(052) ARTICLES DE MÉNAGE EN TEXTILES",
+                "total": false
+              },
+              {
+                "id": 1023,
+                "rank": 51,
+                "label": "(0520) ARTICLES DE MENAGE EN TEXTILES",
+                "total": false
+              },
+              {
+                "id": 1024,
+                "rank": 52,
+                "label": "(053) APPAREILS MÉNAGERS",
+                "total": false
+              },
+              {
+                "id": 1025,
+                "rank": 53,
+                "label": "(0531) GROS APPAREILS MENAGERS,ELECTRIQUES OU NON",
+                "total": false
+              },
+              {
+                "id": 1026,
+                "rank": 54,
+                "label": "(0532) PETITS APPAREILS ÉLECTROMÉNAGERS",
+                "total": false
+              },
+              {
+                "id": 1027,
+                "rank": 55,
+                "label": "(0533) REPARATION D'APPAREILS MÉNAGERS",
+                "total": false
+              },
+              {
+                "id": 1028,
+                "rank": 56,
+                "label": "(054) VERRERIE, VAISSELLE ET USTENSILES DE MÉNAGE",
+                "total": false
+              },
+              {
+                "id": 1029,
+                "rank": 57,
+                "label": "(0540) VERRERIE, VAISSELLE ET USTENSILES DE MÉNAGE",
+                "total": false
+              },
+              {
+                "id": 1030,
+                "rank": 58,
+                "label": "(055) OUTILLAGE ET AUTRE MATÉRIEL POUR LA MAISON ET LE JARDIN",
+                "total": false
+              },
+              {
+                "id": 1031,
+                "rank": 59,
+                "label": "(0552) PETIT OUTILLAGE ET ACCESSOIRES DIVERS",
+                "total": false
+              },
+              {
+                "id": 1032,
+                "rank": 60,
+                "label": "(056) BIENS ET SERVICES LIÉS À L'ENTRETIEN COURANT DU FOYER",
+                "total": false
+              },
+              {
+                "id": 1033,
+                "rank": 61,
+                "label": "(0561) BIENS D'ÉQUIPEMENT MÉNAGER NON DURABLES",
+                "total": false
+              },
+              {
+                "id": 1034,
+                "rank": 62,
+                "label": "(0562) SERVICES DOMESTIQUES ET SERVICES MÉNAGERS",
+                "total": false
+              },
+              {
+                "id": 1035,
+                "rank": 63,
+                "label": "(06) SANTÉ",
+                "total": false
+              },
+              {
+                "id": 1036,
+                "rank": 64,
+                "label": "(061) - Produits, appareils et matériels médicaux",
+                "total": false
+              },
+              {
+                "id": 1037,
+                "rank": 65,
+                "label": "(0611) PRODUITS PHARMACEUTIQUES",
+                "total": false
+              },
+              {
+                "id": 1038,
+                "rank": 66,
+                "label": "(0612) PRODUITS MEDICAUX DIVERS",
+                "total": false
+              },
+              {
+                "id": 1039,
+                "rank": 67,
+                "label": "(0613) APPAREILS ET MATERIEL THERAPEUTIQUES",
+                "total": false
+              },
+              {
+                "id": 1040,
+                "rank": 68,
+                "label": "(062) SERVICES AMBULATOIRES",
+                "total": false
+              },
+              {
+                "id": 1041,
+                "rank": 69,
+                "label": "(0621) SERVICES MÉDICAUX",
+                "total": false
+              },
+              {
+                "id": 1042,
+                "rank": 70,
+                "label": "(0622) SERVICES DENTAIRES",
+                "total": false
+              },
+              {
+                "id": 1043,
+                "rank": 71,
+                "label": "(0623) SERVICES PARAMÉDICAUX",
+                "total": false
+              },
+              {
+                "id": 1044,
+                "rank": 72,
+                "label": "(063) SERVICES HOSPITALIERS",
+                "total": false
+              },
+              {
+                "id": 1045,
+                "rank": 73,
+                "label": "(0630) SERVICES HOSPITALIERS",
+                "total": false
+              },
+              {
+                "id": 1046,
+                "rank": 74,
+                "label": "(07) TRANSPORTS",
+                "total": false
+              },
+              {
+                "id": 1047,
+                "rank": 75,
+                "label": "(071) ACHAT DE VÉHICULES",
+                "total": false
+              },
+              {
+                "id": 1048,
+                "rank": 76,
+                "label": "(0711) VOITURES AUTOMOBILES",
+                "total": false
+              },
+              {
+                "id": 1049,
+                "rank": 77,
+                "label": "(0712) MOTOCYCLES",
+                "total": false
+              },
+              {
+                "id": 1050,
+                "rank": 78,
+                "label": "(0713) BICYCLETTES",
+                "total": false
+              },
+              {
+                "id": 1051,
+                "rank": 79,
+                "label": "(072) DÉPENSES D'UTILISATION DES VÉHICULES",
+                "total": false
+              },
+              {
+                "id": 1052,
+                "rank": 80,
+                "label": "(0721) PIECES DE RECHANGE ET ACCESSOIRES POUR VEHICULES DE TOURISME",
+                "total": false
+              },
+              {
+                "id": 1053,
+                "rank": 81,
+                "label": "(0722) CARBURANTS ET LUBRIFIANTS POUR VEHICULES DE TOURISME",
+                "total": false
+              },
+              {
+                "id": 1054,
+                "rank": 82,
+                "label": "(0723) ENTRETIEN ET REPARATION DE VEHICULES PARTICULIERS",
+                "total": false
+              },
+              {
+                "id": 1055,
+                "rank": 83,
+                "label": "(0724) SERVICES DIVERS LIES AUX VEHICULES PARTICULIERS",
+                "total": false
+              },
+              {
+                "id": 1056,
+                "rank": 84,
+                "label": "(073) SERVICES DE TRANSPORT",
+                "total": false
+              },
+              {
+                "id": 1057,
+                "rank": 85,
+                "label": "(0731) TRANSPORT FERROVIAIRE DE PASSAGERS",
+                "total": false
+              },
+              {
+                "id": 1058,
+                "rank": 86,
+                "label": "(0732) TRANSPORT ROUTIER DE PASSAGERS",
+                "total": false
+              },
+              {
+                "id": 1059,
+                "rank": 87,
+                "label": "(0733) TRANSPORT AÉRIEN DE PASSAGERS",
+                "total": false
+              },
+              {
+                "id": 1060,
+                "rank": 88,
+                "label": "(08) COMMUNICATIONS",
+                "total": false
+              },
+              {
+                "id": 1061,
+                "rank": 89,
+                "label": "(081) SERVICES POSTAUX",
+                "total": false
+              },
+              {
+                "id": 1062,
+                "rank": 90,
+                "label": "(0810) SERVICES POSTAUX",
+                "total": false
+              },
+              {
+                "id": 1063,
+                "rank": 91,
+                "label": "(082) MATÉRIEL DE TÉLÉPHONIE ET DE TÉLÉCOPIE",
+                "total": false
+              },
+              {
+                "id": 1064,
+                "rank": 92,
+                "label": "(0820) MATERIEL DE TELEPHONIE ET DE TELECOPIE",
+                "total": false
+              },
+              {
+                "id": 1065,
+                "rank": 93,
+                "label": "(083) SERVICES DE TÉLÉPHONIE ET DE TÉLÉCOPIE",
+                "total": false
+              },
+              {
+                "id": 1066,
+                "rank": 94,
+                "label": "(0830) SERVICES DE TELEPHONIE ET DE TELECOPIE",
+                "total": false
+              },
+              {
+                "id": 1067,
+                "rank": 95,
+                "label": "(09) LOISIRS ET CULTURE",
+                "total": false
+              },
+              {
+                "id": 1068,
+                "rank": 96,
+                "label": "(091) MATÉRIEL AUDIOVISUEL, PHOTOGRAPHIQUE ET DE TRAITEMENT DE L'INFORMATION",
+                "total": false
+              },
+              {
+                "id": 1069,
+                "rank": 97,
+                "label": "(0911) MATERIEL DE RECEPTION, D'ENREGISTREMENT ET DE REPRODUCTION DU SON ET DE L'IMAGE",
+                "total": false
+              },
+              {
+                "id": 1070,
+                "rank": 98,
+                "label": "(0912) MATERIEL PHOTOGRAPHIQUE ET CINEMATOGRAPHIQUE ET APPAREILS OPTIQUES",
+                "total": false
+              },
+              {
+                "id": 1071,
+                "rank": 99,
+                "label": "(0913) MATÉRIEL DE TRAITEMENT DE L'INFORMATION",
+                "total": false
+              },
+              {
+                "id": 1072,
+                "rank": 100,
+                "label": "(0914) SUPPORTS D'ENREGISTREMENT",
+                "total": false
+              },
+              {
+                "id": 1073,
+                "rank": 101,
+                "label": "(0915) REPARATION DE MATERIEL AUDIOVISUEL, PHOTOGRAPHIQUE ET DE TRAITEMENT DE L'INFORMATION",
+                "total": false
+              },
+              {
+                "id": 1074,
+                "rank": 102,
+                "label": "(092) Autres biens durables à fonction récréative et culturelle",
+                "total": false
+              },
+              {
+                "id": 1075,
+                "rank": 103,
+                "label": "(0922) Instruments de musique et biens durables destinés aux loisirs d'intérieur",
+                "total": false
+              },
+              {
+                "id": 1076,
+                "rank": 104,
+                "label": "(093) AUTRES ARTICLES ET MATÉRIEL DE LOISIRS, DE JARDINAGE ET ANIM",
+                "total": false
+              },
+              {
+                "id": 1077,
+                "rank": 105,
+                "label": "(0931) JEUX, JOUETS ET PASSE-TEMPS",
+                "total": false
+              },
+              {
+                "id": 1078,
+                "rank": 106,
+                "label": "(0932) ARTICLES DE SPORT, MATÉRIEL DE CAMPING ET MATÉRIEL POUR ACTIVITES DE PEIL AIR",
+                "total": false
+              },
+              {
+                "id": 1079,
+                "rank": 107,
+                "label": "(0933) PRODUITS POUR JARDINS, PLANTES ET FLEURS",
+                "total": false
+              },
+              {
+                "id": 1080,
+                "rank": 108,
+                "label": "(094) SERVICES RÉCRÉATIFS ET CULTURELS",
+                "total": false
+              },
+              {
+                "id": 1081,
+                "rank": 109,
+                "label": "(0941) SERVICES RCREATIFS ET SPORTIFS",
+                "total": false
+              },
+              {
+                "id": 1082,
+                "rank": 110,
+                "label": "(0942) SERVICES CULTURELS",
+                "total": false
+              },
+              {
+                "id": 1083,
+                "rank": 111,
+                "label": "(0943) JEUX DE HASARD",
+                "total": false
+              },
+              {
+                "id": 1084,
+                "rank": 112,
+                "label": "(095) JOURNAUX, LIVRES ET ARTICLES DE PAPETERIE",
+                "total": false
+              },
+              {
+                "id": 1085,
+                "rank": 113,
+                "label": "(0951) LIVRES",
+                "total": false
+              },
+              {
+                "id": 1086,
+                "rank": 114,
+                "label": "(0952) JOURNAUX ET PUBLICATIONS PERIODIQUES",
+                "total": false
+              },
+              {
+                "id": 1087,
+                "rank": 115,
+                "label": "(0954) PAPETERIE ET MATÉRIEL DE DESSIN",
+                "total": false
+              },
+              {
+                "id": 1088,
+                "rank": 116,
+                "label": "(096) FORFAITS TOURISTIQUES",
+                "total": false
+              },
+              {
+                "id": 1089,
+                "rank": 117,
+                "label": "(0960) FORFAITS TOURISTIQUES",
+                "total": false
+              },
+              {
+                "id": 1090,
+                "rank": 118,
+                "label": "(10) ENSEIGNEMENT",
+                "total": false
+              },
+              {
+                "id": 1091,
+                "rank": 119,
+                "label": "(101) ENSEIGNEMENT PRÉÉLÉMENTAIRE ET PRIMAIRE",
+                "total": false
+              },
+              {
+                "id": 1092,
+                "rank": 120,
+                "label": "(1010) ENSEIGNEMENT PRÉÉLÉMENTAIRE ET PRIMAIRE",
+                "total": false
+              },
+              {
+                "id": 1093,
+                "rank": 121,
+                "label": "(102) ENSEIGNEMENT SECONDAIRE",
+                "total": false
+              },
+              {
+                "id": 1094,
+                "rank": 122,
+                "label": "(1020) ENSEIGNEMENT SECONDAIRE",
+                "total": false
+              },
+              {
+                "id": 1095,
+                "rank": 123,
+                "label": "(103) ENSEIGNEMENT POSTSECONDAIRE NON SUPÉRIEUR",
+                "total": false
+              },
+              {
+                "id": 1096,
+                "rank": 124,
+                "label": "(1030) ENSEIGNEMENT POSTSECONDAIRE NON SUPÉRIEUR",
+                "total": false
+              },
+              {
+                "id": 1097,
+                "rank": 125,
+                "label": "(104) ENSEIGNEMENT SUPÉRIEUR",
+                "total": false
+              },
+              {
+                "id": 1098,
+                "rank": 126,
+                "label": "(1040) ENSEIGNEMENT SUPÉRIEUR",
+                "total": false
+              },
+              {
+                "id": 1099,
+                "rank": 127,
+                "label": "(105) ENSEIGNEMENT NON DÉFINI PAR NIVEAU",
+                "total": false
+              },
+              {
+                "id": 1100,
+                "rank": 128,
+                "label": "(1050) ENSEIGNEMENT NON DÉFINI PAR NIVEAU",
+                "total": false
+              },
+              {
+                "id": 1101,
+                "rank": 129,
+                "label": "(11) RESTAURANTS ET HÔTELS",
+                "total": false
+              },
+              {
+                "id": 1102,
+                "rank": 130,
+                "label": "(111) SERVICES DE RESTAURATION",
+                "total": false
+              },
+              {
+                "id": 1103,
+                "rank": 131,
+                "label": "(1111) RESTAURANTS, CAFÉS ET ÉTABLISSEMENTS SIMILAIRES",
+                "total": false
+              },
+              {
+                "id": 1104,
+                "rank": 132,
+                "label": "(1112) CANTINES",
+                "total": false
+              },
+              {
+                "id": 1105,
+                "rank": 133,
+                "label": "(112) SERVICES D'HÉBERGEMENT",
+                "total": false
+              },
+              {
+                "id": 1106,
+                "rank": 134,
+                "label": "(1120) SERVICES D'HÉBERGEMENT",
+                "total": false
+              },
+              {
+                "id": 1107,
+                "rank": 135,
+                "label": "(12) BIENS ET SERVICES DIVERS",
+                "total": false
+              },
+              {
+                "id": 1108,
+                "rank": 136,
+                "label": "(121) SOINS CORPORELS",
+                "total": false
+              },
+              {
+                "id": 1109,
+                "rank": 137,
+                "label": "(1211) SALONS DE COIFFURE ET INSTITUTS DE SOINS ET DE BEAUTÉ",
+                "total": false
+              },
+              {
+                "id": 1110,
+                "rank": 138,
+                "label": "(1212) APPAREILS ELECTRIQUES POUR SOINS CORPORELS",
+                "total": false
+              },
+              {
+                "id": 1111,
+                "rank": 139,
+                "label": "(1213) AUTRES APPAREILS, ARTICLES ET PRODUITS POUR SOINS CORPORELS",
+                "total": false
+              },
+              {
+                "id": 1112,
+                "rank": 140,
+                "label": "(123) EFFETS PERSONNELS N.C.A.",
+                "total": false
+              },
+              {
+                "id": 1113,
+                "rank": 141,
+                "label": "(1231) ARTICLES DE BIJOUTERIE ET HORLOGERIE",
+                "total": false
+              },
+              {
+                "id": 1114,
+                "rank": 142,
+                "label": "(1232) AUTRES EFFETS PERSONNELS",
+                "total": false
+              },
+              {
+                "id": 1115,
+                "rank": 143,
+                "label": "(125) ASSURANCE",
+                "total": false
+              },
+              {
+                "id": 1116,
+                "rank": 144,
+                "label": "(1254) ASSURANCE TRANSPORTS",
+                "total": false
+              },
+              {
+                "id": 1117,
+                "rank": 145,
+                "label": "(126) SERVICES FINANCIERS",
+                "total": false
+              },
+              {
+                "id": 1118,
+                "rank": 146,
+                "label": "(1261) COUT DES SERVICES D'INTERMEDIATION FINANCIER",
+                "total": false
+              },
+              {
+                "id": 1119,
+                "rank": 147,
+                "label": "(127) AUTRES SERVICES",
+                "total": false
+              },
+              {
+                "id": 1120,
+                "rank": 148,
+                "label": "(1270) AUTRES SERVICES",
+                "total": false
+              }
+            ]
+          }
+        ],
+        "isShutOff": false,
+        "shutOffComment": null,
+        "updatingDate": 1782131181708
+      },
+      "source_footnotes": {}
+    }
+  }
+}

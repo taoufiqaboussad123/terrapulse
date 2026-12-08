@@ -1,0 +1,1662 @@
+{
+  "initiative": "TERRAPULSE_AI_INITIATIVE_02",
+  "generated_at": "2026-11-26T02:37:44.389263+00:00",
+  "status": "research_candidates",
+  "datasets": [
+    {
+      "dataset_id": "hcp_regional_accounts",
+      "publisher": "HCP",
+      "geographic_grain": "region",
+      "frequency": "annual",
+      "file": "staging\\hcp_regional\\regional_observations_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 2016,
+      "columns": 21,
+      "sha256": "328ca9e9d8812f6b9d08da85c8984520de83cba461f59cea9f2484e9880971d3",
+      "size_bytes": 32885,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "region_key",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "region",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "year",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "publication_vintage",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "raw_value",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "accounting_base",
+          "dtype": "object",
+          "missing": 2016,
+          "nullable_observed": true
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 2016,
+          "nullable_observed": true
+        },
+        {
+          "name": "source_url",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_document",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_location",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "table_id",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_row",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_column",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 2016,
+      "indicators": [
+        "consumption_national_share",
+        "consumption_per_capita",
+        "gdp_growth_contribution",
+        "gdp_national_share",
+        "gdp_net_taxes_share",
+        "gdp_nominal",
+        "gdp_per_capita",
+        "gdp_primary_share",
+        "gdp_real_growth",
+        "gdp_secondary_share",
+        "gdp_tertiary_share",
+        "household_consumption",
+        "national_net_taxes_share",
+        "national_primary_va_share",
+        "national_secondary_va_share",
+        "national_tertiary_va_share",
+        "net_product_taxes",
+        "va_primary",
+        "va_secondary",
+        "va_tertiary"
+      ]
+    },
+    {
+      "dataset_id": "bam_history",
+      "publisher": "Bank Al-Maghrib",
+      "geographic_grain": "banking_area/locality",
+      "frequency": "monthly",
+      "file": "staging\\bam_history\\bam_history_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 8686,
+      "columns": 17,
+      "sha256": "7c5b9266ee989009a77e1e108efed1af37a86383068731e58e5ba8cf957fef3a",
+      "size_bytes": 166036,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_code",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geography",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_url",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_title",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_page",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_line",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "raw_line",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 8686,
+          "nullable_observed": true
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 8686,
+      "indicators": [
+        "bank_branches",
+        "bank_credits",
+        "bank_deposits",
+        "national_credit_share",
+        "national_deposit_share"
+      ]
+    },
+    {
+      "dataset_id": "finance_initial",
+      "publisher": "BAM/ANCFCC",
+      "geographic_grain": "banking_area/city",
+      "frequency": "mixed",
+      "file": "staging\\finance\\finance_observations_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 34,
+      "columns": 16,
+      "sha256": "0db3b799f1933b459263a6f331240f553d08ee08a664205ee68a4dfe649f1eec",
+      "size_bytes": 10658,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_code",
+          "dtype": "str",
+          "missing": 14,
+          "nullable_observed": true
+        },
+        {
+          "name": "geography",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "category",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 34,
+          "nullable_observed": true
+        },
+        {
+          "name": "source_document",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_page",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "extraction_method",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 34,
+      "indicators": [
+        "bank_branches",
+        "bank_credits",
+        "bank_deposits",
+        "national_credit_share",
+        "national_deposit_share",
+        "property_price_qoq",
+        "property_transactions_qoq"
+      ]
+    },
+    {
+      "dataset_id": "ipai_history",
+      "publisher": "BAM/ANCFCC",
+      "geographic_grain": "city",
+      "frequency": "quarterly",
+      "file": "staging\\ipai_history\\ipai_history_v2_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 252,
+      "columns": 19,
+      "sha256": "e885f13b927456d1849cbceefe09ecc67aac9d1601edef772c8e7b23cd8f7034",
+      "size_bytes": 16233,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geography",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "category",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "float64",
+          "missing": 21,
+          "nullable_observed": true
+        },
+        {
+          "name": "raw_value",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "layout",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_url",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_page",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_line",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_column",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "block_id",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 252,
+          "nullable_observed": true
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 231,
+      "indicators": [
+        "property_price_qoq",
+        "property_transactions_qoq"
+      ]
+    },
+    {
+      "dataset_id": "water_resources",
+      "publisher": "Maa Dialna",
+      "geographic_grain": "hydraulic_basin",
+      "frequency": "daily",
+      "file": "staging\\maadialna\\water_observations_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 75,
+      "columns": 15,
+      "sha256": "e0326aacb19f46c4ecf48766e15ffd35cad50daca98498240fd2070875412b5a",
+      "size_bytes": 14044,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geography",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "raw_value",
+          "dtype": "str",
+          "missing": 19,
+          "nullable_observed": true
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_url",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_page",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_text_file",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 75,
+          "nullable_observed": true
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 75,
+      "indicators": [
+        "previous_year_fill_rate",
+        "reservoir_capacity",
+        "reservoir_fill_rate_derived",
+        "reservoir_stock"
+      ]
+    },
+    {
+      "dataset_id": "public_investment",
+      "publisher": "MEF",
+      "geographic_grain": "region/project",
+      "frequency": "budget_vintage",
+      "file": "staging\\investment\\investment_projects_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 20,
+      "columns": 23,
+      "sha256": "5b622c7615f068511fbe2d43f0601c92359f1297d3797c20701652a2b3db1d5b",
+      "size_bytes": 15830,
+      "schema": [
+        {
+          "name": "project_id",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "project_name",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sector",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "project_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "total_cost_mdh",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "cp_2026_mdh",
+          "dtype": "float64",
+          "missing": 10,
+          "nullable_observed": true
+        },
+        {
+          "name": "tefc_pct",
+          "dtype": "float64",
+          "missing": 12,
+          "nullable_observed": true
+        },
+        {
+          "name": "tepc_pct",
+          "dtype": "float64",
+          "missing": 12,
+          "nullable_observed": true
+        },
+        {
+          "name": "cp_2027_mdh",
+          "dtype": "float64",
+          "missing": 4,
+          "nullable_observed": true
+        },
+        {
+          "name": "cp_2028_mdh",
+          "dtype": "float64",
+          "missing": 13,
+          "nullable_observed": true
+        },
+        {
+          "name": "cp_2029_mdh",
+          "dtype": "float64",
+          "missing": 15,
+          "nullable_observed": true
+        },
+        {
+          "name": "source_page",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "notes",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_document",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "budget_vintage",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geography",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "execution_reference_date",
+          "dtype": "str",
+          "missing": 10,
+          "nullable_observed": true
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 20,
+          "nullable_observed": true
+        },
+        {
+          "name": "extraction_method",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": null
+    },
+    {
+      "dataset_id": "air_traffic",
+      "publisher": "ONDA candidate",
+      "geographic_grain": "airport",
+      "frequency": "monthly/ytd",
+      "file": "staging\\air_traffic\\air_traffic_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 124,
+      "columns": 21,
+      "sha256": "5c8ab7a42865d7e81101b0a3f2e13d3bb803acec5f0b79254a7c9fda241be3e0",
+      "size_bytes": 16090,
+      "schema": [
+        {
+          "name": "publisher_candidate",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "airport_code",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "airport_name",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "category",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period_start",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period_end",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "aggregation",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "comparison_year",
+          "dtype": "float64",
+          "missing": 86,
+          "nullable_observed": true
+        },
+        {
+          "name": "value",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "raw_value",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_document",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_sheet",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_row",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_column",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 124,
+          "nullable_observed": true
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 124,
+      "indicators": [
+        "air_freight",
+        "air_freight_yoy",
+        "air_passengers",
+        "air_passengers_yoy",
+        "aircraft_movements",
+        "aircraft_movements_yoy",
+        "international_market_passengers",
+        "international_market_passengers_yoy",
+        "route_passenger_share",
+        "route_passengers"
+      ]
+    },
+    {
+      "dataset_id": "port_traffic_finance",
+      "publisher": "Tanger Med",
+      "geographic_grain": "port_complex/corporate_entity",
+      "frequency": "annual/quarterly",
+      "file": "staging\\tangermed\\tangermed_observations_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 43,
+      "columns": 21,
+      "sha256": "e40ff72a2a9aad4dbfa60071d5af0b64142f5ccd4405a69fef754700775aaabc",
+      "size_bytes": 14807,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "entity",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_code",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "year",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period_start",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period_end",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "aggregation",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "precision",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_label",
+          "dtype": "str",
+          "missing": 6,
+          "nullable_observed": true
+        },
+        {
+          "name": "source_url",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_document_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_page",
+          "dtype": "float64",
+          "missing": 11,
+          "nullable_observed": true
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "published_at",
+          "dtype": "str",
+          "missing": 6,
+          "nullable_observed": true
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "extraction_method",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 43,
+      "indicators": [
+        "container_throughput",
+        "dry_bulk",
+        "financial_debt",
+        "imported_vehicles",
+        "liquid_bulk",
+        "mega_ship_calls",
+        "new_vehicles",
+        "passenger_cars",
+        "passengers",
+        "realized_investment",
+        "renault_export_vehicles",
+        "revenue",
+        "ship_calls",
+        "stellantis_export_vehicles",
+        "tir_trucks",
+        "total_cargo",
+        "transshipment_vehicles"
+      ]
+    },
+    {
+      "dataset_id": "business_creation_ytd",
+      "publisher": "OMPIC",
+      "geographic_grain": "region",
+      "frequency": "ytd",
+      "file": "staging\\ompic_history\\ompic_ytd_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 90,
+      "columns": 16,
+      "sha256": "5827b5b236ae78128623fe16655c12d8c626e3c42c2f3f5216ad5210cd0654f2",
+      "size_bytes": 15897,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geography",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period_start",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period_end",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "aggregation",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_url",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_page",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "published_at",
+          "dtype": "object",
+          "missing": 90,
+          "nullable_observed": true
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "raw_line",
+          "dtype": "str",
+          "missing": 30,
+          "nullable_observed": true
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 90,
+      "indicators": [
+        "new_businesses_total",
+        "new_legal_entities",
+        "new_natural_person_businesses"
+      ]
+    },
+    {
+      "dataset_id": "business_creation_monthly",
+      "publisher": "OMPIC",
+      "geographic_grain": "region",
+      "frequency": "monthly",
+      "file": "staging\\ompic_history\\ompic_monthly_derived_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 81,
+      "columns": 15,
+      "sha256": "633027cf42d73c47850012be7829fd925a66e4f15e8f249ae3e6cc509d1af4f4",
+      "size_bytes": 15046,
+      "schema": [
+        {
+          "name": "publisher",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geo_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "geography",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "indicator",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "aggregation",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "value",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "unit",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "current_source_sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "previous_source_sha256",
+          "dtype": "str",
+          "missing": 6,
+          "nullable_observed": true
+        },
+        {
+          "name": "current_ytd",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "previous_ytd",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "observation_type",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "derivation_method",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": 81,
+      "indicators": [
+        "new_businesses_total",
+        "new_legal_entities",
+        "new_natural_person_businesses"
+      ]
+    },
+    {
+      "dataset_id": "era5_land",
+      "publisher": "ECMWF",
+      "geographic_grain": "province_candidate",
+      "frequency": "monthly",
+      "file": "staging\\agroclimate\\era5_2001_2025_candidates.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 2400,
+      "columns": 21,
+      "sha256": "65213c78873d0d24ff67352cb1674b37e705d958a8bf3cbb025ccb3d8b71f862",
+      "size_bytes": 180253,
+      "schema": [
+        {
+          "name": "precipitation_mm",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "province_code",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "province_name",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "soil_moisture_0_7cm",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "soil_moisture_28_100cm",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "soil_moisture_7_28cm",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "temperature_max_c",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "temperature_mean_c",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "temperature_min_c",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "dataset",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "collection_id",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "year",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "month",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_image_count",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "spatial_scale_m",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "boundary_sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "method_version",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "retrieved_at",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_available_at",
+          "dtype": "object",
+          "missing": 2400,
+          "nullable_observed": true
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": null
+    },
+    {
+      "dataset_id": "modis_vegetation",
+      "publisher": "NASA/MODIS",
+      "geographic_grain": "province_candidate",
+      "frequency": "monthly",
+      "file": "staging\\agroclimate\\modis_2001_2025_quality_flagged.parquet",
+      "layer": "research_staging",
+      "publication_status": "not_published",
+      "validation_status": "pending_final_review",
+      "status": "available",
+      "rows": 2400,
+      "columns": 20,
+      "sha256": "ffcf179734ffff0e53dc2a8a01915315d57e3b1098fda206f34d6ae77222a16a",
+      "size_bytes": 111533,
+      "schema": [
+        {
+          "name": "evi_mean",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "ndvi_mean",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "province_code",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "province_name",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "valid_pixel_fraction",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "dataset",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "collection_id",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "year",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "month",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "period",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_image_count",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "spatial_scale_m",
+          "dtype": "int64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "boundary_sha256",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "method_version",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "retrieved_at",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "source_available_at",
+          "dtype": "object",
+          "missing": 2400,
+          "nullable_observed": true
+        },
+        {
+          "name": "quality_status",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "valid_pixel_pct",
+          "dtype": "float64",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "pixel_quality_class",
+          "dtype": "str",
+          "missing": 0,
+          "nullable_observed": false
+        },
+        {
+          "name": "feature_eligible_candidate",
+          "dtype": "bool",
+          "missing": 0,
+          "nullable_observed": false
+        }
+      ],
+      "numeric_value_rows": null
+    }
+  ]
+}

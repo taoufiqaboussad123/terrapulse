@@ -1,0 +1,560 @@
+{
+  "contract_version": "0.1.0",
+  "snapshot_date": "2026-11-26",
+  "status": "research_draft",
+  "scope": "initiative02 closeout",
+  "publication_allowed": false,
+  "contracts": [
+    {
+      "dataset_id": "hcp_regional",
+      "path": "staging/consolidated/hcp/hcp_regional_consolidated.parquet",
+      "expected_snapshot_rows": 1584,
+      "business_key": [
+        "region_key",
+        "indicator",
+        "year",
+        "publication_vintage",
+        "unit"
+      ],
+      "grain": "region",
+      "frequency": "annual",
+      "publisher": "HCP",
+      "layout": "long",
+      "metrics": {
+        "gdp_nominal": "MDH",
+        "gdp_national_share": "%",
+        "gdp_per_capita": "DH/person",
+        "gdp_real_growth": "%",
+        "gdp_growth_contribution": "pp",
+        "household_consumption": "MDH",
+        "consumption_national_share": "%",
+        "consumption_per_capita": "DH/person",
+        "va_primary": "MDH",
+        "va_secondary": "MDH",
+        "va_tertiary": "MDH",
+        "net_product_taxes": "MDH",
+        "gdp_primary_share": "%",
+        "gdp_secondary_share": "%",
+        "gdp_tertiary_share": "%",
+        "gdp_net_taxes_share": "%",
+        "national_primary_va_share": "%",
+        "national_secondary_va_share": "%",
+        "national_tertiary_va_share": "%",
+        "national_net_taxes_share": "%"
+      },
+      "required_columns": [
+        "region_key",
+        "indicator",
+        "year",
+        "publication_vintage",
+        "unit",
+        "observation_id",
+        "sha256",
+        "source_record_count",
+        "accounting_base",
+        "published_at",
+        "value"
+      ],
+      "value_null_count_snapshot": 0,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "Preserve publication_vintage; accounting_base and publication date unconfirmed.",
+        "GDP = three sector VA + net product taxes within 3 MDH; structure sum 100 ±0.3 pp when complete.",
+        "Do not select latest vintage across unconfirmed bases."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "finance",
+      "path": "staging/consolidated/finance/finance_consolidated_candidates.parquet",
+      "expected_snapshot_rows": 9008,
+      "business_key": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "category",
+        "period",
+        "unit"
+      ],
+      "grain": "banking_area/banking_locality/city",
+      "frequency": "monthly snapshot/quarterly",
+      "publisher": "BAM; BAM/ANCFCC",
+      "layout": "long",
+      "metrics": {
+        "bank_branches": "count",
+        "bank_deposits": "thousand_DH",
+        "bank_credits": "thousand_DH",
+        "national_deposit_share": "%",
+        "national_credit_share": "%",
+        "property_price_qoq": "%",
+        "property_price_yoy": "%",
+        "property_transactions_qoq": "%"
+      },
+      "required_columns": [
+        "geo_type",
+        "geo_code",
+        "indicator",
+        "category",
+        "period",
+        "unit",
+        "observation_id",
+        "sha256",
+        "source_dataset",
+        "source_record_count",
+        "published_at",
+        "value"
+      ],
+      "value_null_count_snapshot": 21,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "Native identifiers are strings; preserve leading zeros. Bank stocks are month-end snapshots, not flows.",
+        "IPAI categories and comparison horizons must remain distinct; index levels not reconstructed.",
+        "No implicit geography crosswalk. Missing source values remain null."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "water",
+      "path": "staging/maadialna/water_observations_candidates.parquet",
+      "expected_snapshot_rows": 75,
+      "business_key": [
+        "geography",
+        "period",
+        "indicator"
+      ],
+      "grain": "hydraulic_basin",
+      "frequency": "daily",
+      "publisher": "Maa Dialna",
+      "layout": "long",
+      "metrics": {
+        "reservoir_stock": "Mm3",
+        "reservoir_capacity": "Mm3",
+        "reservoir_fill_rate_derived": "%",
+        "previous_year_fill_rate": "%"
+      },
+      "required_columns": [
+        "geography",
+        "period",
+        "indicator",
+        "sha256",
+        "source_url",
+        "source_page",
+        "source_text_file",
+        "observation_type",
+        "value",
+        "unit"
+      ],
+      "value_null_count_snapshot": 0,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "0 <= stock <= capacity; capacity > 0; derived rate = 100*stock/capacity.",
+        "Previous-year rate is a comparison attached to current report, not current stock. OCR needs visual validation."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "investment",
+      "path": "staging/investment/investment_projects_candidates.parquet",
+      "expected_snapshot_rows": 20,
+      "business_key": [
+        "project_id",
+        "budget_vintage"
+      ],
+      "grain": "region/project",
+      "frequency": "budget vintage",
+      "publisher": "MEF",
+      "layout": "wide",
+      "metrics": {
+        "total_cost_mdh": "MDH",
+        "cp_2026_mdh": "MDH",
+        "cp_2027_mdh": "MDH",
+        "cp_2028_mdh": "MDH",
+        "cp_2029_mdh": "MDH",
+        "tefc_pct": "%",
+        "tepc_pct": "%"
+      },
+      "required_columns": [
+        "project_id",
+        "budget_vintage",
+        "sha256",
+        "source_page",
+        "source_document",
+        "project_status",
+        "total_cost_mdh",
+        "cp_2026_mdh",
+        "cp_2027_mdh",
+        "cp_2028_mdh",
+        "cp_2029_mdh",
+        "tefc_pct",
+        "tepc_pct"
+      ],
+      "value_null_count_snapshot": null,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "Wide project table, nullable financial fields. Costs, planned appropriations, execution rates and realized expenses not interchangeable.",
+        "Project IDs local to this snapshot; sector labels are analytical assignments."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "air",
+      "path": "staging/air_traffic/air_traffic_candidates.parquet",
+      "expected_snapshot_rows": 124,
+      "business_key": [
+        "airport_code",
+        "indicator",
+        "category",
+        "period_start",
+        "period_end",
+        "aggregation"
+      ],
+      "grain": "airport",
+      "frequency": "monthly/ytd",
+      "publisher": "ONDA candidate",
+      "layout": "long",
+      "metrics": {
+        "air_passengers": "count",
+        "aircraft_movements": "count",
+        "air_freight": "tonnes",
+        "air_passengers_yoy": "%",
+        "aircraft_movements_yoy": "%",
+        "air_freight_yoy": "%",
+        "international_market_passengers": "count",
+        "international_market_passengers_yoy": "%",
+        "route_passengers": "count",
+        "route_passenger_share": "%"
+      },
+      "required_columns": [
+        "airport_code",
+        "indicator",
+        "category",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "sha256",
+        "source_sheet",
+        "source_row",
+        "source_column",
+        "published_at",
+        "value",
+        "unit"
+      ],
+      "value_null_count_snapshot": 0,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "Monthly and YTD must remain separate. Domestic + international = total; route shares denominator international passengers.",
+        "Publisher attribution and quality-check output not independently confirmed."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "port",
+      "path": "staging/tangermed/tangermed_observations_candidates.parquet",
+      "expected_snapshot_rows": 43,
+      "business_key": [
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation"
+      ],
+      "grain": "port_complex/corporate_entity",
+      "frequency": "annual/quarterly",
+      "publisher": "Tanger Med",
+      "layout": "long",
+      "metrics": {
+        "container_throughput": "TEU",
+        "total_cargo": "tonnes",
+        "tir_trucks": "count",
+        "passengers": "count",
+        "new_vehicles": "count",
+        "ship_calls": "count",
+        "mega_ship_calls": "count",
+        "dry_bulk": "tonnes",
+        "liquid_bulk": "tonnes",
+        "passenger_cars": "count",
+        "renault_export_vehicles": "count",
+        "stellantis_export_vehicles": "count",
+        "transshipment_vehicles": "count",
+        "imported_vehicles": "count",
+        "revenue": "MDH",
+        "realized_investment": "MDH",
+        "financial_debt": "MDH"
+      },
+      "required_columns": [
+        "geo_code",
+        "indicator",
+        "period_start",
+        "period_end",
+        "aggregation",
+        "sha256",
+        "source_url",
+        "source_page",
+        "precision",
+        "published_at",
+        "value",
+        "unit"
+      ],
+      "value_null_count_snapshot": 0,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "TMPA revenue/investment/debt distinct from physical traffic. Debt is end-period stock, not annual flow.",
+        "2024/2025 cargo rounded to million tonnes; 2022 ship calls label differs."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "ompic_ytd",
+      "path": "staging/ompic_history/ompic_ytd_candidates.parquet",
+      "expected_snapshot_rows": 90,
+      "business_key": [
+        "indicator",
+        "period_start",
+        "period_end"
+      ],
+      "grain": "region",
+      "frequency": "ytd",
+      "publisher": "OMPIC",
+      "layout": "long",
+      "metrics": {
+        "new_legal_entities": "count",
+        "new_natural_person_businesses": "count",
+        "new_businesses_total": "count"
+      },
+      "required_columns": [
+        "indicator",
+        "period_start",
+        "period_end",
+        "sha256",
+        "source_url",
+        "source_page",
+        "observation_type",
+        "value",
+        "unit"
+      ],
+      "value_null_count_snapshot": 0,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "Total = legal + natural persons; total is derived. Cumuls start January 1."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "ompic_monthly",
+      "path": "staging/ompic_history/ompic_monthly_derived_candidates.parquet",
+      "expected_snapshot_rows": 81,
+      "business_key": [
+        "indicator",
+        "period"
+      ],
+      "grain": "region",
+      "frequency": "monthly",
+      "publisher": "OMPIC",
+      "layout": "long",
+      "metrics": {
+        "new_legal_entities": "count",
+        "new_natural_person_businesses": "count",
+        "new_businesses_total": "count"
+      },
+      "required_columns": [
+        "indicator",
+        "period",
+        "current_source_sha256",
+        "previous_source_sha256",
+        "current_ytd",
+        "previous_ytd",
+        "derivation_method",
+        "value",
+        "unit"
+      ],
+      "value_null_count_snapshot": 0,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "January = January YTD; later months = difference of consecutive same-year YTD. Negative differences quarantined; gaps not imputed.",
+        "Derived, not independent official monthly observation; revision review required."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "era5",
+      "path": "staging/agroclimate/era5_2001_2025_candidates.parquet",
+      "expected_snapshot_rows": 2400,
+      "business_key": [
+        "province_code",
+        "period",
+        "boundary_sha256"
+      ],
+      "grain": "province_candidate",
+      "frequency": "monthly",
+      "publisher": "ECMWF / Earth Engine",
+      "layout": "wide",
+      "metrics": {
+        "temperature_mean_c": "degC",
+        "temperature_min_c": "degC",
+        "temperature_max_c": "degC",
+        "soil_moisture_0_7cm": "m3/m3",
+        "soil_moisture_7_28cm": "m3/m3",
+        "soil_moisture_28_100cm": "m3/m3",
+        "precipitation_mm": "mm"
+      },
+      "required_columns": [
+        "province_code",
+        "period",
+        "boundary_sha256",
+        "collection_id",
+        "source_image_count",
+        "method_version",
+        "retrieved_at",
+        "source_available_at",
+        "temperature_mean_c",
+        "temperature_min_c",
+        "temperature_max_c",
+        "soil_moisture_0_7cm",
+        "soil_moisture_7_28cm",
+        "soil_moisture_28_100cm",
+        "precipitation_mm"
+      ],
+      "value_null_count_snapshot": null,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "Wide table. Temperature min <= mean <= max; soil moisture in [0,1]; precipitation >=0.",
+        "Spatial mean of monthly extrema, not province-wide absolute extrema. Candidate geography only."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    },
+    {
+      "dataset_id": "modis",
+      "path": "staging/agroclimate/modis_2001_2025_quality_flagged.parquet",
+      "expected_snapshot_rows": 2400,
+      "business_key": [
+        "province_code",
+        "period",
+        "boundary_sha256"
+      ],
+      "grain": "province_candidate",
+      "frequency": "monthly",
+      "publisher": "NASA MODIS / Earth Engine",
+      "layout": "wide",
+      "metrics": {
+        "ndvi_mean": "index",
+        "evi_mean": "index",
+        "valid_pixel_pct": "%"
+      },
+      "required_columns": [
+        "province_code",
+        "period",
+        "boundary_sha256",
+        "collection_id",
+        "source_image_count",
+        "method_version",
+        "pixel_quality_class",
+        "feature_eligible_candidate",
+        "retrieved_at",
+        "ndvi_mean",
+        "evi_mean",
+        "valid_pixel_pct"
+      ],
+      "value_null_count_snapshot": null,
+      "nullable_policy": "Preserve source missing; never fill with zero; keys not nullable; publication date may be unknown",
+      "rules": [
+        "Wide table. NDVI/EVI in [-0.2,1]; validity [0,100]. SummaryQA=0 and both indices in valid range.",
+        "Composite assigned by start month; mean of valid composites then spatial mean; valid pixel percentage is spatio-temporal coverage.",
+        "HIGH >=80%; MODERATE >=50 and <80%; LOW <50%; retain all, provisional eligibility >=50%."
+      ],
+      "semantic_status": "pending_homologation",
+      "publication_allowed": false
+    }
+  ],
+  "boundary_sha256": "cf3ddf1c7ffea698dbb61c4ca2905f145b0137c69fbbdd44922c796046ecd5ab",
+  "provenance_paths": [
+    "staging/consolidated/hcp/hcp_observation_provenance.parquet",
+    "staging/consolidated/finance/finance_observation_provenance.parquet"
+  ],
+  "common_rules": [
+    "No imputation, no cross-grain aggregation by default",
+    "Preserve source hash, source locator, period and vintage; retrieval date is not publication date",
+    "Unknown availability dates prohibit point-in-time claims",
+    "No production publication before team approval"
+  ],
+  "field_conventions": {
+    "key_fields": {
+      "nullable": false,
+      "blank_strings_allowed": false,
+      "unique_combination": true
+    },
+    "value": {
+      "type": "finite_number_or_null",
+      "missing_not_zero": true
+    },
+    "native_code": {
+      "type": "string",
+      "preserve_leading_zero": true
+    },
+    "year_or_vintage": {
+      "type": "integer",
+      "publication_date_not_implied": true
+    },
+    "period": {
+      "type": "string",
+      "formats": [
+        "YYYY",
+        "YYYYQn",
+        "YYYY-MM",
+        "YYYY-MM-DD"
+      ],
+      "grain_specific": true
+    },
+    "source_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "publication_date": {
+      "type": "ISO_date_or_null",
+      "retrieval_is_not_publication": true
+    },
+    "source_locator": {
+      "type": "source-specific page/table/row/column or image collection metadata",
+      "nullable_when_not_applicable": true
+    },
+    "quality_status": {
+      "type": "string",
+      "semantic_validation_not_implied_by_key_audit": true
+    }
+  },
+  "auxiliary_contracts": [
+    {
+      "path": "staging/consolidated/hcp/hcp_observation_provenance.parquet",
+      "expected_rows": 2016,
+      "foreign_key": "observation_id",
+      "target_dataset": "hcp_regional",
+      "cardinality": "many_to_one",
+      "retain_all_input_records": true
+    },
+    {
+      "path": "staging/consolidated/finance/finance_observation_provenance.parquet",
+      "expected_rows": 9028,
+      "foreign_key": "observation_id",
+      "target_dataset": "finance",
+      "cardinality": "many_to_one",
+      "retain_all_consolidation_input_records": true
+    },
+    {
+      "path": "staging/geography/tta_provinces_candidates.geojson",
+      "expected_features": 8,
+      "feature_key": "properties.province_code_candidate",
+      "sha256": "cf3ddf1c7ffea698dbb61c4ca2905f145b0137c69fbbdd44922c796046ecd5ab",
+      "status": "candidate_pending_geometry_homologation"
+    }
+  ],
+  "delivery_expected_total_rows": 15825,
+  "delivery_expected_numeric_metrics_excluding_investment": 34984
+}

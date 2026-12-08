@@ -1,0 +1,30 @@
+[
+  {
+    "publisher": "geoBoundaries",
+    "level": "ADM1",
+    "boundary_id": "MAR-ADM1-70788906",
+    "boundary_year": "2017",
+    "boundary_source": "OpenStreetMap, Wambacher",
+    "license": "Open Data Commons Open Database License 1.0",
+    "source_url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MAR/ADM1/geoBoundaries-MAR-ADM1.geojson",
+    "metadata_url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM1/",
+    "sha256": "c65df4d31f6b204691a9cff88682c339d56ddec9ba7c5ba38ede3d841c89e424",
+    "features": 12,
+    "retrieved_at": "2026-11-26T01:28:28.460711+00:00",
+    "file": "raw\\geography\\ADM1\\c65df4d31f6b204691a9cff88682c339d56ddec9ba7c5ba38ede3d841c89e424\\MAR_ADM1.geojson"
+  },
+  {
+    "publisher": "geoBoundaries",
+    "level": "ADM2",
+    "boundary_id": "MAR-ADM2-96644757",
+    "boundary_year": "2017",
+    "boundary_source": "OpenStreetMap, Wambacher",
+    "license": "Open Data Commons Open Database License 1.0",
+    "source_url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MAR/ADM2/geoBoundaries-MAR-ADM2.geojson",
+    "metadata_url": "https://www.geoboundaries.org/api/current/gbOpen/MAR/ADM2/",
+    "sha256": "6264d424308670c18b31068061e39091a07bde56abb75fca3805cab69a2b9b29",
+    "features": 75,
+    "retrieved_at": "2026-11-26T01:28:29.842922+00:00",
+    "file": "raw\\geography\\ADM2\\6264d424308670c18b31068061e39091a07bde56abb75fca3805cab69a2b9b29\\MAR_ADM2.geojson"
+  }
+]

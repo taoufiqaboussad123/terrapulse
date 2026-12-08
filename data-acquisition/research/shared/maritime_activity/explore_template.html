@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maritime data explorer</title>
+<style>
+:root{color-scheme:light;--bg:#f5f6f4;--card:#fff;--ink:#191919;--mute:#5f6662;--line:#e1e4e1;--s1:#257de0;--s2:#f47230;--warn:#fff4dc;--q0:#eef1ef;--q1:#cce3fd;--q2:#9dc8f7;--q3:#519ced;--q4:#1b64be;--q5:#0e3d7e;--i0:#333;--i1:#1b2b3d;--i2:#1b2b3d;--i3:#101820;--i4:#fff;--i5:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#111312;--card:#191919;--ink:#efefef;--mute:#a3a8a5;--line:#333836;--s1:#338ced;--s2:#e76624;--warn:#3a2f14;--q0:#232725;--q1:#0e3d7e;--q2:#1757ac;--q3:#2370cd;--q4:#6aabf1;--q5:#cce3fd;--i0:#ddd;--i1:#fff;--i2:#fff;--i3:#fff;--i4:#101820;--i5:#101820}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,"Segoe UI",sans-serif}
+main{max-width:1120px;margin:auto;padding:28px 18px 70px}h1{margin:0 0 6px;font-size:1.8rem;line-height:1.2}h2{margin:44px 0 4px;font-size:1.3rem}h3{margin:0;font-size:1rem}
+p{margin:4px 0 10px;max-width:78ch}.sub,.note{color:var(--mute);font-size:.87rem}nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin:14px 0}a{color:var(--s1)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:12px 0;min-width:0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}.two .card{margin:0}
+.warn{background:var(--warn);border-radius:8px;padding:9px 12px;font-size:.9rem;max-width:none}.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;font-weight:600}
+select{font:inherit;padding:6px 9px;border:1px solid var(--line);border-radius:7px;background:var(--card);color:inherit;max-width:100%}
+.facets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px 22px;margin-top:10px}.facets h4{margin:0;font-size:.88rem;display:flex;justify-content:space-between;gap:8px}.facets h4 span{font-weight:400;color:var(--mute)}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--mute);font-size:11px}.grid{stroke:var(--line)}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.87rem}th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bars{display:grid;grid-template-columns:minmax(90px,max-content) 1fr;gap:6px 10px;align-items:center;font-size:.87rem;margin-top:10px}.bar{display:flex;align-items:center;gap:7px}.bar i{height:15px;background:var(--s1);border-radius:0 4px 4px 0;min-width:0}.bar b{font-weight:400;font-variant-numeric:tabular-nums;white-space:nowrap}
+.heat td{padding:0;border:2px solid var(--card);height:25px;text-align:center;font-size:.74rem;min-width:25px}.heat th{font-weight:400;font-size:.78rem;padding:2px 6px 2px 0;border:0;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.85rem;margin-top:6px}.legend i{display:inline-block;width:16px;height:3px;margin-right:6px;vertical-align:4px}
+details{margin-top:10px;font-size:.85rem}summary{cursor:pointer;color:var(--mute)}details div{max-height:280px;overflow:auto}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);padding:5px 9px;border-radius:6px;font-size:.82rem;display:none;white-space:pre-line;max-width:260px}
+</style></head><body><main>
+<h1>What the maritime data says</h1>
+<p>Every table in <code>data/lakehouse/silver/maritime</code>, as charts. Two sources follow ships by their radio signal (AIS): <b>IMF PortWatch</b> for cargo ships, and <b>Global Fishing Watch</b> for all ships around the Strait. These are estimates, not official statistics.</p>
+<nav><a href="#files">1 The files</a><a href="#ports">2 Cargo ports</a><a href="#strait">3 Strait of Gibraltar</a><a href="#stops">4 Stops in port</a><a href="#sea">5 Ships in the area</a><a href="#fish">6 Fishing</a><a href="#gaps">7 Gaps</a></nav>
+
+<h2 id="files">1. What is in the files</h2><div class="card scroll" id="t-files"></div>
+
+<h2 id="ports">2. Cargo ports of Morocco</h2><p class="sub">PortWatch, daily since 2019. Cargo ships only: ferries carrying only passengers are not counted.</p>
+<div class="card"><h3>Cargo ship arrivals per day in 2025, by port</h3><div id="c-ports"></div><p class="note">Al Hoceïma has no arrival in the data and Kenitra has one in eight years. Tanger Ville is not in the list.</p></div>
+<div class="pick"><label for="s-port">Port</label><select id="s-port"></select></div>
+<div class="card"><h3>Arrivals per day, by ship type</h3><p class="note">Monthly averages. Every panel has its own scale.</p><div id="c-calls"></div></div>
+<div class="card"><h3>Estimated cargo, million tonnes per month</h3><div id="c-tonnes"></div><p class="note">November 2026 stops on the 27th.</p></div>
+<div class="card"><h3>Tanger Med: estimate against the official total, million tonnes</h3><div id="c-official"></div>
+<p class="warn"><b>Do not read the 2026 tonnes as a fall.</b> The estimate is down about 3% over January–September 2026, but the port reports +7%. An IMF paper describes scaling container tonnes to official traffic, which would explain both the close match in past years and the gap in recent months.</p></div>
+
+<h2 id="strait">3. Strait of Gibraltar</h2><p class="sub">PortWatch, daily since 2019. Merchant ships passing through.</p>
+<div class="card"><h3>Passages per day, by ship type</h3><p class="note">Monthly averages. Every panel has its own scale.</p><div id="c-strait"></div></div>
+
+<h2 id="stops">4. Stops in port</h2><p class="sub">Global Fishing Watch, January 2023 to October 2026, all ships with a signal. “Passenger” includes pleasure boats.</p>
+<div class="pick"><label for="s-stop">Port</label><select id="s-stop"></select></div>
+<div class="card"><h3>Stops per day, by ship type</h3><p class="note">Monthly averages. Every panel has its own scale.</p><div id="c-stops"></div></div>
+<div class="two"><div class="card"><h3>Flag of the ships that stopped, % of stops</h3><div id="c-stopflags"></div></div><div class="card"><h3>Typical length of a stop, hours (median)</h3><div id="c-hours"></div></div></div>
+<div class="card"><h3>When is each port busy? Passenger and pleasure boats, 2023–2025</h3><p class="note">100 = the port’s average month. Darker means busier.</p><div class="scroll" id="c-season"></div></div>
+
+<h2 id="sea">5. Ships in the area</h2><p class="sub">Global Fishing Watch, January 2023 to October 2026. Ships seen between 34.5–36.5° N and 7–3° W, Spanish side included. This table has no positions.</p>
+<div class="card"><h3>Different ships seen per day, by type</h3><p class="note">Monthly averages. Every panel has its own scale.</p><div id="c-sea"></div></div>
+<div class="card"><h3>Time spent in the area by flag, % of ship hours</h3><div id="c-seaflags"></div></div>
+
+<h2 id="fish">6. Fishing</h2><p class="sub">Global Fishing Watch, January 2023 to October 2026. Fishing is guessed from how a ship moves. Small boats without a signal are missing.</p>
+<div class="card"><h3>Fishing hours per day</h3><div id="c-fish"></div><p class="note">Averages over the days with data. Moroccan ships show almost nothing in July 2023: the data does not say whether they stopped or were not recorded.</p></div>
+<div class="two"><div class="card"><h3>Fishing ships seen each month</h3><div id="c-boats"></div></div><div class="card"><h3>Fishing hours by gear and flag, % of the total</h3><div id="c-gear"></div></div></div>
+
+<h2 id="gaps">7. Where the data has gaps</h2>
+<div class="card"><h3>Days without any fishing data, by month</h3><div class="scroll" id="c-miss"></div><p class="note">The source returned nothing on these days. That does not mean nobody fished. Ship presence has data for every day.</p></div>
+<div class="card"><h3>Days with no cargo ship arrival, % of days since 2019</h3><div id="c-zero"></div><p class="note">A zero can be a quiet day or a missed signal.</p></div>
+</main><div id="tip" role="status"></div>
+<script>const D=/*DATA*/;
+const $=s=>document.getElementById(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const f=(v,d)=>v==null?'no data':v.toLocaleString('en-GB',{maximumFractionDigits:d??(Math.abs(v)<10?2:Math.abs(v)<100?1:0)});
+const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],mon=m=>M[+m.slice(5)-1]+' '+m.slice(0,4);
+const tip=$('tip');function show(e,t){tip.textContent=t;tip.style.display='block';const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(4,Math.min(e.clientX+12,innerWidth-w-6))+'px';tip.style.top=Math.max(4,e.clientY-h-10)+'px'}const hide=()=>tip.style.display='none';
+addEventListener('scroll',hide,true);
+function table(head,rows){return `<table><thead><tr>${head.map((h,i)=>`<th class="${i?'n':''}">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${i?'n':''}">${esc(typeof c=='number'||c==null?f(c):c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`}
+const data=(h,r)=>`<details><summary>Show the numbers</summary><div>${table(h,r)}</div></details>`;
+function nice(m){if(!(m>0))return 1;const p=10**Math.floor(Math.log10(m));return [1,1.5,2,3,4,5,6,8,10].map(k=>k*p).find(v=>v>=m*.999)}
+function line(box,xs,series,{w=330,h=130,unit=''}={}){const L=36,R=8,T=8,B=20,max=nice(Math.max(...series.flatMap(s=>s.v.map(v=>v??0)))),x=i=>L+(w-L-R)*i/(xs.length-1),y=v=>T+(h-T-B)*(1-v/max);
+ let g='';for(const k of[0,.5,1])g+=`<line class="grid" x1="${L}" x2="${w-R}" y1="${y(max*k)}" y2="${y(max*k)}"/><text x="${L-5}" y="${y(max*k)+4}" text-anchor="end">${f(max*k)}</text>`;
+ const jan=xs.map((m,i)=>[m,i]).filter(([m])=>m.endsWith('-01')),step=jan.length>5&&w<500?2:1;jan.forEach(([m,i],k)=>{if(k%step==0)g+=`<text x="${x(i)}" y="${h-4}" text-anchor="${k?'middle':'start'}">${m.slice(0,4)}</text>`});
+ series.forEach(s=>{let d='',pen=0;s.v.forEach((v,i)=>{if(v==null){pen=0;return}d+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(v).toFixed(1);pen=1});g+=`<path d="${d}" fill="none" stroke="var(${s.c||'--s1'})" stroke-width="2" stroke-linejoin="round"/>`});
+ const el=document.createElement('div');el.innerHTML=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(series.map(s=>s.n).join(', '))}">${g}<line class="cur" y1="${T}" y2="${h-B}" stroke="var(--mute)" visibility="hidden"/></svg>`;box.append(el);const svg=el.firstChild,cur=svg.querySelector('.cur');
+ svg.onpointermove=e=>{const r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(xs.length-1,Math.round(((e.clientX-r.left)/r.width*w-L)/(w-L-R)*(xs.length-1))));cur.setAttribute('x1',x(i));cur.setAttribute('x2',x(i));cur.setAttribute('visibility','visible');show(e,mon(xs[i])+'\n'+series.map(s=>`${s.n}: ${f(s.v[i])}${unit}`).join('\n'))};svg.onpointerleave=()=>{cur.setAttribute('visibility','hidden');hide()}}
+function facets(id,xs,obj,unit=''){const b=$(id);b.innerHTML='<div class="facets"></div>';const list=Object.entries(obj);for(const[n,v]of list){const c=document.createElement('div');const got=v.filter(k=>k!=null);c.innerHTML=`<h4>${esc(n)}<span>average ${f(got.reduce((a,k)=>a+k,0)/got.length)}</span></h4>`;b.firstChild.append(c);line(c,xs,[{n,v}],{unit})}
+ b.insertAdjacentHTML('beforeend',data(['Month',...list.map(l=>l[0])],xs.map((m,i)=>[mon(m),...list.map(l=>l[1][i])])))}
+const redraw={};let lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lastW){lastW=innerWidth;Object.values(redraw).forEach(k=>k())}});
+function lines(id,xs,obj,unit=''){redraw[id]=()=>lines(id,xs,obj,unit);const b=$(id),s=Object.entries(obj).map(([n,v],i)=>({n,v,c:['--s1','--s2'][i]}));b.innerHTML=`<div class="legend">${s.map(k=>`<span><i style="background:var(${k.c})"></i>${esc(k.n)}</span>`).join('')}</div>`;const w=Math.max(280,b.clientWidth);line(b,xs,s,{w,h:w>600?260:200,unit});b.insertAdjacentHTML('beforeend',data(['Month',...s.map(k=>k.n)],xs.map((m,i)=>[mon(m),...s.map(k=>k.v[i])])))}
+function bars(id,rows,unit=''){const m=Math.max(...rows.map(r=>r[1]),1e-9);$(id).innerHTML=`<div class="bars">${rows.map(([n,v])=>`<span>${esc(n)}</span><span class="bar"><i style="width:calc((100% - 78px)*${v/m})"></i><b>${f(v)}${unit}</b></span>`).join('')}</div>`}
+function heat(id,cols,rows,cls,word){const b=$(id);b.innerHTML=`<table class="heat"><tr><th></th>${cols.map(c=>`<th style="text-align:center;padding:2px">${c}</th>`).join('')}</tr>${rows.map(([n,v])=>`<tr><th>${esc(n)}</th>${v.map((k,i)=>{const q=k==null?-1:cls(k);return `<td data-t="${esc(n+', '+cols[i]+': '+(k==null?'outside the period':f(k,0)+word))}" style="background:${q<0?'transparent':`var(--q${q})`};color:var(--i${Math.max(q,0)})">${k==null?'':f(k,0)}</td>`}).join('')}</tr>`).join('')}</table>`;b.querySelectorAll('td').forEach(t=>{t.onpointermove=e=>show(e,t.dataset.t);t.onpointerleave=hide})}
+$('t-files').innerHTML=`<table><thead><tr><th>Table</th><th>One row is</th><th class="n">Rows</th><th>Period</th><th>Good for</th></tr></thead><tbody>${D.files.map(r=>`<tr><td><b>${esc(r[0])}</b><br><span class="sub">${esc(r[1])}</span></td><td>${esc(r[2])}</td><td class="n">${f(r[3],0)}</td><td>${esc(r[4])}</td><td>${esc(r[5])}</td></tr>`).join('')}</tbody></table>`;
+bars('c-ports',D.portRank);bars('c-zero',D.zero,'%');
+function pick(id,names,first,fn){const s=$(id);s.innerHTML=names.map(n=>`<option>${esc(n)}</option>`).join('');s.value=first;s.onchange=()=>fn(s.value);fn(first)}
+pick('s-port',Object.keys(D.calls),'Tangier-Mediterranean',p=>{facets('c-calls',D.pwMonths,D.calls[p]);lines('c-tonnes',D.pwMonths,D.tonnes[p],' Mt')});
+$('c-official').innerHTML=`<div class="scroll">${table(['Year','PortWatch estimate','Official total','Estimate as % of official'],D.official.map(r=>[String(r[0]),r[1],r[2],f(100*r[1]/r[2],0)+'%']))}</div>`;
+facets('c-strait',D.pwMonths,D.strait);
+pick('s-stop',Object.keys(D.stops),'Tanger Med',p=>{facets('c-stops',D.gfwMonths,D.stops[p]);bars('c-stopflags',D.stopFlags[p],'%')});
+bars('c-hours',D.hours,' h');heat('c-season',M,D.season,v=>v<50?0:v<80?1:v<110?2:v<150?3:v<200?4:5,' (100 = average month)');
+facets('c-sea',D.gfwMonths,D.sea);bars('c-seaflags',D.seaFlags,'%');
+lines('c-fish',D.gfwMonths,D.fish,' h');lines('c-boats',D.gfwMonths,D.boats);bars('c-gear',D.gear,'%');
+heat('c-miss',M,D.miss,v=>v==0?0:v==1?1:v==2?2:v==3?3:v==4?4:5,' days missing');
+</script></body></html>

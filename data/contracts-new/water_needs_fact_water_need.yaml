@@ -1,0 +1,58 @@
+dataset: water_needs_fact_water_need
+status: draft
+layer: gold
+file: fact_water_need.parquet
+path: data/lakehouse/gold/water_needs/fact_water_need.parquet
+grain: One zone, year and scenario.
+key:
+- zone_id
+- year
+- scenario
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/water_needs/build_water_needs.py
+  method_version: water_needs_v0.1.0
+  run_manifest: data/lakehouse/gold/water_needs/manifest.json
+columns:
+  zone_id:
+    type: string
+    description: 'Zone: a province, the region, or zone:tetouan-mdiq'
+  year:
+    type: int64
+    description: Calendar year
+  scenario:
+    type: string
+    description: trend, hcp_growth, rising_use or fewer_losses
+  population:
+    type: double
+    description: Mid-year population, interpolated between or extended from the censuses
+  delivered_need_m3:
+    type: double
+    description: Water to deliver, m3
+  production_need_m3:
+    type: double
+    description: Water to produce, m3; region only
+  litres_per_person_day:
+    type: double
+    description: Delivered water per inhabitant, litres per day
+  extra_delivered_m3:
+    type: double
+    description: Change from 2021, m3
+  extra_delivered_pct:
+    type: double
+    description: Change from 2021, %
+  observation_type:
+    type: string
+    description: official for observed volumes, scenario for needs
+  quality_status:
+    type: string
+    description: Always experimental
+  is_official:
+    type: bool
+    description: Always false
+  method_version:
+    type: string
+    description: Method
+  run_id:
+    type: string
+    description: Build time, UTC

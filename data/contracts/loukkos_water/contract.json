@@ -1,0 +1,65 @@
+{
+  "dataset_id": "loukkos_water",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "Ministry of Water / Maa Dialna",
+  "grain": "One reported or derived reservoir measure for the Loukkos basin on a bulletin reference date.",
+  "geography": "Loukkos hydraulic basin as labelled in the source bulletin. The extract has basin totals only.",
+  "unique_key": ["geography", "period", "indicator"],
+  "columns": {
+    "publisher": {"type": "large_string", "nullable": false, "description": "Publisher attribution retained by the extract."},
+    "indicator": {"type": "large_string", "nullable": false, "description": "Metric code from the indicator unit registry."},
+    "geo_type": {"type": "large_string", "nullable": false, "description": "Source geography level, hydraulic_basin."},
+    "geography": {"type": "large_string", "nullable": false, "description": "Normalized basin label, Loukkos."},
+    "period": {"type": "large_string", "nullable": false, "description": "Bulletin reference date in YYYY-MM-DD format."},
+    "value": {"type": "double", "nullable": true, "description": "Normalized value in the registered unit."},
+    "raw_value": {"type": "large_string", "nullable": true, "description": "OCR token retained for reported values when available. Null for the calculated fill rate."},
+    "unit": {"type": "large_string", "nullable": false, "description": "Unit from the indicator unit registry."},
+    "observation_type": {"type": "large_string", "nullable": false, "description": "official_ocr_candidate for transcribed values or derived_from_ocr_candidates for the calculated fill rate."},
+    "source_url": {"type": "large_string", "nullable": false, "description": "URL of the original daily Etat global des barrages PDF."},
+    "sha256": {"type": "large_string", "nullable": false, "description": "SHA-256 of the source PDF."},
+    "source_page": {"type": "int64", "nullable": false, "description": "Page locator in the source PDF."},
+    "source_text_file": {"type": "large_string", "nullable": false, "description": "Path recorded by the extraction to the OCR text in the research archive."},
+    "published_at": {"type": "large_string", "nullable": true, "description": "Verified source publication date in ISO 8601 format."},
+    "quality_status": {"type": "large_string", "nullable": false, "description": "Review status. All reference snapshot rows are pending_visual_review."}
+  },
+  "indicator_units": {
+    "reservoir_stock": "Mm3",
+    "reservoir_capacity": "Mm3",
+    "reservoir_fill_rate_derived": "%",
+    "previous_year_fill_rate": "%"
+  },
+  "indicator_definitions": {
+    "reservoir_stock": "Stored water volume reported for the basin in million cubic metres.",
+    "reservoir_capacity": "Reservoir capacity reported for the basin in million cubic metres.",
+    "reservoir_fill_rate_derived": "100 times stock divided by capacity from the same basin and bulletin.",
+    "previous_year_fill_rate": "Previous-year comparison printed in the current bulletin and indexed by that bulletin's reference date."
+  },
+  "missing_values": {
+    "value": "Keep unavailable source cells null when retained by extraction. Calculate a fill rate only when both inputs are available and valid.",
+    "absent_rows": "Leave missing bulletins and omitted comparisons absent. Preserve gaps without interpolation or zero filling.",
+    "metadata": "Leave published_at null until verified. Retain the reference date separately."
+  },
+  "versioning": {
+    "contract_version": "Version of this schema and its semantics.",
+    "source_release_id": "Proposed identifier for the daily bulletin and any correction. The reference snapshot keeps the bulletin date and original PDF hash.",
+    "snapshot_id": "Identifier for a packaged Parquet delivery. Record it with the contract version in future delivery manifests.",
+    "release_selection": "Keep corrected bulletins with their provenance and review conflicting values before selecting a current release."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-2026-11-26",
+    "path": "data/lakehouse/silver/maadialna/loukkos_water/water_observations_candidates.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_manifest": "data-acquisition/research/shared/initiative02/reports/maadialna_manifest.json",
+    "coverage_audit": "data-acquisition/research/shared/initiative02/reports/maadialna_coverage.csv",
+    "physical_type_exceptions": {"published_at": "null"}
+  },
+  "validation": [
+    "Require unique, non-null keys, valid reference dates and registered indicator-unit pairs.",
+    "Require finite values where present. Stock must be non-negative and at most capacity when both are present. Capacity must be positive and percentages must be within 0 to 100.",
+    "Recalculate the derived rate from stock and capacity linked to the same bulletin hash. Use an absolute tolerance of 0.000001 percentage points.",
+    "Check that every original PDF hash and URL is recorded in the source manifest.",
+    "Before approval, verify dates, reported values and the basin label against the original PDF images."
+  ]
+}

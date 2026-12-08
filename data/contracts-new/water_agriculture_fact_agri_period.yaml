@@ -1,0 +1,75 @@
+dataset: water_agriculture_fact_agri_period
+status: draft
+layer: gold
+file: fact_agri_period.parquet
+path: data/lakehouse/gold/water_agriculture/fact_agri_period.parquet
+grain: One indicator, territory, crop, mask and period.
+key:
+- geo_id
+- indicator_id
+- crop
+- mask_id
+- period_start
+- period_type
+- source_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: See observation_type and source_id in each row
+columns:
+  geo_id:
+    type: string
+    description: Territory, key to dim_territory
+  indicator_id:
+    type: string
+    description: WaPOR product (L2-AETI-D, ...) or AGR_CEREAL_*, AGR_NDVI
+  mask_id:
+    type: string
+    description: all_land, or cropland (share of ESA WorldCover 2021 class 40 in each 100 m cell; generic cropland, not a crop map)
+  period_start:
+    type: date32[day]
+    description: First day, inclusive
+  period_end:
+    type: date32[day]
+    description: Day after the last day, exclusive
+  period_type:
+    type: string
+    description: dekadal, monthly, annual or campaign
+  unit:
+    type: string
+    description: Canonical unit of value
+  value:
+    type: double
+    description: Null when coverage is below 0.5 or an input is missing; never zero for missing
+  valid_area_m2:
+    type: double
+    description: Area behind the value (cropland share applied)
+  coverage:
+    type: double
+    description: Share of the territory covered by cells that hold data, 0 to 1
+  published_at:
+    type: timestamp[ns, tz=UTC]
+    description: Last update given by the provider; null when unknown
+  source_id:
+    type: string
+    description: Source, key to fact_source_health
+  crop:
+    type: string
+    description: Cereal, total, or not_crop_specific
+  volume_m3:
+    type: double
+    description: value in mm x valid_area_m2 / 1000; water sent to the atmosphere or fallen as rain, not a withdrawal
+  quality_status:
+    type: string
+    description: valid, partial_coverage (0.5 to 0.9), insufficient_coverage (below 0.5, value withheld) or pending_visual_review (scanned bulletin)
+  source_release_id:
+    type: string
+    description: sha256 over the list of input file hashes of the source
+  method_version:
+    type: string
+    description: Version of the calculation
+  run_id:
+    type: string
+    description: Build time, UTC

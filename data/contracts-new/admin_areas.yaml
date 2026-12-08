@@ -1,0 +1,30 @@
+dataset: admin_areas
+status: draft
+file: admin_areas.parquet
+grain: One administrative unit per geography vintage in Tanger–Tétouan–Al Hoceïma.
+key: [geography_vintage, geo_id]
+
+# Columns are required and non-null unless marked nullable.
+columns:
+  geography_vintage: {type: string, description: Identifier of the candidate geography release.}
+  geo_id: {type: string, description: Project identifier shared with admin_boundaries.}
+  geo_type:
+    type: string
+    allowed: [region, province, prefecture, commune, arrondissement]
+  official_code: {type: string, description: Geographic code as supplied by the local reference. Preserve punctuation and leading zeros.}
+  name: {type: string, description: French or Latin-script label.}
+  name_ar: {type: string, nullable: true}
+  commune_type: {type: string, nullable: true, allowed: [urban, rural]}
+  parent_geo_id: {type: string, nullable: true}
+  parent_status:
+    type: string
+    nullable: true
+    allowed: [source_code_hierarchy, candidate]
+  source_ref: {type: string, description: Local source filename and feature selector.}
+
+checks:
+  - Geographic codes are unique within type and vintage.
+  - The region has null parent_geo_id and parent_status. All other units have both.
+  - Every parent exists in the same vintage.
+  - Provinces and prefectures belong to the region, communes to a province or prefecture, and arrondissements to a commune.
+  - Confirm candidate arrondissement parent links against an administrative reference before approval.

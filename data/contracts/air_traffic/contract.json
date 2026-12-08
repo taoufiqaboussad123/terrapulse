@@ -1,0 +1,165 @@
+{
+  "dataset_id": "air_traffic",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher_candidate": "ONDA",
+  "grain": "One traffic measure per airport, metric, source category and observation window.",
+  "geography": "Use the source airport perimeter identified by its IATA code. Airport codes identify facilities.",
+  "unique_key": [
+    "airport_code",
+    "indicator",
+    "category",
+    "period_start",
+    "period_end",
+    "aggregation"
+  ],
+  "columns": {
+    "publisher_candidate": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Provisional publisher attribution from the extraction."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source geography type, airport."
+    },
+    "airport_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "IATA airport code: TNG, TTU or AHU."
+    },
+    "airport_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Airport label retained by the extraction."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Traffic measure or comparison from the indicator unit registry."
+    },
+    "category": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source total, domestic/international split, market or route label. Interpret together with indicator."
+    },
+    "period_start": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive observation window start in YYYY-MM-DD format."
+    },
+    "period_end": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Inclusive observation window end in YYYY-MM-DD format."
+    },
+    "aggregation": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Calendar month or year-to-date window."
+    },
+    "comparison_year": {
+      "type": "double",
+      "nullable": true,
+      "description": "Reference year for a year-over-year comparison, stored as an integer-valued number when available."
+    },
+    "value": {
+      "type": "double",
+      "nullable": true,
+      "description": "Normalized traffic level, year-over-year change or route share."
+    },
+    "raw_value": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Original workbook cell value before unit normalization."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized metric unit from the indicator unit registry."
+    },
+    "source_document": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Filename of the original workbook."
+    },
+    "source_sheet": {
+      "type": "int64",
+      "nullable": false,
+      "description": "One-based workbook sheet index."
+    },
+    "source_row": {
+      "type": "int64",
+      "nullable": false,
+      "description": "One-based workbook row number."
+    },
+    "source_column": {
+      "type": "int64",
+      "nullable": false,
+      "description": "One-based workbook column number."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the original workbook."
+    },
+    "published_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Verified release date in ISO 8601 format when available."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Classification of the source value as a candidate official observation."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review status of the extraction."
+    }
+  },
+  "indicator_units": {
+    "air_passengers": "count",
+    "aircraft_movements": "count",
+    "air_freight": "tonnes",
+    "air_passengers_yoy": "%",
+    "aircraft_movements_yoy": "%",
+    "air_freight_yoy": "%",
+    "international_market_passengers": "count",
+    "international_market_passengers_yoy": "%",
+    "route_passengers": "count",
+    "route_passenger_share": "%"
+  },
+  "missing_values": {
+    "value": "Preserve explicit missing source values as null and retain the original token when available.",
+    "absent_rows": "Leave unavailable airport, market, route and period combinations absent. Preserve explicit source zeros.",
+    "metadata": "Keep release dates null until verified. Comparison year is nullable for levels and shares."
+  },
+  "versioning": {
+    "contract_version": "Version of this schema and its semantics.",
+    "source_release_id": "Proposed identifier for a distinct workbook release. Verify publisher and release identity before requiring it.",
+    "snapshot_id": "Identifier for a packaged Parquet delivery. Record it alongside the contract version in future manifests.",
+    "release_selection": "Keep the workbook hash and verify revisions before selecting a current release."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-2026-11-26",
+    "path": "data/lakehouse/silver/airport_workbook/air_traffic/air_traffic_candidates.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_manifest": "data-acquisition/research/shared/initiative02/staging/october_economics/source_manifest.json",
+    "source_document": "data-acquisition/research/shared/economics/Dossier+communication+Octobre+2026.xlsx",
+    "quality_checks": "data-acquisition/research/shared/initiative02/staging/air_traffic/air_traffic_quality_checks.csv",
+    "physical_type_exceptions": {
+      "published_at": "null"
+    }
+  },
+  "validation": [
+    "Require unique non-null keys, registered indicator-unit pairs and supported airport codes.",
+    "Require inclusive windows with month-end end dates. Monthly windows start on the first of the same month. Year-to-date windows start on January 1 of the same year.",
+    "Require non-negative integer counts and non-negative freight. Preserve signed year-over-year changes. Route shares must be between 0 and 100 percent.",
+    "Check workbook hash and cell positions. Normalize source proportions to percent.",
+    "Before approval, verify the publisher and release date and reconcile totals, period changes and route shares against the source sheets."
+  ]
+}

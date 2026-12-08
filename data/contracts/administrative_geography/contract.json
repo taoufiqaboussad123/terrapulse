@@ -1,0 +1,57 @@
+{
+  "dataset_id": "administrative_geography",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "grain": "One administrative unit per reference vintage.",
+  "unique_key": [
+    "geography_vintage",
+    "geo_id"
+  ],
+  "columns": {
+    "geography_vintage": {
+      "type": "string",
+      "nullable": false,
+      "description": "Identifier of the administrative reference release."
+    },
+    "geo_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Stable project identifier for the unit. Retain it across vintages when identity is verified."
+    },
+    "geo_type": {
+      "type": "string",
+      "nullable": false,
+      "description": "One of region, province, prefecture, commune, arrondissement."
+    },
+    "official_code": {
+      "type": "string",
+      "nullable": false,
+      "description": "Identifier in the designated administrative reference, stored as text."
+    },
+    "name": {
+      "type": "string",
+      "nullable": false,
+      "description": "Published administrative name."
+    },
+    "parent_geo_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Immediate parent in the same vintage."
+    },
+    "source_ref": {
+      "type": "string",
+      "nullable": false,
+      "description": "Archived reference and exact row or feature locator."
+    }
+  },
+  "missing_values": "Preserve unavailable values as null. Preserve reported zeros.",
+  "validation": [
+    "Enforce declared types, nullability and unique key.",
+    "Require unique official codes within type and vintage in TTA.",
+    "Region has no parent. Province and prefecture belong to a region, commune to a province or prefecture, and arrondissement to its verified parent commune.",
+    "Require a valid parent in the same vintage and validate the applicable reference for every code and parent relationship.",
+    "Version and review source mappings by dataset, release and source identifier. A spatial assignment requires a documented boundary vintage and an unambiguous match.",
+    "Maintain health districts in their source geography. Ministry locality codes and labels are evidence for mapping, with equivalence reviewed before joining."
+  ]
+}

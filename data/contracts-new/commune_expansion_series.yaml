@@ -1,0 +1,32 @@
+dataset: commune_expansion_series
+status: draft
+layer: gold
+file: commune_expansion_series.parquet
+path: data/lakehouse/gold/urban_expansion/commune_expansion_series.parquet
+grain: One commune and GHSL epoch.
+key: [geo_id, year]
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  publisher: European Commission, Joint Research Centre (GHSL R2023A)
+  built_by: data-acquisition/research/shared/urban_expansion/build_expansion_gold.py
+  method_version: urban_expansion_v0.1.0
+  inputs: ['GHS-BUILT-S, GHS-BUILT-V, GHS-POP, GHS-SMOD R2023A, 1 km, Mollweide', overture_tta_buildings, overture_tta_places, admin_areas, admin_boundaries, commune_access_indicators]
+  observation_period: 1975-2030 in 5-year epochs; 2025 and 2030 are projections
+  run_manifest: data/lakehouse/gold/urban_expansion/manifest.json
+columns:
+  geo_id: {type: string}
+  name: {type: string}
+  built_surface_km2: {type: float64}
+  built_volume_mm3: {type: float64}
+  population: {type: float64, nullable: true}
+  cells: {type: int64}
+  urban_cells: {type: int64}
+  urban_centre_cells: {type: int64}
+  year: {type: int64}
+  mean_building_height_m: {type: float64, nullable: true, description: 'Built-up volume divided by built-up surface, in metres'}
+  built_m2_per_capita: {type: float64, nullable: true}
+  urban_cells_share_pct: {type: float64}
+  is_projection: {type: boolean, description: True for GHSL epochs 2025 and 2030}
+  method_version: {type: string}
+checks: [Keys are unique., Built-up surface never decreases between epochs., Commune totals equal the regional total., 'Population is null for 1995, 2015 and 2020,
+    absent from the GHS-POP download.', Epochs 2025 and 2030 are labelled as projections.]

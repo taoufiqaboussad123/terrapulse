@@ -1,0 +1,132 @@
+{
+  "dataset_id": "fact_monthly_rainfall",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "scope": "Existing Silver snapshot",
+  "source": "CHIRPS-v3.0-monthly-final",
+  "grain": "One monthly rainfall aggregate per territory and calendar month.",
+  "geography": "Eight TTA territories with the CHIRPS geometry fingerprint. Verify boundary versions before joining across products.",
+  "unique_key": [
+    "territory_id",
+    "period_month"
+  ],
+  "columns": {
+    "territory_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Internal TTA territory identifier. Interpret using the source geography and boundary metadata."
+    },
+    "period_month": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "First day of the represented calendar month, YYYY-MM-01."
+    },
+    "year": {
+      "type": "int32",
+      "nullable": false,
+      "description": "Calendar year of period_month."
+    },
+    "month": {
+      "type": "int16",
+      "nullable": false,
+      "description": "Calendar month number of period_month (1 to 12)."
+    },
+    "rainfall_mm": {
+      "type": "double",
+      "nullable": false,
+      "description": "Province-level monthly CHIRPS rainfall in mm."
+    },
+    "coverage_ratio": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Recorded coverage fraction from 0 to 1."
+    },
+    "qualified": {
+      "type": "bool",
+      "nullable": false,
+      "description": "Whether the record passed the rainfall quality screen."
+    },
+    "source_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source product and vintage label."
+    },
+    "source_available_at": {
+      "type": "timestamp[ms, tz=UTC]",
+      "nullable": true,
+      "description": "Verified source availability timestamp in UTC. Historical availability is unknown in this snapshot."
+    },
+    "availability_basis": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Basis of the recorded source availability status."
+    },
+    "geometry_sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 identifying the boundary input used for aggregation."
+    },
+    "rain_3m_trailing_mm": {
+      "type": "double",
+      "nullable": true,
+      "description": "Sum of rainfall for the current and preceding two months, in mm."
+    },
+    "rainfall_same_month_prev_year_mm": {
+      "type": "double",
+      "nullable": true,
+      "description": "Rainfall in the same calendar month one year earlier, in mm."
+    },
+    "rain_yoy_diff_mm": {
+      "type": "double",
+      "nullable": true,
+      "description": "Current rainfall minus same-month rainfall one year earlier, in mm."
+    }
+  },
+  "field_units": {
+    "rainfall_mm": "mm",
+    "rain_3m_trailing_mm": "mm",
+    "rainfall_same_month_prev_year_mm": "mm",
+    "rain_yoy_diff_mm": "mm",
+    "coverage_ratio": "fraction"
+  },
+  "missing_values": "Preserve source availability nulls and leave derived fields null when any required month is unavailable.",
+  "provenance": {
+    "documentation": "data/README.md",
+    "upstream_archive_status": "Recover the original derived source export and delivery manifest to establish source-file hashes and historical availability."
+  },
+  "versioning": {
+    "contract_version": "Version of the schema and its semantics.",
+    "snapshot_sha256": "Reference file fingerprint. Record upstream release and geometry versions when regenerating."
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/gold/climate_analytics/fact_monthly_rainfall.parquet",
+    "sha256": "749939172fe9ed7d61f7efdd14413e95f122461965e7d95170fd026746b9271f",
+    "rows": 3360
+  },
+  "validation": [
+    "Require unique non-null keys and the declared fields and types.",
+    "Require non-negative rainfall and a coverage fraction in [0,1].",
+    "Recompute the trailing sum and the year-over-year difference within each territory using exact calendar months."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "territory_id": "TTA-AH",
+        "period_month": "1991-01-01",
+        "year": 1991,
+        "month": 1,
+        "rainfall_mm": 35.58412293,
+        "coverage_ratio": 1,
+        "qualified": true,
+        "source_name": "CHIRPS-v3.0-monthly-final",
+        "source_available_at": null,
+        "availability_basis": "unknown_historical_publication_final_vintage",
+        "geometry_sha256": "58fcade1042394113a9955ad6b74787edc18540e5f964a5d22e39cd0c20aadcd",
+        "rain_3m_trailing_mm": null,
+        "rainfall_same_month_prev_year_mm": null,
+        "rain_yoy_diff_mm": null
+      }
+    }
+  ]
+}

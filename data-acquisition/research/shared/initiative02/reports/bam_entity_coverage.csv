@@ -1,0 +1,69 @@
+geo_type,geo_code,geography,indicator,observations,periods,first_period,last_period
+banking_area,12,AL HOCEIMA,bank_branches,128,128,2014-01-31,2026-06-30
+banking_area,12,AL HOCEIMA,bank_credits,128,128,2014-01-31,2026-06-30
+banking_area,12,AL HOCEIMA,bank_deposits,128,128,2014-01-31,2026-06-30
+banking_area,12,AL HOCEIMA,national_credit_share,128,128,2014-01-31,2026-06-30
+banking_area,12,AL HOCEIMA,national_deposit_share,128,128,2014-01-31,2026-06-30
+banking_area,55,LARACHE,bank_branches,128,128,2014-01-31,2026-06-30
+banking_area,55,LARACHE,bank_credits,128,128,2014-01-31,2026-06-30
+banking_area,55,LARACHE,bank_deposits,128,128,2014-01-31,2026-06-30
+banking_area,55,LARACHE,national_credit_share,128,128,2014-01-31,2026-06-30
+banking_area,55,LARACHE,national_deposit_share,128,128,2014-01-31,2026-06-30
+banking_area,86,TANGER,bank_branches,128,128,2014-01-31,2026-06-30
+banking_area,86,TANGER,bank_credits,128,128,2014-01-31,2026-06-30
+banking_area,86,TANGER,bank_deposits,128,128,2014-01-31,2026-06-30
+banking_area,86,TANGER,national_credit_share,128,128,2014-01-31,2026-06-30
+banking_area,86,TANGER,national_deposit_share,128,128,2014-01-31,2026-06-30
+banking_area,96,TETOUAN,bank_branches,128,128,2014-01-31,2026-06-30
+banking_area,96,TETOUAN,bank_credits,128,128,2014-01-31,2026-06-30
+banking_area,96,TETOUAN,bank_deposits,128,128,2014-01-31,2026-06-30
+banking_area,96,TETOUAN,national_credit_share,128,128,2014-01-31,2026-06-30
+banking_area,96,TETOUAN,national_deposit_share,128,128,2014-01-31,2026-06-30
+banking_locality,050,AL HOCEIMA,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,050,AL HOCEIMA,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,050,AL HOCEIMA,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,057,IMZOUREN,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,057,IMZOUREN,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,057,IMZOUREN,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,061,TARGUIST,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,061,TARGUIST,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,061,TARGUIST,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,150,CHEFCHAOUEN,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,150,CHEFCHAOUEN,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,150,CHEFCHAOUEN,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,151,BAB BERRED,bank_branches,123,123,2014-01-31,2025-04-30
+banking_locality,151,BAB BERRED,bank_credits,123,123,2014-01-31,2025-04-30
+banking_locality,151,BAB BERRED,bank_deposits,123,123,2014-01-31,2025-04-30
+banking_locality,156,BAB TAZA,bank_branches,71,71,2014-12-31,2021-11-30
+banking_locality,156,BAB TAZA,bank_credits,71,71,2014-12-31,2021-11-30
+banking_locality,156,BAB TAZA,bank_deposits,71,71,2014-12-31,2021-11-30
+banking_locality,341,OUAZZANE,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,341,OUAZZANE,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,341,OUAZZANE,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,640,TANGER,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,640,TANGER,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,640,TANGER,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,643,ASILAH,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,643,ASILAH,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,643,ASILAH,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,720,TETOUAN,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,720,TETOUAN,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,720,TETOUAN,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,726,FNIDEQ,bank_branches,67,67,2020-12-31,2026-06-30
+banking_locality,726,FNIDEQ,bank_credits,67,67,2020-12-31,2026-06-30
+banking_locality,726,FNIDEQ,bank_deposits,67,67,2020-12-31,2026-06-30
+banking_locality,727,MARTIL,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,727,MARTIL,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,727,MARTIL,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,728,M'DIQ,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,728,M'DIQ,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,728,M'DIQ,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,729,OUED LAOU,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,729,OUED LAOU,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,729,OUED LAOU,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,731,KSAR EL KEBIR,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,731,KSAR EL KEBIR,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,731,KSAR EL KEBIR,bank_deposits,137,137,2014-01-31,2026-06-30
+banking_locality,735,LARACHE,bank_branches,137,137,2014-01-31,2026-06-30
+banking_locality,735,LARACHE,bank_credits,137,137,2014-01-31,2026-06-30
+banking_locality,735,LARACHE,bank_deposits,137,137,2014-01-31,2026-06-30

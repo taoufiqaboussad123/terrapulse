@@ -1,0 +1,1099 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="https://www.tangermedzones.com/wp-content/themes/tmz/image/tmz-favicon.png">
+
+    <script data-cfasync="false" data-no-defer="1" data-no-minify="1" data-no-optimize="1">var ewww_webp_supported=!1;function check_webp_feature(A,e){var w;e=void 0!==e?e:function(){},ewww_webp_supported?e(ewww_webp_supported):((w=new Image).onload=function(){ewww_webp_supported=0<w.width&&0<w.height,e&&e(ewww_webp_supported)},w.onerror=function(){e&&e(!1)},w.src="data:image/webp;base64,"+{alpha:"UklGRkoAAABXRUJQVlA4WAoAAAAQAAAAAAAAAAAAQUxQSAwAAAARBxAR/Q9ERP8DAABWUDggGAAAABQBAJ0BKgEAAQAAAP4AAA3AAP7mtQAAAA=="}[A])}check_webp_feature("alpha");</script><script data-cfasync="false" data-no-defer="1" data-no-minify="1" data-no-optimize="1">var Arrive=function(c,w){"use strict";if(c.MutationObserver&&"undefined"!=typeof HTMLElement){var r,a=0,u=(r=HTMLElement.prototype.matches||HTMLElement.prototype.webkitMatchesSelector||HTMLElement.prototype.mozMatchesSelector||HTMLElement.prototype.msMatchesSelector,{matchesSelector:function(e,t){return e instanceof HTMLElement&&r.call(e,t)},addMethod:function(e,t,r){var a=e[t];e[t]=function(){return r.length==arguments.length?r.apply(this,arguments):"function"==typeof a?a.apply(this,arguments):void 0}},callCallbacks:function(e,t){t&&t.options.onceOnly&&1==t.firedElems.length&&(e=[e[0]]);for(var r,a=0;r=e[a];a++)r&&r.callback&&r.callback.call(r.elem,r.elem);t&&t.options.onceOnly&&1==t.firedElems.length&&t.me.unbindEventWithSelectorAndCallback.call(t.target,t.selector,t.callback)},checkChildNodesRecursively:function(e,t,r,a){for(var i,n=0;i=e[n];n++)r(i,t,a)&&a.push({callback:t.callback,elem:i}),0<i.childNodes.length&&u.checkChildNodesRecursively(i.childNodes,t,r,a)},mergeArrays:function(e,t){var r,a={};for(r in e)e.hasOwnProperty(r)&&(a[r]=e[r]);for(r in t)t.hasOwnProperty(r)&&(a[r]=t[r]);return a},toElementsArray:function(e){return e=void 0!==e&&("number"!=typeof e.length||e===c)?[e]:e}}),e=(l.prototype.addEvent=function(e,t,r,a){a={target:e,selector:t,options:r,callback:a,firedElems:[]};return this._beforeAdding&&this._beforeAdding(a),this._eventsBucket.push(a),a},l.prototype.removeEvent=function(e){for(var t,r=this._eventsBucket.length-1;t=this._eventsBucket[r];r--)e(t)&&(this._beforeRemoving&&this._beforeRemoving(t),(t=this._eventsBucket.splice(r,1))&&t.length&&(t[0].callback=null))},l.prototype.beforeAdding=function(e){this._beforeAdding=e},l.prototype.beforeRemoving=function(e){this._beforeRemoving=e},l),t=function(i,n){var o=new e,l=this,s={fireOnAttributesModification:!1};return o.beforeAdding(function(t){var e=t.target;e!==c.document&&e!==c||(e=document.getElementsByTagName("html")[0]);var r=new MutationObserver(function(e){n.call(this,e,t)}),a=i(t.options);r.observe(e,a),t.observer=r,t.me=l}),o.beforeRemoving(function(e){e.observer.disconnect()}),this.bindEvent=function(e,t,r){t=u.mergeArrays(s,t);for(var a=u.toElementsArray(this),i=0;i<a.length;i++)o.addEvent(a[i],e,t,r)},this.unbindEvent=function(){var r=u.toElementsArray(this);o.removeEvent(function(e){for(var t=0;t<r.length;t++)if(this===w||e.target===r[t])return!0;return!1})},this.unbindEventWithSelectorOrCallback=function(r){var a=u.toElementsArray(this),i=r,e="function"==typeof r?function(e){for(var t=0;t<a.length;t++)if((this===w||e.target===a[t])&&e.callback===i)return!0;return!1}:function(e){for(var t=0;t<a.length;t++)if((this===w||e.target===a[t])&&e.selector===r)return!0;return!1};o.removeEvent(e)},this.unbindEventWithSelectorAndCallback=function(r,a){var i=u.toElementsArray(this);o.removeEvent(function(e){for(var t=0;t<i.length;t++)if((this===w||e.target===i[t])&&e.selector===r&&e.callback===a)return!0;return!1})},this},i=new function(){var s={fireOnAttributesModification:!1,onceOnly:!1,existing:!1};function n(e,t,r){return!(!u.matchesSelector(e,t.selector)||(e._id===w&&(e._id=a++),-1!=t.firedElems.indexOf(e._id)))&&(t.firedElems.push(e._id),!0)}var c=(i=new t(function(e){var t={attributes:!1,childList:!0,subtree:!0};return e.fireOnAttributesModification&&(t.attributes=!0),t},function(e,i){e.forEach(function(e){var t=e.addedNodes,r=e.target,a=[];null!==t&&0<t.length?u.checkChildNodesRecursively(t,i,n,a):"attributes"===e.type&&n(r,i)&&a.push({callback:i.callback,elem:r}),u.callCallbacks(a,i)})})).bindEvent;return i.bindEvent=function(e,t,r){t=void 0===r?(r=t,s):u.mergeArrays(s,t);var a=u.toElementsArray(this);if(t.existing){for(var i=[],n=0;n<a.length;n++)for(var o=a[n].querySelectorAll(e),l=0;l<o.length;l++)i.push({callback:r,elem:o[l]});if(t.onceOnly&&i.length)return r.call(i[0].elem,i[0].elem);setTimeout(u.callCallbacks,1,i)}c.call(this,e,t,r)},i},o=new function(){var a={};function i(e,t){return u.matchesSelector(e,t.selector)}var n=(o=new t(function(){return{childList:!0,subtree:!0}},function(e,r){e.forEach(function(e){var t=e.removedNodes,e=[];null!==t&&0<t.length&&u.checkChildNodesRecursively(t,r,i,e),u.callCallbacks(e,r)})})).bindEvent;return o.bindEvent=function(e,t,r){t=void 0===r?(r=t,a):u.mergeArrays(a,t),n.call(this,e,t,r)},o};d(HTMLElement.prototype),d(NodeList.prototype),d(HTMLCollection.prototype),d(HTMLDocument.prototype),d(Window.prototype);var n={};return s(i,n,"unbindAllArrive"),s(o,n,"unbindAllLeave"),n}function l(){this._eventsBucket=[],this._beforeAdding=null,this._beforeRemoving=null}function s(e,t,r){u.addMethod(t,r,e.unbindEvent),u.addMethod(t,r,e.unbindEventWithSelectorOrCallback),u.addMethod(t,r,e.unbindEventWithSelectorAndCallback)}function d(e){e.arrive=i.bindEvent,s(i,e,"unbindArrive"),e.leave=o.bindEvent,s(o,e,"unbindLeave")}}(window,void 0),ewww_webp_supported=!1;function check_webp_feature(e,t){var r;ewww_webp_supported?t(ewww_webp_supported):((r=new Image).onload=function(){ewww_webp_supported=0<r.width&&0<r.height,t(ewww_webp_supported)},r.onerror=function(){t(!1)},r.src="data:image/webp;base64,"+{alpha:"UklGRkoAAABXRUJQVlA4WAoAAAAQAAAAAAAAAAAAQUxQSAwAAAARBxAR/Q9ERP8DAABWUDggGAAAABQBAJ0BKgEAAQAAAP4AAA3AAP7mtQAAAA==",animation:"UklGRlIAAABXRUJQVlA4WAoAAAASAAAAAAAAAAAAQU5JTQYAAAD/////AABBTk1GJgAAAAAAAAAAAAAAAAAAAGQAAABWUDhMDQAAAC8AAAAQBxAREYiI/gcA"}[e])}function ewwwLoadImages(e){if(e){for(var t=document.querySelectorAll(".batch-image img, .image-wrapper a, .ngg-pro-masonry-item a, .ngg-galleria-offscreen-seo-wrapper a"),r=0,a=t.length;r<a;r++)ewwwAttr(t[r],"data-src",t[r].getAttribute("data-webp")),ewwwAttr(t[r],"data-thumbnail",t[r].getAttribute("data-webp-thumbnail"));for(var i=document.querySelectorAll("div.woocommerce-product-gallery__image"),r=0,a=i.length;r<a;r++)ewwwAttr(i[r],"data-thumb",i[r].getAttribute("data-webp-thumb"))}for(var n=document.querySelectorAll("video"),r=0,a=n.length;r<a;r++)ewwwAttr(n[r],"poster",e?n[r].getAttribute("data-poster-webp"):n[r].getAttribute("data-poster-image"));for(var o,l=document.querySelectorAll("img.ewww_webp_lazy_load"),r=0,a=l.length;r<a;r++)e&&(ewwwAttr(l[r],"data-lazy-srcset",l[r].getAttribute("data-lazy-srcset-webp")),ewwwAttr(l[r],"data-srcset",l[r].getAttribute("data-srcset-webp")),ewwwAttr(l[r],"data-lazy-src",l[r].getAttribute("data-lazy-src-webp")),ewwwAttr(l[r],"data-src",l[r].getAttribute("data-src-webp")),ewwwAttr(l[r],"data-orig-file",l[r].getAttribute("data-webp-orig-file")),ewwwAttr(l[r],"data-medium-file",l[r].getAttribute("data-webp-medium-file")),ewwwAttr(l[r],"data-large-file",l[r].getAttribute("data-webp-large-file")),null!=(o=l[r].getAttribute("srcset"))&&!1!==o&&o.includes("R0lGOD")&&ewwwAttr(l[r],"src",l[r].getAttribute("data-lazy-src-webp"))),l[r].className=l[r].className.replace(/\bewww_webp_lazy_load\b/,"");for(var s=document.querySelectorAll(".ewww_webp"),r=0,a=s.length;r<a;r++)e?(ewwwAttr(s[r],"srcset",s[r].getAttribute("data-srcset-webp")),ewwwAttr(s[r],"src",s[r].getAttribute("data-src-webp")),ewwwAttr(s[r],"data-orig-file",s[r].getAttribute("data-webp-orig-file")),ewwwAttr(s[r],"data-medium-file",s[r].getAttribute("data-webp-medium-file")),ewwwAttr(s[r],"data-large-file",s[r].getAttribute("data-webp-large-file")),ewwwAttr(s[r],"data-large_image",s[r].getAttribute("data-webp-large_image")),ewwwAttr(s[r],"data-src",s[r].getAttribute("data-webp-src"))):(ewwwAttr(s[r],"srcset",s[r].getAttribute("data-srcset-img")),ewwwAttr(s[r],"src",s[r].getAttribute("data-src-img"))),s[r].className=s[r].className.replace(/\bewww_webp\b/,"ewww_webp_loaded");window.jQuery&&jQuery.fn.isotope&&jQuery.fn.imagesLoaded&&(jQuery(".fusion-posts-container-infinite").imagesLoaded(function(){jQuery(".fusion-posts-container-infinite").hasClass("isotope")&&jQuery(".fusion-posts-container-infinite").isotope()}),jQuery(".fusion-portfolio:not(.fusion-recent-works) .fusion-portfolio-wrapper").imagesLoaded(function(){jQuery(".fusion-portfolio:not(.fusion-recent-works) .fusion-portfolio-wrapper").isotope()}))}function ewwwWebPInit(e){ewwwLoadImages(e),ewwwNggLoadGalleries(e),document.arrive(".ewww_webp",function(){ewwwLoadImages(e)}),document.arrive(".ewww_webp_lazy_load",function(){ewwwLoadImages(e)}),document.arrive("videos",function(){ewwwLoadImages(e)}),"loading"==document.readyState?document.addEventListener("DOMContentLoaded",ewwwJSONParserInit):("undefined"!=typeof galleries&&ewwwNggParseGalleries(e),ewwwWooParseVariations(e))}function ewwwAttr(e,t,r){null!=r&&!1!==r&&e.setAttribute(t,r)}function ewwwJSONParserInit(){"undefined"!=typeof galleries&&check_webp_feature("alpha",ewwwNggParseGalleries),check_webp_feature("alpha",ewwwWooParseVariations)}function ewwwWooParseVariations(e){if(e)for(var t=document.querySelectorAll("form.variations_form"),r=0,a=t.length;r<a;r++){var i=t[r].getAttribute("data-product_variations"),n=!1;try{for(var o in i=JSON.parse(i))void 0!==i[o]&&void 0!==i[o].image&&(void 0!==i[o].image.src_webp&&(i[o].image.src=i[o].image.src_webp,n=!0),void 0!==i[o].image.srcset_webp&&(i[o].image.srcset=i[o].image.srcset_webp,n=!0),void 0!==i[o].image.full_src_webp&&(i[o].image.full_src=i[o].image.full_src_webp,n=!0),void 0!==i[o].image.gallery_thumbnail_src_webp&&(i[o].image.gallery_thumbnail_src=i[o].image.gallery_thumbnail_src_webp,n=!0),void 0!==i[o].image.thumb_src_webp&&(i[o].image.thumb_src=i[o].image.thumb_src_webp,n=!0));n&&ewwwAttr(t[r],"data-product_variations",JSON.stringify(i))}catch(e){}}}function ewwwNggParseGalleries(e){if(e)for(var t in galleries){var r=galleries[t];galleries[t].images_list=ewwwNggParseImageList(r.images_list)}}function ewwwNggLoadGalleries(e){e&&document.addEventListener("ngg.galleria.themeadded",function(e,t){window.ngg_galleria._create_backup=window.ngg_galleria.create,window.ngg_galleria.create=function(e,t){var r=$(e).data("id");return galleries["gallery_"+r].images_list=ewwwNggParseImageList(galleries["gallery_"+r].images_list),window.ngg_galleria._create_backup(e,t)}})}function ewwwNggParseImageList(e){for(var t in e){var r=e[t];if(void 0!==r["image-webp"]&&(e[t].image=r["image-webp"],delete e[t]["image-webp"]),void 0!==r["thumb-webp"]&&(e[t].thumb=r["thumb-webp"],delete e[t]["thumb-webp"]),void 0!==r.full_image_webp&&(e[t].full_image=r.full_image_webp,delete e[t].full_image_webp),void 0!==r.srcsets)for(var a in r.srcsets)nggSrcset=r.srcsets[a],void 0!==r.srcsets[a+"-webp"]&&(e[t].srcsets[a]=r.srcsets[a+"-webp"],delete e[t].srcsets[a+"-webp"]);if(void 0!==r.full_srcsets)for(var i in r.full_srcsets)nggFSrcset=r.full_srcsets[i],void 0!==r.full_srcsets[i+"-webp"]&&(e[t].full_srcsets[i]=r.full_srcsets[i+"-webp"],delete e[t].full_srcsets[i+"-webp"])}return e}check_webp_feature("alpha",ewwwWebPInit);</script><meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+<link rel="preload" href="https://www.tangermedzones.com/wp-content/themes/tmz/fonts/Pluto-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://www.tangermedzones.com/wp-content/themes/tmz/fonts/Pluto-Bold.woff2" as="font" type="font/woff2" crossorigin>
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Textile - Tanger Med Zones</title>
+	<link rel="canonical" href="https://www.tangermedzones.com/en/client_list/textile-2/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Textile - Tanger Med Zones" />
+	<meta property="og:url" content="https://www.tangermedzones.com/en/client_list/textile-2/" />
+	<meta property="og:site_name" content="Tanger Med Zones" />
+	<meta property="article:modified_time" content="2024-02-13T10:47:10+00:00" />
+	<meta property="og:image" content="https://www.tangermedzones.com/wp-content/uploads/2022/04/Textille.png" />
+	<meta property="og:image:width" content="315" />
+	<meta property="og:image:height" content="190" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="1 minute" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/","url":"https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/","name":"Textile - Tanger Med Zones","isPartOf":{"@id":"https:\/\/www.tangermedzones.com\/en\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/#primaryimage"},"image":{"@id":"https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/#primaryimage"},"thumbnailUrl":"https:\/\/www.tangermedzones.com\/wp-content\/uploads\/2022\/04\/Textille.png","datePublished":"2022-04-15T10:53:42+00:00","dateModified":"2024-02-13T10:47:10+00:00","breadcrumb":{"@id":"https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/#primaryimage","url":"https:\/\/www.tangermedzones.com\/wp-content\/uploads\/2022\/04\/Textille.png","contentUrl":"https:\/\/www.tangermedzones.com\/wp-content\/uploads\/2022\/04\/Textille.png","width":315,"height":190},{"@type":"BreadcrumbList","@id":"https:\/\/www.tangermedzones.com\/en\/client_list\/textile-2\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.tangermedzones.com\/en\/"},{"@type":"ListItem","position":2,"name":"Textile"}]},{"@type":"WebSite","@id":"https:\/\/www.tangermedzones.com\/en\/#website","url":"https:\/\/www.tangermedzones.com\/en\/","name":"Tanger Med Zones","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.tangermedzones.com\/en\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//www.tangermedzones.com' />
+<link rel='dns-prefetch' href='//static.addtoany.com' />
+<link rel="alternate" type="application/rss+xml" title="Tanger Med Zones &raquo; Feed" href="https://www.tangermedzones.com/en/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.tangermedzones.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.tangermedzones.com%2Fen%2Fclient_list%2Ftextile-2%2F&#038;lang=en" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.tangermedzones.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.tangermedzones.com%2Fen%2Fclient_list%2Ftextile-2%2F&#038;format=xml&#038;lang=en" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 19.5px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36.5px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--normal: 22px;--wp--preset--font-size--huge: 49.5px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-normal-font-size{font-size: var(--wp--preset--font-size--normal) !important;}.has-huge-font-size{font-size: var(--wp--preset--font-size--huge) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='contact-form-7-css' href='https://www.tangermedzones.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.2.5' media='all' />
+<link rel='stylesheet' id='wpa-css-css' href='https://www.tangermedzones.com/wp-content/plugins/honeypot/includes/css/wpa.css?ver=2.4.02' media='all' />
+<link rel='stylesheet' id='table-sorter-custom-css-css' href='https://www.tangermedzones.com/wp-content/plugins/table-sorter/wp-style.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='pmfcf-sweetalert2-style-css' href='https://www.tangermedzones.com/wp-content/plugins/popup-message-contact-form-7/css/sweetalert2.min.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='pmfcf-style-css' href='https://www.tangermedzones.com/wp-content/plugins/popup-message-contact-form-7/css/style.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='tmz-bootstrap-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/css/bootstrap.min.css?ver=1774885664' media='all' />
+<link rel='stylesheet' id='tmz-font-awesome-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/css/font-awesome.min.css?ver=1774885664' media='all' />
+<link rel='stylesheet' id='tmz-magnific-popup-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/css/magnific-popup.css?ver=1774885664' media='all' />
+<link rel='stylesheet' id='tmz-owl.carousel-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/css/owl.carousel.min.css?ver=1774885664' media='all' />
+<link rel='stylesheet' id='tmz-style-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/style.css?ver=1794237558' media='all' />
+<link rel='stylesheet' id='tmz-responsive-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/css/responsive.css?ver=1774885664' media='all' />
+<link rel='stylesheet' id='tmz-gouvernance-css-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/css/gouvernance.css?ver=1774885664' media='all' />
+<link rel='stylesheet' id='tmz-event-registration-css' href='https://www.tangermedzones.com/wp-content/themes/tmz/css/event-registration.css?ver=1794237558' media='all' />
+<link rel='stylesheet' id='addtoany-css' href='https://www.tangermedzones.com/wp-content/plugins/add-to-any/addtoany.min.css?ver=1.16' media='all' />
+<script id="addtoany-core-js-before">
+window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};
+a2a_config.icon_color="transparent,#004f8b";
+
+//# sourceURL=addtoany-core-js-before
+</script>
+<script id="addtoany-core-js" defer src="https://static.addtoany.com/menu/page.js"></script>
+<script id="jquery-core-js" src="https://www.tangermedzones.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.tangermedzones.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="jquery-js-after">
+window.$ = window.jQuery;
+//# sourceURL=jquery-js-after
+</script>
+<script id="table-sorter-js" src="https://www.tangermedzones.com/wp-content/plugins/table-sorter/jquery.tablesorter.min.js?ver=7.1.5"></script>
+<script id="table-sorter-metadata-js" src="https://www.tangermedzones.com/wp-content/plugins/table-sorter/jquery.metadata.js?ver=2.2"></script>
+<script id="table-sorter-custom-js-js" src="https://www.tangermedzones.com/wp-content/plugins/table-sorter/wp-script.js?ver=2.2"></script>
+<link rel="https://api.w.org/" href="https://www.tangermedzones.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.tangermedzones.com/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://www.tangermedzones.com/?p=2065' />
+
+		<!-- GA Google Analytics @ https://m0n.co/ga -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-F9RLWLXBM0"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'G-F9RLWLXBM0');
+		</script>
+
+	<noscript><style>.lazyload[data-src]{display:none !important;}</style></noscript><style>.lazyload{background-image:none !important;}.lazyload:before{background-image:none !important;}</style><style id="wp-custom-css">
+.all-info-contact-formulaire .form form>div, .form-visit-tanger-wp form .submit{
+	justify-content: start !important;
+    TEXT-ALIGN: INITIAL;
+	FLEX-DIRECTION: column;
+}
+
+footer .cf7-cf-turnstile{
+	display:none;
+}
+
+
+
+#popmake-34979	.btn-banner-slider{
+	border-radius: initial;
+	width: auto;
+	max-width: 
+		max-content;
+	text-transform: initial;    position: absolute;  
+	left: 50%;
+	transform: translatex(-50%);top: 64%;"
+}
+
+@media (max-width: 600px) {
+#popmake-34979	.btn-banner-slider{
+		    font-size: 4px;     padding: 7px 19px;
+	}
+}
+</style>
+</head>
+
+<body class="wp-singular client_list-template-default single single-client_list postid-2065 wp-embed-responsive wp-theme-tmz">
+
+    
+    <header>
+        <div class="top-header">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-2">
+                        <div class="logo-top--header">
+                            <a href="https://www.tangermed.ma/en/" class="flex-1 inline-flex items-center" aria-label="tmz" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="114.033" height="12.486" viewBox="0 0 114.033 12.486">
+                                    <g id="Groupe_54571" data-name="Groupe 54571" transform="translate(0 0)">
+                                        <path id="Tracé_57938" data-name="Tracé 57938" d="M14.163,121.634h1.5v-8.4H13.431v1.9h-1.96v-3.7H21.926v3.7H19.966v-1.9H17.733v8.4h1.5v1.849H14.163Z" transform="translate(-11.471 -111.217)" fill="#fff" />
+                                        <path id="Tracé_57939" data-name="Tracé 57939" d="M21.056,121.634H22.1l3-8.367H23.784v-1.831h6.81v1.831H29.276l3,8.367h1.043v1.848H28.69v-1.831h1.392l-.678-1.976H24.9l-.678,1.976h1.465v1.831H21.056Zm7.781-3.68-1.684-4.742-1.685,4.742Z" transform="translate(-10.86 -111.217)" fill="#fff" />
+                                        <path id="Tracé_57940" data-name="Tracé 57940" d="M36.833,115.171v6.462h1.5v1.85H33.446v-1.85h1.373v-8.347H33.446v-1.85h3.13L42.508,119v-5.712h-1.5v-1.85h4.834v1.85H44.522V123.5l-1.117.036Z" transform="translate(-10.072 -111.217)" fill="#fff" />
+                                        <path id="Tracé_57941" data-name="Tracé 57941" d="M46.386,117.51a6.145,6.145,0,0,1,6.335-6.28c2.8,0,4.668,1.465,4.668,2.911a1.358,1.358,0,0,1-1.319,1.483,1.275,1.275,0,0,1-1.391-1.3,1.494,1.494,0,0,1,.129-.622,3.509,3.509,0,0,0-2.142-.55,4.361,4.361,0,0,0-.183,8.7,5.078,5.078,0,0,0,2.911-.771v-2.067h-3v-1.757h5.034V123.5H55.449v-.9a5.19,5.19,0,0,1-3.277,1.118,5.878,5.878,0,0,1-5.785-6.207" transform="translate(-9.248 -111.23)" fill="#fff" />
+                                        <path id="Tracé_57942" data-name="Tracé 57942" d="M58.723,121.634H60.1v-8.349H58.723v-1.849h8.99v3.441H65.736v-1.61H62.165v3.222h3.644v1.757H62.165v3.406h3.588v-1.61h1.978v3.441H58.723Z" transform="translate(-8.462 -111.217)" fill="#fff" />
+                                        <path id="Tracé_57943" data-name="Tracé 57943" d="M68.652,121.634h1.373v-8.349H68.652v-1.849H73.32c2.764,0,4.742,1.189,4.742,3.643a3.489,3.489,0,0,1-2.27,3.277l1.849,3.277h1.373v1.849H76.232l-2.417-4.578c-.256.02-.495.038-.733.038-.384,0-.732,0-.988-.019v2.71h1.5v1.849H68.652Zm7.268-6.481c0-1.263-1.042-1.868-2.709-1.868H72.094v3.863c.219.018.513.036,1.172.036,1.556,0,2.654-.769,2.654-2.032" transform="translate(-7.83 -111.217)" fill="#fff" />
+                                        <path id="Tracé_57944" data-name="Tracé 57944" d="M83.02,121.634h1.429l.384-8.349h-1.5v-1.849h3.3l3.7,6.7,3.7-6.7H97.3v1.849H95.8l.384,8.349h1.429v1.849H92.668v-1.849h1.447l-.238-6.207-3.442,6.042H90.16l-3.442-6.042-.238,6.207h1.447v1.849H83.02Z" transform="translate(-6.915 -111.217)" fill="#fff" />
+                                        <path id="Tracé_57945" data-name="Tracé 57945" d="M97.939,121.634h1.373v-8.349H97.939v-1.849h8.989v3.441h-1.977v-1.61h-3.569v3.222h3.642v1.757h-3.642v3.406h3.588v-1.61h1.977v3.441H97.939Z" transform="translate(-5.965 -111.217)" fill="#fff" />
+                                        <path id="Tracé_57946" data-name="Tracé 57946" d="M107.868,121.634h1.373v-8.35h-1.373v-1.848h4.559c4.357,0,6.938,2.27,6.938,5.914,0,3.679-2.435,6.132-7.159,6.132h-4.339Zm4.631,0c3.112,0,4.724-1.685,4.724-4.266,0-2.636-1.868-4.082-4.871-4.082H111.31v8.35H112.5Z" transform="translate(-5.333 -111.217)" fill="#fff" />
+                                    </g>
+                                </svg>
+
+                            </a>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="menu-left">
+                            <div class="menu-top-menu-en-container"><ul id="menu-top-menu-en" class="menu" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/visiting-tanger-med/" class="nav-link">Visit Tanger Med</a></li>
+<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/documentation-en/?thematique=Rapports+Annuels+et+RSE&#038;date=" class="nav-link">CSR</a></li>
+<li  class="cursor-default menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown"><a href="#" aria-haspopup="false" aria-expanded="false" class="nav-link">Mediaroom</a>
+<ul class="dropdown-menu" >
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/news/" class="dropdown-item">News</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/events/" class="dropdown-item">Events</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/announcements/" class="dropdown-item">Announcements</a></li>
+	<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/newsletter-en/" class="dropdown-item">Newsletter</a></li>
+	<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/press-releases/?thematique=Tanger+Med+Zones&#038;date=" class="dropdown-item">Press Releases</a></li>
+	<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/documentation-en/" class="dropdown-item">Downloads</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/faq/" class="dropdown-item">FAQ</a></li>
+</ul>
+</li>
+<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/job-offers/" class="nav-link">Careers</a></li>
+<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/mission-and-organization/" class="nav-link">Mission and Organization</a></li>
+</ul></div>                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="menu-right">
+                            <!--                                 <div class="select-box">
+<div class="version-switcher">
+<div class="content">
+                            <span class="globe"></span><p></p>
+<ul class="links">
+<li><a class="language-link" href="http://tangermed.ma/" target="_blank">Tanger Med Group</a></li>
+<li><a class="language-link" href="https://tangermedport.com/" target="_blank">Tanger Med Port Authority</a></li>
+<li><a class="language-link" href="https://www.tangermed-passagers.com/" target="_blank">Tanger Med Passagers</a></li>
+<li><a class="language-link" href="#" target="_blank">Cires Technologies</a></li>
+<li><a class="language-link" href="https://www.tme.ma/" target="_blank">Tanger Med Engineering</a></li>
+<li><a class="language-link" href="#" target="_blank">Tanger Med Utilities</a></li>
+<li><a class="language-link" href="https://www.tangermedpcs.com/fr" target="_blank">Tanger Med Port Community System</a></li>
+<li><a class="language-link" href="#" target="_blank">African Port Task Force</a></li>
+<li><a class="language-link" href="https://www.africaeconomiczones.com/" target="_blank">Africa Economic Zones</a></li>
+</ul></div>
+<p></p></div>
+<p></p></div>                             -->
+
+                            <div class="polylang-dropdown-wrapper">
+<select class="pll-switcher-select" id="pll-switcher-1">
+	<option lang="en-US" value="https://www.tangermedzones.com/en/client_list/textile-2/" selected='selected' class="polylang-item lang-item lang-item-5 lang-item-en current-lang lang-item-first">En</option>
+	<option lang="ja" value="https://www.tangermedzones.com/ja/" class="polylang-item lang-item lang-item-141 lang-item-ja no-translation">日本語</option>
+</select>
+</div>
+
+                                                            <div class="social-right">
+                                    <div class="social-right">
+<ul>
+<li><a aria-label="tmz" target="_blank" href="https://www.facebook.com/TangerMed.officiel?_rdc=1&_rdr"><i class="fa fa-facebook-f"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.instagram.com/tangermed_officiel/"><i class="fa fa-instagram"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.youtube.com/channel/UCbjcdmOcKC6bbLjW2HdEGiw/featured"><i class="fa fa-youtube-play"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://twitter.com/TM_Officiel">
+<svg id="twitter-x" data-name="Twitter Id" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563.04 576.15"><defs></defs><path class="twitter-x" d="M522.6,517.38,333.94,243.3l-21.33-31-135-196.06L166.48,0H.65L41.09,58.77,220.52,319.48l21.33,31L386,559.92l11.18,16.23H563ZM416.92,538.64,267.14,321l-21.33-31L72,37.51h74.77L287.33,241.73l21.33,31,183,265.93Z"/><polygon class="twitter-x" points="245.81 290.04 267.14 321.02 241.85 350.45 47.84 576.15 0 576.15 220.52 319.48 245.81 290.04"/><polygon class="twitter-x" points="543.08 0 333.94 243.3 308.66 272.71 287.33 241.74 312.61 212.31 454.28 47.42 495.23 0 543.08 0"/></svg></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.linkedin.com/company/tanger-med"><i class="fa fa-linkedin"></i></a>
+                        </li>
+</ul></div>                                </div>
+
+
+
+                            
+                            <div class="dropdown-multilangue">
+                                <div class="social-right">
+                                    
+<select class="pll-switcher-select" id="pll-switcher-2">
+	<option lang="en-US" value="https://www.tangermedzones.com/en/client_list/textile-2/" selected='selected' class="polylang-item lang-item lang-item-5 lang-item-en current-lang lang-item-first">En</option>
+	<option lang="ja" value="https://www.tangermedzones.com/ja/" class="polylang-item lang-item lang-item-141 lang-item-ja no-translation">日本語</option>
+</select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-12">
+                                                    <a class="navbar-brand" href="/"><img src="https://www.tangermedzones.com/wp-content/themes/tmz/image/tmz-logo-white.webp" alt="tmz" width="169" height="50" /></a>
+                                                <div id="main-menu-responsive">
+                            <span class="btn-menu-left" onclick="openNav()">☰ </span>
+                            <div class="menu-mobile-show">
+                                <div id="mySidenav" class="sidenav">
+
+                                    <!-- Mobile saerch -->
+                                    <div class="rs--mobile-xs">
+                                        <div class="btn-search-tmz">
+            <span class="nav-link icon-search-menu popup-btn"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="search" data-src-img="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png" data-src-webp="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png.webp" data-eio="j" class="ewww_webp"><noscript><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="search" data-src-img="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png" data-src-webp="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png.webp" data-eio="j" class="ewww_webp"><noscript><img src="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png" alt="search"></noscript></noscript></span>
+        <div class="video-popup">
+        <div class="popup-bg"></div>
+        <div class="popup-content businesss-pupup">
+
+            <form role="search" method="get" class="form-search-popup" action="https://www.tangermedzones.com/en/">
+                <div class="search-other">
+                    <input type="text" class="searchTerm" placeholder="Search …" value=""  id="input-search-popup" name="s" title="Search">
+                    <button type="submit" class="searchButton" value="Search"> Search </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>                                    </div>
+                                    <ul id="menu-main-menu-mobile" class="list list-unstyled list-product-nav desktop--menu-ds" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><li  id="menu-item-32686" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-32686 nav-item"><a  href="#" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-32686">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Abouts us</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-32686">
+	<li  id="menu-item-32746" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32746 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/discover-morocco/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Discover Morocco</a></li>
+	<li  id="menu-item-32747" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32747 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/discover-tanger-med-zones/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Discover Tanger Med Zones</a></li>
+</ul>
+</li>
+<li  id="menu-item-32689" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-32689 nav-item"><a  href="http://tangermedzones.com/en/zones/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-32689">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Zones</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-32689">
+	<li  id="menu-item-32693" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32693 nav-item"><a  itemprop="url" href="http://tangermedzones.com/en/zones/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                All</a></li>
+	<li  id="menu-item-32727" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32727 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tanger-free-zone/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tanger Free Zone</a></li>
+	<li  id="menu-item-32725" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32725 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tanger-automotive-city/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tanger Automotive City</a></li>
+	<li  id="menu-item-32726" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32726 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/renault-nissan/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Renault Nissan</a></li>
+	<li  id="menu-item-32724" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32724 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tetouan-park/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tetouan Park</a></li>
+	<li  id="menu-item-32723" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32723 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tetouan-shore/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tetouan Shore</a></li>
+	<li  id="menu-item-32722" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32722 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/cabo-shopping-valley/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Cabo Negro Commercial Zone</a></li>
+	<li  id="menu-item-32721" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32721 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/fnideq-economic-activity-zone/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Fnideq Economic Activity Zone</a></li>
+</ul>
+</li>
+<li  id="menu-item-32698" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-32698 nav-item"><a  href="http://tangermedzones.com/en/investment-sectors/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-32698">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Investment Sectors</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-32698">
+	<li  id="menu-item-32699" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32699 nav-item"><a  itemprop="url" href="http://tangermedzones.com/en/investment-sectors/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                All</a></li>
+	<li  id="menu-item-32728" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-32728 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/industry/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Industry</a></li>
+	<li  id="menu-item-32729" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-32729 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/logistics/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Logistics</a></li>
+	<li  id="menu-item-32730" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-32730 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/offshoring/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Offshoring</a></li>
+	<li  id="menu-item-32731" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-32731 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/retail-services/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Retail &#038; Services</a></li>
+</ul>
+</li>
+<li  id="menu-item-32704" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-32704 nav-item"><a  href="http://tangermedzones.com/en/benefits/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-32704">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Benefits</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-32704">
+	<li  id="menu-item-32705" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32705 nav-item"><a  itemprop="url" href="http://tangermedzones.com/en/benefits/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                All</a></li>
+	<li  id="menu-item-32748" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-32748 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/integrated-structured-project/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Integrated &#038; Structured Project</a></li>
+	<li  id="menu-item-32751" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-32751 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/incentives/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Incentives</a></li>
+	<li  id="menu-item-32749" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-32749 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/business-community/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Business community</a></li>
+	<li  id="menu-item-32750" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-32750 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/investment-environment/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Investment environment</a></li>
+</ul>
+</li>
+<li  id="menu-item-32710" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-32710 nav-item"><a  href="http://tangermedzones.com/en/360-services/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-32710">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                360° Services</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-32710">
+	<li  id="menu-item-32711" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32711 nav-item"><a  itemprop="url" href="http://tangermedzones.com/en/360-services/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                All</a></li>
+	<li  id="menu-item-33545" class="menu-item menu-item-type-post_type menu-item-object-services menu-item-33545 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/360-services/services/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Services</a></li>
+	<li  id="menu-item-33546" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-33546 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://public-app.tangermed.ma/registration/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                E-one</a></li>
+	<li  id="menu-item-33547" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-33547 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://zcs.tangermed.ma">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Gate access</a></li>
+	<li  id="menu-item-33548" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-33548 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermedport.com/en/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Port Services</a></li>
+	<li  id="menu-item-34569" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34569 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/start-your-business/virtual-tour/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Virtual Tour</a></li>
+</ul>
+</li>
+<li  id="menu-item-32716" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-32716 nav-item"><a  href="http://tangermedzones.com/en/clients/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-32716">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Clients</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-32716">
+	<li  id="menu-item-32717" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32717 nav-item"><a  itemprop="url" href="http://tangermedzones.com/en/clients/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                All</a></li>
+	<li  id="menu-item-32756" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32756 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/clients/made-in-tanger-med/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Made in Tanger Med</a></li>
+	<li  id="menu-item-32740" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32740 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/clients/client-list/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Client list</a></li>
+	<li  id="menu-item-32741" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32741 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/clients/testimonials/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Testimonials</a></li>
+</ul>
+</li>
+</ul>                                    <ul id="menu-top-menu-en-1" class="list list-unstyled list-product-nav mobile--menu-ds" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><li  id="menu-item-32440" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32440 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/visiting-tanger-med/" class="nav-link">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Visit Tanger Med</a></li>
+<li  id="menu-item-131" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-131 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/documentation-en/?thematique=Rapports+Annuels+et+RSE&#038;date=" class="nav-link">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                CSR</a></li>
+<li  id="menu-item-132" class="cursor-default menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-132 nav-item"><a  href="#" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-132">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Mediaroom</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-132">
+	<li  id="menu-item-32438" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32438 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/news/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                News</a></li>
+	<li  id="menu-item-34629" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34629 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/events/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Events</a></li>
+	<li  id="menu-item-34181" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-34181 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/announcements/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Announcements</a></li>
+	<li  id="menu-item-134" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-134 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/newsletter-en/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Newsletter</a></li>
+	<li  id="menu-item-32922" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32922 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/press-releases/?thematique=Tanger+Med+Zones&#038;date=">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Press Releases</a></li>
+	<li  id="menu-item-136" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/documentation-en/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Downloads</a></li>
+	<li  id="menu-item-740" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-740 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/faq/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                FAQ</a></li>
+</ul>
+</li>
+<li  id="menu-item-152" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-152 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermed.ma/en/job-offers/" class="nav-link">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Careers</a></li>
+<li  id="menu-item-33883" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33883 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/mission-and-organization/" class="nav-link">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Mission and Organization</a></li>
+</ul>                                    <!--  -->
+                                    <div id="social-resposnive">
+
+                                        <!-- <div class="menu-right">
+                                                                                            <div class="select-box">
+<div class="version-switcher">
+<div class="content">
+                            <span class="globe"></span><p></p>
+<ul class="links">
+<li><a class="language-link" href="http://tangermed.ma/" target="_blank">Tanger Med Group</a></li>
+<li><a class="language-link" href="https://tangermedport.com/" target="_blank">Tanger Med Port Authority</a></li>
+<li><a class="language-link" href="https://www.tangermed-passagers.com/" target="_blank">Tanger Med Passagers</a></li>
+<li><a class="language-link" href="#" target="_blank">Cires Technologies</a></li>
+<li><a class="language-link" href="https://www.tme.ma/" target="_blank">Tanger Med Engineering</a></li>
+<li><a class="language-link" href="#" target="_blank">Tanger Med Utilities</a></li>
+<li><a class="language-link" href="https://www.tangermedpcs.com/fr" target="_blank">Tanger Med Port Community System</a></li>
+<li><a class="language-link" href="#" target="_blank">African Port Task Force</a></li>
+<li><a class="language-link" href="https://www.africaeconomiczones.com/" target="_blank">Africa Economic Zones</a></li>
+</ul></div>
+<p></p></div>
+<p></p></div>                                                                                        <div class="dropdown-multilangue">
+                                                <div class="social-right">
+                                                    
+<select class="pll-switcher-select" id="pll-switcher-3">
+	<option lang="en-US" value="https://www.tangermedzones.com/en/client_list/textile-2/" selected='selected' class="polylang-item lang-item lang-item-5 lang-item-en current-lang lang-item-first">En</option>
+	<option lang="ja" value="https://www.tangermedzones.com/ja/" class="polylang-item lang-item lang-item-141 lang-item-ja no-translation">日本語</option>
+</select>
+                                                </div>
+                                            </div>
+                                        </div> -->
+                                        <div class="social-side-mobile">
+                                                                                            <div class="social-right">
+                                                    <div class="social-right">
+<ul>
+<li><a aria-label="tmz" target="_blank" href="https://www.facebook.com/TangerMed.officiel?_rdc=1&_rdr"><i class="fa fa-facebook-f"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.instagram.com/tangermed_officiel/"><i class="fa fa-instagram"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.youtube.com/channel/UCbjcdmOcKC6bbLjW2HdEGiw/featured"><i class="fa fa-youtube-play"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://twitter.com/TM_Officiel">
+<svg id="twitter-x" data-name="Twitter Id" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563.04 576.15"><defs></defs><path class="twitter-x" d="M522.6,517.38,333.94,243.3l-21.33-31-135-196.06L166.48,0H.65L41.09,58.77,220.52,319.48l21.33,31L386,559.92l11.18,16.23H563ZM416.92,538.64,267.14,321l-21.33-31L72,37.51h74.77L287.33,241.73l21.33,31,183,265.93Z"/><polygon class="twitter-x" points="245.81 290.04 267.14 321.02 241.85 350.45 47.84 576.15 0 576.15 220.52 319.48 245.81 290.04"/><polygon class="twitter-x" points="543.08 0 333.94 243.3 308.66 272.71 287.33 241.74 312.61 212.31 454.28 47.42 495.23 0 543.08 0"/></svg></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.linkedin.com/company/tanger-med"><i class="fa fa-linkedin"></i></a>
+                        </li>
+</ul></div>                                                </div>
+                                                                                    </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="menu-principe" >
+            <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+                <div class="container">
+                    <!-- Menu responsive Mobile -->
+                    <div id="main-menu-responsive">
+                        <span class="btn-menu-left" onclick="openNav()">☰ </span>
+                        <div class="menu-mobile-show">
+                            <div id="mySidenav" class="sidenav">
+                                <!--<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>!-->
+                                <!-- Mobile saerch -->
+
+                                <ul id="menu-main-menu-en" class="list list-unstyled list-product-nav" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><li  id="menu-item-32437" class="cursor-default menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-32437 nav-item"><a  href="#" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-32437">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                About us</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-32437">
+	<li  id="menu-item-32436" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32436 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/discover-morocco/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Discover Morocco</a></li>
+	<li  id="menu-item-32434" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32434 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/discover-tanger-med-zones/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Discover Tanger Med Zones</a></li>
+</ul>
+</li>
+<li  id="menu-item-101" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown menu-item-101 nav-item"><a  href="/zones" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-101">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Zones</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-101">
+	<li  id="menu-item-1353" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-1353 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tanger-free-zone/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tanger Free Zone</a></li>
+	<li  id="menu-item-1351" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-1351 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tanger-automotive-city/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tanger Automotive City</a></li>
+	<li  id="menu-item-1352" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-1352 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/renault-nissan/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Renault Nissan</a></li>
+	<li  id="menu-item-1350" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-1350 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tetouan-park/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tetouan Park</a></li>
+	<li  id="menu-item-1349" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-1349 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/tetouan-shore/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Tetouan Shore</a></li>
+	<li  id="menu-item-1348" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-1348 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/cabo-shopping-valley/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Cabo Negro Commercial Zone</a></li>
+	<li  id="menu-item-32593" class="menu-item menu-item-type-post_type menu-item-object-zones menu-item-32593 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/zones/fnideq-economic-activity-zone/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Fnideq Economic Activity Zone</a></li>
+</ul>
+</li>
+<li  id="menu-item-892" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-892 nav-item"><a  href="https://www.tangermedzones.com/en/investment-sectors/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-892">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Investment Sectors</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-892">
+	<li  id="menu-item-893" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-893 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/industry/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Industry</a></li>
+	<li  id="menu-item-894" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-894 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/logistics/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Logistics</a></li>
+	<li  id="menu-item-895" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-895 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/offshoring/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Offshoring</a></li>
+	<li  id="menu-item-896" class="menu-item menu-item-type-post_type menu-item-object-sectors menu-item-896 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/sectors/retail-services/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Retail &#038; Services</a></li>
+</ul>
+</li>
+<li  id="menu-item-1960" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-1960 nav-item"><a  href="https://www.tangermedzones.com/en/benefits/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-1960">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Benefits</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-1960">
+	<li  id="menu-item-1969" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-1969 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/integrated-structured-project/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Integrated &#038; Structured Project</a></li>
+	<li  id="menu-item-1970" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-1970 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/incentives/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Incentives</a></li>
+	<li  id="menu-item-1971" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-1971 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/business-community/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Business community</a></li>
+	<li  id="menu-item-1972" class="menu-item menu-item-type-post_type menu-item-object-benefits menu-item-1972 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/benefits/investment-environment/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Investment environment</a></li>
+</ul>
+</li>
+<li  id="menu-item-1985" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-1985 nav-item"><a  href="https://www.tangermedzones.com/en/360-services/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-1985">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                360° Services</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-1985">
+	<li  id="menu-item-33853" class="menu-item menu-item-type-post_type menu-item-object-services menu-item-33853 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/360-services/services/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Services</a></li>
+	<li  id="menu-item-33463" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-33463 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://public-app.tangermed.ma/registration/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                E-one</a></li>
+	<li  id="menu-item-33464" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-33464 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://zcs.tangermed.ma">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Gate access</a></li>
+	<li  id="menu-item-32630" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32630 nav-item"><a  target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermedport.com/en/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Port Services</a></li>
+	<li  id="menu-item-34567" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34567 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/start-your-business/virtual-tour/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Virtual Tour</a></li>
+</ul>
+</li>
+<li  id="menu-item-1986" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-1986 nav-item"><a  href="https://www.tangermedzones.com/en/clients/" aria-haspopup="false" aria-expanded="false" class="list-product-cat" id="menu-item-dropdown-1986">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Clients</a>
+<ul class="list list-unstyled list-product-subnav" aria-labelledby="menu-item-dropdown-1986">
+	<li  id="menu-item-32757" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32757 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/clients/made-in-tanger-med/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Made in Tanger Med</a></li>
+	<li  id="menu-item-1849" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1849 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/clients/client-list/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Client list</a></li>
+	<li  id="menu-item-1850" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1850 nav-item"><a  itemprop="url" href="https://www.tangermedzones.com/en/clients/testimonials/">
+                <span class="glyphicon glyphicon-menu-down pull-right" aria-hidden="true"><i class="fa fa-chevron-down"></i></span>
+
+                Testimonials</a></li>
+</ul>
+</li>
+</ul>                                <!--  -->
+                                <div id="social-resposnive">
+                                    <div class="menu-right">
+                                                                                    <div class="select-box">
+<div class="version-switcher">
+<div class="content">
+                            <span class="globe"></span><p></p>
+<ul class="links">
+<li><a class="language-link" href="http://tangermed.ma/" target="_blank">Tanger Med Group</a></li>
+<li><a class="language-link" href="https://tangermedport.com/" target="_blank">Tanger Med Port Authority</a></li>
+<li><a class="language-link" href="https://www.tangermed-passagers.com/" target="_blank">Tanger Med Passagers</a></li>
+<li><a class="language-link" href="#" target="_blank">Cires Technologies</a></li>
+<li><a class="language-link" href="https://www.tme.ma/" target="_blank">Tanger Med Engineering</a></li>
+<li><a class="language-link" href="#" target="_blank">Tanger Med Utilities</a></li>
+<li><a class="language-link" href="https://www.tangermedpcs.com/fr" target="_blank">Tanger Med Port Community System</a></li>
+<li><a class="language-link" href="#" target="_blank">African Port Task Force</a></li>
+<li><a class="language-link" href="https://www.africaeconomiczones.com/" target="_blank">Africa Economic Zones</a></li>
+</ul></div>
+<p></p></div>
+<p></p></div>                                        
+                                                                                    <div class="social-right">
+                                                <div class="social-right">
+<ul>
+<li><a aria-label="tmz" target="_blank" href="https://www.facebook.com/TangerMed.officiel?_rdc=1&_rdr"><i class="fa fa-facebook-f"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.instagram.com/tangermed_officiel/"><i class="fa fa-instagram"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.youtube.com/channel/UCbjcdmOcKC6bbLjW2HdEGiw/featured"><i class="fa fa-youtube-play"></i></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://twitter.com/TM_Officiel">
+<svg id="twitter-x" data-name="Twitter Id" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563.04 576.15"><defs></defs><path class="twitter-x" d="M522.6,517.38,333.94,243.3l-21.33-31-135-196.06L166.48,0H.65L41.09,58.77,220.52,319.48l21.33,31L386,559.92l11.18,16.23H563ZM416.92,538.64,267.14,321l-21.33-31L72,37.51h74.77L287.33,241.73l21.33,31,183,265.93Z"/><polygon class="twitter-x" points="245.81 290.04 267.14 321.02 241.85 350.45 47.84 576.15 0 576.15 220.52 319.48 245.81 290.04"/><polygon class="twitter-x" points="543.08 0 333.94 243.3 308.66 272.71 287.33 241.74 312.61 212.31 454.28 47.42 495.23 0 543.08 0"/></svg></a>
+                        </li>
+<li><a aria-label="tmz" target="_blank" href="https://www.linkedin.com/company/tanger-med"><i class="fa fa-linkedin"></i></a>
+                        </li>
+</ul></div>                                            </div>
+                                        
+                                        <div class="dropdown-multilangue">
+                                                                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                                            <a class="navbar-brand" href="https://www.tangermedzones.com/en/"><img src="https://www.tangermedzones.com/wp-content/themes/tmz/image/tmz-logo-white.webp" alt="tmz" width="169" height="50" /></a>
+                    
+
+                    <!-- <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button> -->
+
+                    <ul id="menu-main-menu-en-1" class="navbar-nav ml-auto" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><li  class="cursor-default menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown"><a href="#" aria-haspopup="false" aria-expanded="false" class="nav-link">About us</a>
+<ul class="dropdown-menu" >
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/discover-morocco/" class="dropdown-item">Discover Morocco</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/discover-tanger-med-zones/" class="dropdown-item">Discover Tanger Med Zones</a></li>
+</ul>
+</li>
+<li  class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children dropdown"><a href="/zones" aria-haspopup="false" aria-expanded="false" class="nav-link">Zones</a>
+<ul class="dropdown-menu" >
+	<li  class="menu-item menu-item-type-post_type menu-item-object-zones"><a itemprop="url" href="https://www.tangermedzones.com/en/zones/tanger-free-zone/" class="dropdown-item">Tanger Free Zone</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-zones"><a itemprop="url" href="https://www.tangermedzones.com/en/zones/tanger-automotive-city/" class="dropdown-item">Tanger Automotive City</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-zones"><a itemprop="url" href="https://www.tangermedzones.com/en/zones/renault-nissan/" class="dropdown-item">Renault Nissan</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-zones"><a itemprop="url" href="https://www.tangermedzones.com/en/zones/tetouan-park/" class="dropdown-item">Tetouan Park</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-zones"><a itemprop="url" href="https://www.tangermedzones.com/en/zones/tetouan-shore/" class="dropdown-item">Tetouan Shore</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-zones"><a itemprop="url" href="https://www.tangermedzones.com/en/zones/cabo-shopping-valley/" class="dropdown-item">Cabo Negro Commercial Zone</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-zones"><a itemprop="url" href="https://www.tangermedzones.com/en/zones/fnideq-economic-activity-zone/" class="dropdown-item">Fnideq Economic Activity Zone</a></li>
+</ul>
+</li>
+<li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown"><a href="https://www.tangermedzones.com/en/investment-sectors/" aria-haspopup="false" aria-expanded="false" class="nav-link">Investment Sectors</a>
+<ul class="dropdown-menu" >
+	<li  class="menu-item menu-item-type-post_type menu-item-object-sectors"><a itemprop="url" href="https://www.tangermedzones.com/en/sectors/industry/" class="dropdown-item">Industry</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-sectors"><a itemprop="url" href="https://www.tangermedzones.com/en/sectors/logistics/" class="dropdown-item">Logistics</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-sectors"><a itemprop="url" href="https://www.tangermedzones.com/en/sectors/offshoring/" class="dropdown-item">Offshoring</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-sectors"><a itemprop="url" href="https://www.tangermedzones.com/en/sectors/retail-services/" class="dropdown-item">Retail &#038; Services</a></li>
+</ul>
+</li>
+<li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown"><a href="https://www.tangermedzones.com/en/benefits/" aria-haspopup="false" aria-expanded="false" class="nav-link">Benefits</a>
+<ul class="dropdown-menu" >
+	<li  class="menu-item menu-item-type-post_type menu-item-object-benefits"><a itemprop="url" href="https://www.tangermedzones.com/en/benefits/integrated-structured-project/" class="dropdown-item">Integrated &#038; Structured Project</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-benefits"><a itemprop="url" href="https://www.tangermedzones.com/en/benefits/incentives/" class="dropdown-item">Incentives</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-benefits"><a itemprop="url" href="https://www.tangermedzones.com/en/benefits/business-community/" class="dropdown-item">Business community</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-benefits"><a itemprop="url" href="https://www.tangermedzones.com/en/benefits/investment-environment/" class="dropdown-item">Investment environment</a></li>
+</ul>
+</li>
+<li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown"><a href="https://www.tangermedzones.com/en/360-services/" aria-haspopup="false" aria-expanded="false" class="nav-link">360° Services</a>
+<ul class="dropdown-menu" >
+	<li  class="menu-item menu-item-type-post_type menu-item-object-services"><a itemprop="url" href="https://www.tangermedzones.com/en/360-services/services/" class="dropdown-item">Services</a></li>
+	<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://public-app.tangermed.ma/registration/" class="dropdown-item">E-one</a></li>
+	<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://zcs.tangermed.ma" class="dropdown-item">Gate access</a></li>
+	<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" rel="noopener noreferrer" itemprop="url" href="https://www.tangermedport.com/en/" class="dropdown-item">Port Services</a></li>
+	<li  class="menu-item menu-item-type-custom menu-item-object-custom"><a itemprop="url" href="https://www.tangermedzones.com/start-your-business/virtual-tour/" class="dropdown-item">Virtual Tour</a></li>
+</ul>
+</li>
+<li  class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown"><a href="https://www.tangermedzones.com/en/clients/" aria-haspopup="false" aria-expanded="false" class="nav-link">Clients</a>
+<ul class="dropdown-menu" >
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/clients/made-in-tanger-med/" class="dropdown-item">Made in Tanger Med</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/clients/client-list/" class="dropdown-item">Client list</a></li>
+	<li  class="menu-item menu-item-type-post_type menu-item-object-page"><a itemprop="url" href="https://www.tangermedzones.com/en/clients/testimonials/" class="dropdown-item">Testimonials</a></li>
+</ul>
+</li>
+</ul>
+                    <div class="btn-search-tmz">
+            <span class="nav-link icon-search-menu popup-btn"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="search" data-src-img="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png" data-src-webp="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png.webp" data-eio="j" class="ewww_webp"><noscript><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="search" data-src-img="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png" data-src-webp="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png.webp" data-eio="j" class="ewww_webp"><noscript><img src="https://www.tangermedzones.com/wp-content/themes/tmz/image/search.png" alt="search"></noscript></noscript></span>
+        <div class="video-popup">
+        <div class="popup-bg"></div>
+        <div class="popup-content businesss-pupup">
+
+            <form role="search" method="get" class="form-search-popup" action="https://www.tangermedzones.com/en/">
+                <div class="search-other">
+                    <input type="text" class="searchTerm" placeholder="Search …" value=""  id="input-search-popup" name="s" title="Search">
+                    <button type="submit" class="searchButton" value="Search"> Search </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>                </div>
+            </nav>
+
+        </div>
+    </header>
+<main>
+  
+<div class="banner-top">
+            <img src="https://www.tangermedzones.com/wp-content/themes/tmz/image/client-list-banner.webp" alt="">
+    
+    <div class="breadcrumb-title container ">
+        <h1 class="">Textile</h1>
+    </div>
+</div>  <div class="client-detail aeronautics-page">
+    <section class="breadcrumb-title-top">
+					<div class="container">
+						<div class="row">
+							<div class="col-lg-12">
+							<nav aria-label="breadcrumb">
+								<ol class="breadcrumb"><li class="breadcrumb-item"><a href="https://www.tangermedzones.com/en/">Home</a></li><li class="breadcrumb-item "> <a href="https://www.tangermedzones.com/en/clients/">Clients</a></li><li class="breadcrumb-item "> <a href="https://www.tangermedzones.com/en/clients/client-list/">Client list</a></li><li class="breadcrumb-item active" aria-current="page">Textile</li></ol>
+				</nav>
+			</div>
+			</div>
+		</div>
+		</section>
+
+    
+      <section class="aeronautics-table">
+        <div class="container">
+
+
+          <table class="tablesorter">
+            <thead>
+              <tr>
+                <th>﻿Company</th><th>Country</th><th>Activity</th>              </tr>
+            </thead>
+            <tbody>
+              <tr><td data-label=﻿Company>KH TEXTILE</td><td data-label=Country>Morocco</td><td data-label=Activity>Textile manufacturing</td></tr><tr><td data-label=﻿Company>LARINOR</td><td data-label=Country>Morocco</td><td data-label=Activity>Manufacturing of women's clothing</td></tr><tr><td data-label=﻿Company>LILLYTEX CONFECTION</td><td data-label=Country>Morocco </td><td data-label=Activity>Crafting and transformation of clothing articles for men, women, and children</td></tr><tr><td data-label=﻿Company>MB CONFECTION</td><td data-label=Country>Tunisia</td><td data-label=Activity>Textile manufacturing</td></tr><tr><td data-label=﻿Company>NICOLTEX</td><td data-label=Country>UK</td><td data-label=Activity>Confection d'articles d'habillement</td></tr><tr><td data-label=﻿Company>NOALCA </td><td data-label=Country>Spain</td><td data-label=Activity>Professional clothing manufacturing</td></tr><tr><td data-label=﻿Company>NORCONF</td><td data-label=Country>Portugal</td><td data-label=Activity>Production of clothing articles</td></tr><tr><td data-label=﻿Company>NOUR CHIKAR</td><td data-label=Country>Spain</td><td data-label=Activity>Textile manufacturing</td></tr><tr><td data-label=﻿Company>PARTALA</td><td data-label=Country>Spain</td><td data-label=Activity>Textile manufacturing</td></tr><tr><td data-label=﻿Company>PAVECO</td><td data-label=Country>Morocco</td><td data-label=Activity>Textile manufacturing</td></tr><tr><td data-label=﻿Company>PG TEX</td><td data-label=Country>China</td><td data-label=Activity>Development and production of composite fabrics</td></tr><tr><td data-label=﻿Company>PLATEFORME & DESIGN</td><td data-label=Country>Turkey/Morocco</td><td data-label=Activity>Design and development</td></tr><tr><td data-label=﻿Company>RED TEXTIL</td><td data-label=Country>Germany</td><td data-label=Activity>Valorization and recycling of textiles</td></tr><tr><td data-label=﻿Company>ROBUSTA</td><td data-label=Country>Spain</td><td data-label=Activity>Production of safety shoes</td></tr><tr><td data-label=﻿Company>SAMOTEX</td><td data-label=Country>Spain</td><td data-label=Activity>Manufacturing and transformation of all clothing articles for men, women, and children</td></tr><tr><td data-label=﻿Company>STIL NUAFASHION </td><td data-label=Country>Morocco</td><td data-label=Activity>Textile manufacturing</td></tr><tr><td data-label=﻿Company>TANIMPED</td><td data-label=Country>Morocco</td><td data-label=Activity>Clothing production mainly for women's clothing</td></tr><tr><td data-label=﻿Company>TREVES TSC MOROCCO</td><td data-label=Country>France</td><td data-label=Activity>Lamination, cutting, and production of textile products, manufacturing of seats and components for the automotive industry</td></tr><tr><td data-label=﻿Company>TBC MOROCCO </td><td data-label=Country>Morocco</td><td data-label=Activity>Manufacturing of clothing for men and women</td></tr><tr><td data-label=﻿Company>TEXYARN STARLITE</td><td data-label=Country>India</td><td data-label=Activity>Thread manufacturing</td></tr>            </tbody>
+          </table>
+          <div class="col-lg-12 text-center paginav">
+            <ul class="page-numbers client-list-pager">
+
+
+              <li><a class="page-numbers" href="https://www.tangermedzones.com/en/client_list/textile-2/?pg=1">1</a></li><li><span aria-current="page" class="page-numbers current" >2</span></li><li><a class="page-numbers" href="https://www.tangermedzones.com/en/client_list/textile-2/?pg=3">3</a></li>             </ul>
+          </div>
+
+
+        </div>
+
+      </section>
+
+
+    
+
+    
+
+      <section class="invest-in-tanger pt-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="title-page">
+                <h2>Other sectors</h2>
+              </div>
+            </div>
+          </div>
+          <div class="tanger-md">
+            <div class="tanger-md-box">
+                              <div class="col-tanger-md">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src-img="https://www.tangermedzones.com/wp-content/uploads/2022/04/industry.jpg" data-src-webp="https://www.tangermedzones.com/wp-content/uploads/2022/04/industry.jpg.webp" data-eio="j" class="ewww_webp"><noscript><img src=" https://www.tangermedzones.com/wp-content/uploads/2022/04/industry.jpg"></noscript>
+                  <a href="https://www.tangermedzones.com/en/client_list/other-industries/">
+                    <div class="subtitle-md-box">
+                      <span class="line-md-title">Other industries </span>
+                    </div>
+                  </a>
+                </div>
+                              <div class="col-tanger-md">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src-img="https://www.tangermedzones.com/wp-content/uploads/2022/04/services2.png" data-src-webp="https://www.tangermedzones.com/wp-content/uploads/2022/04/services2.png.webp" data-eio="j" class="ewww_webp"><noscript><img src=" https://www.tangermedzones.com/wp-content/uploads/2022/04/services2.png"></noscript>
+                  <a href="https://www.tangermedzones.com/en/client_list/other-services/">
+                    <div class="subtitle-md-box">
+                      <span class="line-md-title">Other services </span>
+                    </div>
+                  </a>
+                </div>
+                              <div class="col-tanger-md">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src-img="https://www.tangermedzones.com/wp-content/uploads/2022/04/services-1.png" data-src-webp="https://www.tangermedzones.com/wp-content/uploads/2022/04/services-1.png.webp" data-eio="j" class="ewww_webp"><noscript><img src=" https://www.tangermedzones.com/wp-content/uploads/2022/04/services-1.png"></noscript>
+                  <a href="https://www.tangermedzones.com/en/client_list/services-related-to-the-industry/">
+                    <div class="subtitle-md-box">
+                      <span class="line-md-title">Services related to the industry </span>
+                    </div>
+                  </a>
+                </div>
+                          </div>
+          </div>
+        </div>
+      </section>
+
+      </div>
+</main>
+<footer>
+    <div class="newsletter-all">
+        <div class="container newsletter">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                    <h3>
+                        Follow the latest news <br>
+                        about Tanger Med Zones                    </h3>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                    
+<div class="wpcf7 no-js" id="wpcf7-f412-o1" lang="en-US" dir="ltr" data-wpcf7-id="412">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/en/client_list/textile-2/?pg=2#wpcf7-f412-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="412" /><input type="hidden" name="_wpcf7_version" value="6.2.5" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f412-o1" /><input type="hidden" name="_wpcf7_container_post" value="0" /><input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+</fieldset>
+<div class="search">
+	<p><span class="wpcf7-form-control-wrap" data-name="email-305"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email searchTerm" aria-required="true" aria-invalid="false" placeholder="email" value="" type="email" name="email-305" /></span><div class="cf7-cf-turnstile" style="margin-top: 0px; margin-bottom: -15px;"> <div id="cf-turnstile-cf7-2987428319" class="cf-turnstile" data-sitekey="0x4AAAAAAB1TBK2RnPNhcnbe" data-theme="light" data-language="auto" data-size="normal" data-retry="auto" data-retry-interval="1000" data-refresh-expired="auto" data-refresh-timeout="auto" data-action="contact-form-7" data-callback="turnstileCF7Callback" data-appearance="always"></div> <style>.wpcf7-submit { pointer-events: none; opacity: 0.5; }</style> <br class="cf-turnstile-br cf-turnstile-br-cf7-2987428319"> </div><br/><input class="wpcf7-form-control wpcf7-submit has-spinner searchButton" type="submit" value="Subscribe" />
+	</p>
+</div><input type='hidden' class='wpcf7-pum' value='{"closepopup":false,"closedelay":0,"openpopup":false,"openpopup_id":0}' /><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="container d-flex">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                    <div class="logo-footer">
+                        <img src="https://www.tangermedzones.com/wp-content/themes/tmz/image/tmz-logo-white.webp" alt="tanger tmz" width="169" height="50">
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                    <div class="social-right">
+                        <ul>
+                            <li><a target="_blank" href="https://www.facebook.com/TangerMed.officiel?_rdc=1&#038;_rdr" title="Page Facebook officielle de TangerMedZone"><i class="fa fa-facebook-f"></i></a>
+                            </li>
+                            <li><a target="_blank" href="https://www.instagram.com/tangermed_officiel/" title="Page Instagram officielle de TangerMedZone"><i class="fa fa-instagram"></i></a>
+                            </li>
+                            <li><a target="_blank" href="https://www.youtube.com/channel/UCbjcdmOcKC6bbLjW2HdEGiw/featured" title="Page Youtube officielle de TangerMedZone"><i class="fa fa-youtube-play"></i></a>
+                            </li>
+                            <li><a target="_blank" href="https://twitter.com/TM_Officiel" title="Page Twitter officielle de TangerMedZone"><svg id="twitter-x" data-name="Twitter Id" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 563.04 576.15">
+                                        <defs></defs>
+                                        <path class="twitter-x" d="M522.6,517.38,333.94,243.3l-21.33-31-135-196.06L166.48,0H.65L41.09,58.77,220.52,319.48l21.33,31L386,559.92l11.18,16.23H563ZM416.92,538.64,267.14,321l-21.33-31L72,37.51h74.77L287.33,241.73l21.33,31,183,265.93Z" />
+                                        <polygon class="twitter-x" points="245.81 290.04 267.14 321.02 241.85 350.45 47.84 576.15 0 576.15 220.52 319.48 245.81 290.04" />
+                                        <polygon class="twitter-x" points="543.08 0 333.94 243.3 308.66 272.71 287.33 241.74 312.61 212.31 454.28 47.42 495.23 0 543.08 0" />
+                                    </svg></a>
+                            </li>
+                            <li><a target="_blank" href="https://www.linkedin.com/company/tanger-med" title="Page Linkedin officielle de TangerMedZone"><i class="fa fa-linkedin"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-md-12">
+                    <hr class="line-footer" style="width: 100%;">
+                </div>
+                <div class="col-lg-12" id="footer-content">
+                    <div class="row footer-center">
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+                            <p>Tanger Med Zones is the developper, Operator, and Manager of the Tanger Med Industrial Platform, an area of 3 000 Ha tailored to accomodate high-added value industries industries from different sectors, across global value chains.</p>
+<p>Tanger Med Zones currently serves 1500 companies, creating more than 145 000 employment opportunities.</p>
+                        </div>
+                        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 d-none d-md-block">
+                            <div class="pup-video">
+                                <div class="popup-btn-img">
+                                    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" data-src-img="https://www.tangermedzones.com/wp-content/uploads/2023/12/TFZ-scaled-e1704193381714.jpg" data-src-webp="https://www.tangermedzones.com/wp-content/uploads/2023/12/TFZ-scaled-e1704193381714.jpg.webp" data-eio="j" class="ewww_webp"><noscript><img src="https://www.tangermedzones.com/wp-content/uploads/2023/12/TFZ-scaled-e1704193381714.jpg" alt=""></noscript>
+                                    <div class="gc_filter_cont_overlay zoom_popup">
+                                        <div class="gc_filter_text"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAAA/AQMAAABzWLIvAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAA1JREFUGBljGAUjEgAAAfgAAXlOBYMAAAAASUVORK5CYII=" alt="tmz tangermed" data-src="https://www.tangermedzones.com/wp-content/themes/tmz/image/feather-play.png" decoding="async" class="lazyload ewww_webp_lazy_load" data-eio-rwidth="49" data-eio-rheight="63" data-src-webp="https://www.tangermedzones.com/wp-content/themes/tmz/image/feather-play.png.webp"><noscript><img src="https://www.tangermedzones.com/wp-content/themes/tmz/image/feather-play.png" alt="tmz tangermed" data-eio="l"></noscript>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="video-popup">
+                                    <div class="popup-bg"></div>
+                                    <div class="popup-content">
+                                        <div class="video">
+                                            <iframe class="video_iframe" data-src="https://www.youtube.com/embed/8dDbvkb0oRE?feature=oembed&controls=0&rel=0&ap=%2526fmt%3D22&vq=hd720&autoplay=0&loop=1&mute=1&playlist=8dDbvkb0oRE" src="" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-12 col-md-12 col-sm-6 col-xs-12 contact-footer">
+                            <h4>
+                                Contact us :                            </h4>
+                            <ul class="info-contact-list">
+                                <li>
+                                    <p><span class="contact-title-footer">
+                                            Address :                                        </span><span class="contact-title-other">
+                                            Tanger Med Zones, Route de Rabat – Tangier - Morocco.                                        </span></p>
+                                    <p><span class="contact-title-footer">
+                                            Phone :                                        </span></span><span class="contact-title-other">
+                                            212 (0) 5 39 34 92 98                                        </span></p>
+                                    <p><span class="contact-title-footer">
+                                            E-mail :                                        </span></span><span class="contact-title-other">
+                                            contacts@tangermedzones.com                                        </span></p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 copyright-footer">
+                    <ul id="menu-footer-first-menu-en" class="menu" itemscope itemtype="http://www.schema.org/SiteNavigationElement"><li id="menu-item-32558" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32558"><a href="https://www.tangermedzones.com/en/terms-of-use/">Terms of use</a></li>
+<li id="menu-item-141" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-141"><a href="http://tangermedzones.com/en/faq/">FAQ</a></li>
+</ul>                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 copyright-footer">
+                    <p>
+                        ©
+                        2026 Tanger Med Group. All Rights Reserved.                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="button-sticky" aria-label="button-sticky"><i class="fa fa-plus"></i></button>
+    <div class="col-lg-12 pied-footer">
+                            <ul id="menu-footer-second-menu-en" class="menu" itemscope="" itemtype="http://www.schema.org/SiteNavigationElement"><li id="menu-item-143" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-143"><a href="https://www.tangermedzones.com/wp-content/uploads/2022/01/Memo-investissement-2020.pdf">Investor Guide</a></li>
+<li id="menu-item-32530" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32530"><a href="https://www.tangermedzones.com/en/set-up-your-business/">Set up your business</a></li>
+<li id="menu-item-32432" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32432"><a target="_blank" rel="noopener" href="https://www.tangermed.ma/en/visiting-tanger-med/">Visit Tanger Med</a></li>
+<li id="menu-item-32531" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-32531"><a href="https://www.tangermedzones.com/en/contact/">Contact</a></li>
+</ul>            </div>
+</footer>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/tmz/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="eio-lazy-load-js-before">
+const eio_lazy_vars = {"bg_min_dpr":1.1,"exactdn_domain":"","safe_paths":["\/wp-content\/plugins","\/wp-content\/themes","\/wp-includes\/"],"safe_domains":["www.tangermedzones.com","tangermedzones.com"],"skip_autoscale":0,"threshold":0,"use_dpr":1};Object.freeze(eio_lazy_vars);
+//# sourceURL=eio-lazy-load-js-before
+</script>
+<script async data-wp-strategy="async" id="eio-lazy-load-js" src="https://www.tangermedzones.com/wp-content/plugins/ewww-image-optimizer/includes/lazysizes.min.js?ver=892"></script>
+<script id="addtoany-jquery-js" defer src="https://www.tangermedzones.com/wp-content/plugins/add-to-any/addtoany.min.js?ver=1.1"></script>
+<script id="wp-hooks-js" src="https://www.tangermedzones.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
+<script id="wp-i18n-js" src="https://www.tangermedzones.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://www.tangermedzones.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.5"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/www.tangermedzones.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://www.tangermedzones.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.2.5"></script>
+<script id="wpascript-js" src="https://www.tangermedzones.com/wp-content/plugins/honeypot/includes/js/wpa.js?ver=2.4.02"></script>
+<script id="wpascript-js-after">
+wpa_field_info = JSON.parse(atob("eyJ3cGFfZmllbGRfbmFtZSI6InVpd3Jzbjc1NSIsIndwYV9maWVsZF92YWx1ZSI6NDkyMDk1LCJ3cGFfYWRkX3Rlc3QiOiJubyJ9"));
+//# sourceURL=wpascript-js-after
+</script>
+<script id="pll_cookie_script-js-after">
+(function() {
+				var expirationDate = new Date();
+				expirationDate.setTime( expirationDate.getTime() + 31536000 * 1000 );
+				document.cookie = "pll_language=en; expires=" + expirationDate.toUTCString() + "; path=/; secure; SameSite=Lax";
+			}());
+
+//# sourceURL=pll_cookie_script-js-after
+</script>
+<script id="pmfcf-script-popupscript-js" src="https://www.tangermedzones.com/wp-content/plugins/popup-message-contact-form-7/js/popupscript.js?ver=7.1.5"></script>
+<script id="pmfcf-script-sweetalert2-js" src="https://www.tangermedzones.com/wp-content/plugins/popup-message-contact-form-7/js/sweetalert2.all.min.js?ver=7.1.5"></script>
+<script id="tmz-jquery-magnific-popup-js" src="https://www.tangermedzones.com/wp-content/themes/tmz/js/jquery-magnific-popup.js?ver=1774885664"></script>
+<script id="tmz-modernizr-js" src="https://www.tangermedzones.com/wp-content/themes/tmz/js/bootstrap.bundle.min.js?ver=1774885664"></script>
+<script id="tmz-owl.carousel-js" src="https://www.tangermedzones.com/wp-content/themes/tmz/js/owl.carousel.min.js?ver=1774885664"></script>
+<script id="tmz-main-js" src="https://www.tangermedzones.com/wp-content/themes/tmz/js/main.js?ver=1794237558"></script>
+<script id="start-your-business-behavior-js" src="https://www.tangermedzones.com/wp-content/themes/tmz/js/start-your-business-behavior.js?ver=1774885664"></script>
+<script id="tmz-sticky-js-js" src="https://www.tangermedzones.com/wp-content/themes/tmz/js/sticky.min.js?ver=1774885664"></script>
+<script id="pll-language-switcher-js" src="https://www.tangermedzones.com/wp-content/plugins/polylang/js/build/language-switcher.min.js?ver=1796335649"></script>
+<script data-cfasync="false" id="cfturnstile-js-before">
+(function(w,d){var q=w.cfturnstileQueue=w.cfturnstileQueue||[];if(w.cfturnstileRender)return;var ready=false,hooked=false,ticks=0,timer=null;var cbs=["callback","error-callback","expired-callback","timeout-callback","unsupported-callback","before-interactive-callback","after-interactive-callback"];function opts(e){var p={};for(var i=0;i<cbs.length;i++){(function(n){var v=e.getAttribute("data-"+n);if(!v)return;p[n]=function(){var f=w[v];if(typeof f==="function")return f.apply(w,arguments);};})(cbs[i]);}return p;}w.cfturnstileOpts=function(e){if(typeof e==="string")e=d.querySelector(e);return e&&e.getAttribute?opts(e):{};};function one(id){var n="cf-turnstile"+id,e=d.getElementById(n);if(e&&e.cfturnstileQueued){e=null;var l=d.querySelectorAll(".cf-turnstile");for(var i=0;i<l.length;i++){if(l[i].id===n&&!l[i].cfturnstileQueued){e=l[i];break;}}}if(!e)return false;if(!e.firstElementChild){try{w.turnstile.render(e,opts(e));}catch(_){return false;}}e.cfturnstileQueued=1;return true;}function drain(){if(!ready)return;for(var i=q.length-1;i>=0;i--){if(one(q[i]))q.splice(i,1);}if(q.length&&!hooked&&d.readyState==="loading"){hooked=true;d.addEventListener("DOMContentLoaded",function(){hooked=false;drain();});}}function watch(){timer=null;if(!q.length)return;if(!ready&&w.turnstile&&typeof w.turnstile.render==="function")ready=true;drain();if(q.length&&++ticks<170)timer=setTimeout(watch,ticks<20?100:2000);}w.cfturnstileRender=function(){drain();if(q.length&&!timer)timer=setTimeout(watch,100);};w.cfturnstileOnload=function(){ready=true;w.cfturnstileRender();};w.cfturnstileRender();})(window,document);
+(function(w,d){if(w.cfturnstileRefresh)return;w.cfturnstileRefresh=1;var F="input[name=cf-turnstile-response]",S="form.checkout, form.woocommerce-checkout, form.wc-block-checkout__form",u=false;function go(){u=true;}w.addEventListener("pagehide",go);w.addEventListener("beforeunload",go);d.addEventListener("submit",function(e){var f=e.target,s=[];if(!f||!f.querySelectorAll)return;try{if(S&&f.matches&&f.matches(S))return;}catch(_){}f.querySelectorAll(".cf-turnstile").forEach(function(el){var i=el.querySelector(F);if(i&&i.value)s.push([el,i.value]);});if(!s.length)return;setTimeout(function(){if(u||!w.turnstile||d.querySelector("#wfls-prompt-overlay,#wfls-token,#fls_2fa_form,.fls_2fs"))return;s.forEach(function(x){var i=x[0].querySelector(F);if(i&&i.value===x[1]){try{w.turnstile.reset(x[0]);}catch(_){}}});},2000);},true);})(window,document);
+//# sourceURL=cfturnstile-js-before
+</script>
+<script data-wp-strategy="defer" id="cfturnstile-js" src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&#038;onload=cfturnstileOnload"></script>
+<script data-cfasync="false" id="cfturnstile-js-after">
+function turnstileCF7Callback() {
+    document.querySelectorAll('.wpcf7-submit').forEach(function(el) {
+        el.style.pointerEvents = 'auto';
+        el.style.opacity = '1';
+    });
+	}
+//# sourceURL=cfturnstile-js-after
+</script>
+<script data-wp-strategy="defer" defer id="cfturnstile-js-js" src="https://www.tangermedzones.com/wp-content/plugins/simple-cloudflare-turnstile/js/disable-submit.js?ver=5.3"></script>
+<script data-cfasync="false" id="cfturnstile-render-js-after">
+(window.cfturnstileQueue=window.cfturnstileQueue||[]).push("-cf7-2987428319");if(window.cfturnstileRender)window.cfturnstileRender();
+//# sourceURL=cfturnstile-render-js-after
+</script>
+</body>
+
+</html>

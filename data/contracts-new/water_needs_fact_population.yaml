@@ -1,0 +1,34 @@
+dataset: water_needs_fact_population
+status: draft
+layer: gold
+file: fact_population.parquet
+path: data/lakehouse/gold/water_needs/fact_population.parquet
+grain: One territory, year and variant.
+key:
+- geo_id
+- year
+- variant
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/water_needs/build_water_needs.py
+  method_version: water_needs_v0.1.0
+  run_manifest: data/lakehouse/gold/water_needs/manifest.json
+columns:
+  geo_id:
+    type: string
+    description: Territory
+  year:
+    type: int64
+    description: Calendar year
+  variant:
+    type: string
+    description: 'trend: census pace; hcp_growth: 2024 census with the growth projected by HCP; hcp_published: HCP projection as published'
+  population:
+    type: double
+    description: Mid-year population, interpolated between or extended from the censuses
+  method_version:
+    type: string
+    description: Method
+  run_id:
+    type: string
+    description: Build time, UTC

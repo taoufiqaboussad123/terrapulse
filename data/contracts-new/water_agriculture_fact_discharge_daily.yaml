@@ -1,0 +1,56 @@
+dataset: water_agriculture_fact_discharge_daily
+status: draft
+layer: gold
+file: fact_discharge_daily.parquet
+path: data/lakehouse/gold/water_agriculture/fact_discharge_daily.parquet
+grain: One GloFAS point and day.
+key:
+- geo_id
+- date
+- model_version
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: Simulation, not a gauge measurement
+columns:
+  date:
+    type: date32[day]
+    description: UTC day
+  geo_id:
+    type: string
+    description: Territory, key to dim_territory
+  discharge_m3s:
+    type: double
+    description: Simulated daily flow. Never add points of the same river
+  discharge_7d_mean_m3s:
+    type: double
+    description: Mean of the last 7 days, complete windows
+  seasonal_percentile:
+    type: double
+    description: Percentile among the days within 15 days of the same date; seven reference years only
+  match_status:
+    type: string
+    description: plausible when the mean flow is 0.5 to 2 times the HydroRIVERS reference, doubtful, or no_data
+  source_id:
+    type: string
+    description: Source, key to fact_source_health
+  model_version:
+    type: string
+    description: GloFAS run
+  observation_type:
+    type: string
+    description: official, official_candidate, satellite_estimate, reanalysis, simulation or derived
+  percentile_baseline:
+    type: string
+    description: Reference years
+  source_release_id:
+    type: string
+    description: sha256 over the list of input file hashes of the source
+  method_version:
+    type: string
+    description: Version of the calculation
+  run_id:
+    type: string
+    description: Build time, UTC

@@ -1,0 +1,42 @@
+[
+  {
+    "sheet": "Trafic aérien par aéroport",
+    "rows": 34,
+    "columns": 19,
+    "non_empty_cells": 405,
+    "file": "sheet_001.csv",
+    "source_document": "Dossier+communication+Octobre+2026.xlsx",
+    "sha256": "35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d",
+    "quality_status": "pending_review"
+  },
+  {
+    "sheet": "Ventilation nat-inter",
+    "rows": 32,
+    "columns": 17,
+    "non_empty_cells": 375,
+    "file": "sheet_002.csv",
+    "source_document": "Dossier+communication+Octobre+2026.xlsx",
+    "sha256": "35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d",
+    "quality_status": "pending_review"
+  },
+  {
+    "sheet": "Ventilation par région",
+    "rows": 95,
+    "columns": 7,
+    "non_empty_cells": 394,
+    "file": "sheet_003.csv",
+    "source_document": "Dossier+communication+Octobre+2026.xlsx",
+    "sha256": "35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d",
+    "quality_status": "pending_review"
+  },
+  {
+    "sheet": "Top 5 des routes",
+    "rows": 63,
+    "columns": 3,
+    "non_empty_cells": 132,
+    "file": "sheet_004.csv",
+    "source_document": "Dossier+communication+Octobre+2026.xlsx",
+    "sha256": "35d7b2fe50f3e47268584ae07ca09de97486cdee8d712432a296553dca9a658d",
+    "quality_status": "pending_review"
+  }
+]

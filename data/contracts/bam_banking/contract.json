@@ -1,0 +1,371 @@
+{
+  "dataset_id": "bam_banking",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "Bank Al-Maghrib",
+  "grain": "One candidate aggregate banking measure per BAM banking perimeter, month-end reference date, metric, category and unit.",
+  "geography": "BAM banking areas and localities are distinct perimeter types and can overlap. A code identifies a perimeter within its type. Province joins and aggregation across perimeters require a documented mapping and overlap check.",
+  "unique_key": [
+    "geo_type",
+    "geo_code",
+    "indicator",
+    "category",
+    "period",
+    "unit"
+  ],
+  "columns": {
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Publisher, Bank Al-Maghrib."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Banking measure from the indicator unit registry."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source perimeter, banking_area or banking_locality."
+    },
+    "geo_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Native banking code within the perimeter type. Preserve leading zeros."
+    },
+    "geography": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Banking geography label from the extraction."
+    },
+    "period": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Month-end reference date in ISO YYYY-MM-DD format."
+    },
+    "category": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Snapshot category, all for the banking series."
+    },
+    "value": {
+      "type": "double",
+      "nullable": true,
+      "description": "Published banking snapshot measure in the registered unit."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized metric unit."
+    },
+    "published_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Exact source release date in ISO 8601 format when verified."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Origin classification for an official observation pending review."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Extraction and review status."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the representative BAM document."
+    },
+    "source_url": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "URL of the representative BAM document."
+    },
+    "source_title": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Document title from the archive."
+    },
+    "source_page": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Page locator recorded by the extraction."
+    },
+    "source_line": {
+      "type": "double",
+      "nullable": false,
+      "description": "Line locator recorded by the extraction."
+    },
+    "source_dataset": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Identifier of the source extraction dataset."
+    },
+    "source_record_index": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Record index in the source extraction dataset."
+    },
+    "observation_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Deterministic identifier used to join the snapshot to its provenance."
+    },
+    "source_record_count": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Count of extraction records in the Initiative 02 provenance table. Null for Initiative 03 rows, which use the separate recovery provenance."
+    },
+    "raw_line": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "OCR line retained from the bulletin."
+    },
+    "period_end": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Inclusive end of the observation window."
+    },
+    "aggregation": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Reporting window or aggregation as recorded by the source."
+    },
+    "header_source_page": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Page used to determine the banking table header and reference period."
+    }
+  },
+  "indicator_units": {
+    "bank_branches": "count",
+    "bank_deposits": "thousand_DH",
+    "bank_credits": "thousand_DH",
+    "national_deposit_share": "%",
+    "national_credit_share": "%"
+  },
+  "missing_values": {
+    "value": "Preserve blank and suppressed measurements as null when retained by extraction.",
+    "absent_rows": "Leave unpublished and unextracted combinations absent. Preserve gaps and never fill with zero.",
+    "metadata": "Leave publication dates null until verified against the original releases."
+  },
+  "versioning": {
+    "contract_version": "Version of this schema and its semantics.",
+    "source_release_id": "Proposed identifier for a distinct BAM release. Reconcile document and revision identities before making it a required field.",
+    "snapshot_id": "Identifier for a packaged Parquet delivery. Record it alongside the contract version in future delivery manifests.",
+    "release_selection": "Retain conflicting source records for review. Verify publication timing and comparability before selecting a revision or constructing an as-of series."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-and-03-2026-11-26",
+    "path": "data/lakehouse/silver/bam_ancfcc/finance/finance_consolidated_candidates.parquet",
+    "row_filter": {
+      "column": "geo_type",
+      "values": [
+        "banking_area",
+        "banking_locality"
+      ]
+    },
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_manifest": "data-acquisition/research/shared/initiative02/reports/historical_document_manifest.json",
+    "coverage_audit": "data-acquisition/research/shared/initiative02/reports/economic_temporal_coverage.csv",
+    "observation_provenance": "data/lakehouse/silver/bam_ancfcc/finance/finance_observation_provenance.parquet",
+    "physical_type_exceptions": {
+      "published_at": "null"
+    },
+    "complement_provenance": {
+      "path": "data/lakehouse/silver/bam_ancfcc/finance/bam_count_recovery_provenance.parquet",
+      "rows": 146,
+      "sha256": "bc32b3d9a713331f7e74c9690ca9c6b978f4fa722caeeb43f6a94da1d41eb87e",
+      "reconciliation": "Recovery evidence predates the geography mapping. Reconcile source hash, page, line and native locality label before assigning a code.",
+      "research_path": "data-acquisition/research/shared/initiative03/staging/bam/bam_count_recovery_provenance.parquet"
+    },
+    "source_snapshots": [
+      "initiative02-2026-11-26",
+      "initiative03-2026-11-26"
+    ],
+    "complement_rows": 80,
+    "rows": 8766,
+    "sha256": "78eaf3046727d21e67e1907b404e1bf05dfeb4cac79c01cfcb0a6afd279bf894"
+  },
+  "validation": [
+    "Require unique non-null keys and registered indicator-unit pairs for the banking rows. The combined snapshot may carry extra extraction columns.",
+    "Require month-end dates, category all and publisher Bank Al-Maghrib.",
+    "Require non-negative deposits and credits, non-negative integer guichet counts and national shares between 0 and 100 percent when present.",
+    "Before approval, verify one area and one locality against their source tables, including dates, units and codes. Measure missing months per perimeter and indicator.",
+    "Reconcile Initiative 02 counts by observation_id and Initiative 03 records through the recovery provenance documented in the snapshot."
+  ],
+  "candidate_complement": {
+    "reference_snapshot": {
+      "path": "data-acquisition/research/shared/initiative03/staging/bam/bam_complement_candidates.parquet",
+      "rows": 80,
+      "sha256": "1e97dfcfc3b78e965c9abf553fc53b87698bb66b6cb849d836ed30e5dfbf370e",
+      "snapshot_id": "initiative03-2026-11-26",
+      "status": "research_candidate",
+      "observation_provenance": {
+        "path": "data-acquisition/research/shared/initiative03/staging/bam/bam_count_recovery_provenance.parquet",
+        "rows": 146,
+        "sha256": "bc32b3d9a713331f7e74c9690ca9c6b978f4fa722caeeb43f6a94da1d41eb87e",
+        "reconciliation": "Recovery evidence predates the geography mapping. Reconcile source hash, page, line and native locality label before assigning a code."
+      }
+    },
+    "business_key": [
+      "geo_type",
+      "geo_code",
+      "indicator",
+      "period",
+      "unit"
+    ],
+    "columns": {
+      "publisher": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Publisher of the source measure."
+      },
+      "geo_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source reporting geography type."
+      },
+      "indicator": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Metric code from the indicator unit registry."
+      },
+      "period": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized reference period."
+      },
+      "period_end": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Inclusive end of the observation window."
+      },
+      "aggregation": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Reporting window or aggregation as recorded by the source."
+      },
+      "value": {
+        "type": "int64",
+        "nullable": true,
+        "description": "Value in the registered unit."
+      },
+      "unit": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized unit from the indicator unit registry."
+      },
+      "source_url": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "URL of the original source document when available."
+      },
+      "source_title": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Document title from the archive."
+      },
+      "sha256": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "SHA-256 of the source document."
+      },
+      "source_page": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Page locator in the primary source document."
+      },
+      "source_line": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Line locator when retained by the extraction."
+      },
+      "header_source_page": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Page used to determine the banking table header and reference period."
+      },
+      "raw_line": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "OCR line retained from the bulletin."
+      },
+      "observation_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Classification of the value as reported, extracted or derived."
+      },
+      "quality_status": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Review or quality status retained by the delivery."
+      },
+      "geography": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Readable reporting geography as retained by the extraction."
+      },
+      "geo_code": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source-scoped identifier for the reporting geography."
+      },
+      "published_at": {
+        "type": "null",
+        "nullable": true,
+        "description": "Exact publication date when verified."
+      },
+      "category": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Snapshot category, all for the banking series."
+      }
+    },
+    "indicator_units": {
+      "bank_branches": "count"
+    },
+    "value_null_count": 0,
+    "validation": [
+      "Preserve native codes; compare to consolidated finance ignoring category then inherit unique native category; Gueznaia excluded.",
+      "Compare using locality, indicator, unit and normalized calendar month. Preserve native codes as strings and only add a category when uniquely mapped.",
+      "Confirm overlapping keys against the actual Silver snapshot before consolidation. Reconcile candidate schema differences with the existing output contract."
+    ],
+    "examples": [
+      {
+        "kind": "reference_snapshot_row",
+        "row": {
+          "publisher": "Bank Al-Maghrib",
+          "geo_type": "banking_locality",
+          "indicator": "bank_branches",
+          "period": "2026-06-30",
+          "period_end": "2026-06-30",
+          "aggregation": "end_of_period",
+          "value": 2,
+          "unit": "count",
+          "source_url": "https://www.bkam.ma/content/download/851995/9193202/Répartition par localités, des guichets, des dépôts et des crédits 06 2026.pdf",
+          "source_title": "Répartition par localités, des guichets, des dépôts et des crédits 06-2026",
+          "sha256": "f2e5dcbc6dfaf70da05c3eb3206f728c655250e0b83f48e64d5e8a881d696621",
+          "source_page": 6,
+          "source_line": 33,
+          "header_source_page": 6,
+          "raw_line": "BAB BERRED                                                                           2",
+          "observation_type": "official_candidate",
+          "quality_status": "pending_semantic_review",
+          "geography": "BAB BERRED",
+          "geo_code": "151",
+          "published_at": null,
+          "category": "all"
+        }
+      }
+    ],
+    "silver_integration": {
+      "path": "data/lakehouse/silver/bam_ancfcc/finance/finance_consolidated_candidates.parquet",
+      "rows_added": 80
+    }
+  }
+}

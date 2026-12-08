@@ -1,0 +1,40 @@
+{
+  "dataset_id": "tta_industry",
+  "contract_version": "0.1.0",
+  "status": "research",
+  "geometry": {
+    "format": "RFC 7946 GeoJSON",
+    "crs": "WGS84 (EPSG:4326), serialized longitude then latitude",
+    "communes": "Polygon or MultiPolygon",
+    "sites": "Point or null",
+    "precision": "Site quality and verification_method distinguish published or derived approximate points from null geometry"
+  },
+  "communes": {
+    "file": "tta_communes_cee.geojson",
+    "key": "official_code",
+    "grain": "One commune in the pinned TTA boundary release",
+    "establishment_count": "HCP CEE 2023/2024 total georeferenced establishments across published statutory categories",
+    "industrial_establishment_count": "HCP CEE 2023/2024 count in the Industrie sector among for-profit establishments outside agriculture",
+    "for_profit_permanent_jobs": "HCP CEE count of permanent jobs at for-profit establishments",
+    "rgph_2024_population": "HCP legal population in persons",
+    "rgph_2024_households": "HCP census count of households",
+    "textile_establishment_count": "Textile-specific official establishment count, null where unavailable",
+    "textile_subsector": "Textile classification, null where HCP has no commune-level breakdown"
+  },
+  "sites": {
+    "file": "tta_industrial_sites.geojson",
+    "key": "site_id",
+    "grain": "One source-supported industrial site, estate or tenant listing after reviewed duplicate removal",
+    "is_textile_apparel": "True for a documented textile, apparel, leather or footwear activity or estate vocation. False for documented other activity. Null for insufficient evidence.",
+    "sector_code": "Source-reported classification code when available",
+    "sector_label": "Normalized activity label",
+    "area_ha": "Reported total estate area in hectares",
+    "employees": "Source-reported persons employed",
+    "establishment_count": "Source-reported establishments at the site",
+    "port_distance_km": "Publisher-reported distance in km where the port and distance are given",
+    "retrieved_date": "Archive or extract date in ISO calendar format",
+    "data_quality": ["approximate", "community_mapped", "unverified_location"],
+    "verification_method": ["approximate_zone_center", "publisher_plus_code_center", "osm_node", "osm_polygon_centroid", "osm_polygon_point_on_surface", "unverified"]
+  },
+  "null_semantics": "Unknown, unavailable or not applicable in the source. Suppressed or unknown counts are not interpreted as zero."
+}

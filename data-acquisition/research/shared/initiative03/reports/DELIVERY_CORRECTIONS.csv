@@ -1,0 +1,5 @@
+﻿dataset,key,old_value,new_value,action,source_sha256,source_page,reason
+ompic_ytd,2023-12,12715.0,,quarantine_wrong_reference_period,18642778f0666359b3fa044d3ca4f71d473d921dc743b8c058e5c2e626c69d98,3,"RCC section ends 30/11/2023, already available in initiative02"
+ompic_ytd,2023-10,,11447.0,recover_correct_period,16263b5df8d9ad83ec632cea781d37880a8a00099a31d1b5aba6f37c1ef1c62f,3,"November bulletin RCC section ends 31/10/2023; PM 6292, PP 5155"
+ompic_monthly,2023-11,,1268.0,derive_consecutive_ytd,18642778f0666359b3fa044d3ca4f71d473d921dc743b8c058e5c2e626c69d98,3,"12715 - 11447; PM 717, PP 551; no December estimate"
+dam,DAR_KHROUFA/2026-11-18,569.39,369.39,visual_ocr_correction,cbb38b82d2d2bd4bddca7fa7ee5ed92e9f3333595954b8eae0fa0250a98d3386,5,"Visually checked Loukkos graphic, stock column reads 369.39 Mm3; raw OCR preserved"

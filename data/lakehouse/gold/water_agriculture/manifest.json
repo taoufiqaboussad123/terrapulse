@@ -1,0 +1,563 @@
+{
+ "method_version": "water_agriculture_v0.1.0",
+ "run_id": "20261202T204334Z",
+ "status": "research_candidate",
+ "geography_vintage": "tta-local-v1-bff6f82cc0895ee1",
+ "basin_vintage": "hydrobasins_v1c_lev08",
+ "rules": {
+  "min_coverage": 0.5,
+  "good_coverage": 0.9,
+  "wet_day_mm": 1.0,
+  "min_normal_mm": 5.0,
+  "rain_baseline": "1991-2020",
+  "temperature_soil_ndvi_baseline": "2001-2020",
+  "campaign": "September to August",
+  "time_zone": "UTC",
+  "periods": "start inclusive, end exclusive",
+  "cropland_mask": "share of ESA WorldCover 2021 class 40 in each 100 m cell",
+  "stale_after_days": 62
+ },
+ "not_built": [
+  "fact_event",
+  "fact_prediction",
+  "fact_scenario"
+ ],
+ "withheld": [
+  "WaPOR L2-RSM-D (unit)",
+  "WaPOR QUAL layers",
+  "ERA5-Land ssrd and sde",
+  "ERA5-Land hydrological (1981-1984 and 2025 only)"
+ ],
+ "sources": [
+  {
+   "source_id": "chirps_v3_rnl",
+   "source_release_id": "d4af51a3fae049ed324c61d4316a2d15e864b74ede50cce1eae7e142c87b17ae",
+   "files": 16739,
+   "bytes": 72894057,
+   "first_folder": "bronze/water_agriculture/water_agriculture/hydroclimate/chirps_v3/rnl/1981"
+  },
+  {
+   "source_id": "imerg_v07",
+   "source_release_id": "a4ff899c1d86d2fcccecea091d54a4e08dbd14e3b26e420830b697d208948a11",
+   "files": 219,
+   "bytes": 263126809,
+   "first_folder": "bronze/water_agriculture/water_agriculture/hydroclimate/imerg_v07/TERRAPULSE_IMERG"
+  },
+  {
+   "source_id": "era5_land_arco",
+   "source_release_id": "034fee3676e2a4f3970caa6d7323a44470e6f1119c8379d2a28a35f14a35b5bd",
+   "files": 36,
+   "bytes": 1364135926,
+   "first_folder": "bronze/water_agriculture/water_agriculture/hydroclimate/era5_land/arco/pressure_precipitation"
+  },
+  {
+   "source_id": "wapor_v3",
+   "source_release_id": "51d4e8acd04d128c564a7c15577a8f30b241fdc8fb80e3bfd6221988d540b07c",
+   "files": 2492,
+   "bytes": 2967960558,
+   "first_folder": "bronze/water_agriculture/water_agriculture/wapor/history/L1-PCP-D/2018"
+  },
+  {
+   "source_id": "glofas_v4_open_meteo",
+   "source_release_id": "df8c49e7322da3d4cac17137a65bbeb9093eb0970cf8d052c957e7d4df60f365",
+   "files": 1,
+   "bytes": 11020280,
+   "first_folder": "bronze/water_agriculture/water_agriculture/hydroclimate/glofas/open_meteo"
+  },
+  {
+   "source_id": "hydrosheds_v1",
+   "source_release_id": "53d12dbbc2d4d8f44c42a4e700759bd35dd47f7f9703a3208759c3920bb7c066",
+   "files": 2,
+   "bytes": 657170342,
+   "first_folder": "bronze/water_agriculture/water_agriculture/hydrography/hydrobasins"
+  },
+  {
+   "source_id": "esa_worldcover_2021",
+   "source_release_id": "64caa7a2e36ce2a90692f2232f1d74a49b5e3109d143f2a0907a0a7c11acd3a1",
+   "files": 4,
+   "bytes": 344782419,
+   "first_folder": "bronze/worldcover"
+  },
+  {
+   "source_id": "hcp_bds_cereals",
+   "source_release_id": "5b02aaa6d6b42e4942b331c8ef5e58b6c83b492d0203dc439354974afc59ed88",
+   "files": 2,
+   "bytes": 64394,
+   "first_folder": "silver/bds_hcp_api/hcp_bds_cereal_area"
+  },
+  {
+   "source_id": "modis_mod13q1",
+   "source_release_id": "768556acbe89045210f3db524e1ceffb0200ae352e7a0830069f651199080580",
+   "files": 1,
+   "bytes": 111533,
+   "first_folder": "silver/nasa/modis"
+  },
+  {
+   "source_id": "maadialna_loukkos",
+   "source_release_id": "a2f341213714b4dbcbe62d30a90d6e7aa037658afb71c7e9e4e253dd49c5e641",
+   "files": 2,
+   "bytes": 33866,
+   "first_folder": "silver/maadialna/loukkos_dam_stock"
+  },
+  {
+   "source_id": "hcp_rgph_2014",
+   "source_release_id": "f09a1b0ba1bf0ec9c871a10897ee78b7cff2ae9a0cff88e73938bef24df2a219",
+   "files": 1,
+   "bytes": 3227296,
+   "first_folder": "silver/hcp"
+  },
+  {
+   "source_id": "hcp_annuaire_regions_2021",
+   "source_release_id": "72e704241faf0fc265c7d4a8575e5049fed3e8f681ff036f241548da2de3dcf5",
+   "files": 1,
+   "bytes": 2741691,
+   "first_folder": "silver/hcp"
+  }
+ ],
+ "validation": {
+  "chirps_against_earlier_monthly_table_mm": {
+   "pairs": 3360,
+   "mean_reference": 64.905,
+   "bias": 0.073,
+   "mae": 0.529,
+   "correlation": 0.9999
+  },
+  "era5_against_earlier_monthly_table_temperature_mean_c": {
+   "pairs": 2400,
+   "mean_reference": 16.948,
+   "bias": -0.002,
+   "mae": 0.007,
+   "correlation": 1.0
+  },
+  "era5_against_earlier_monthly_table_soil_moisture_7_28cm": {
+   "pairs": 2400,
+   "mean_reference": 0.277,
+   "bias": -0.0,
+   "mae": 0.0,
+   "correlation": 1.0
+  },
+  "era5_against_earlier_monthly_table_precipitation_mm": {
+   "pairs": 2400,
+   "mean_reference": 57.409,
+   "bias": 0.003,
+   "mae": 0.119,
+   "correlation": 1.0
+  },
+  "monthly_rain_mm_against_chirps_provinces_since_2018": {
+   "imerg_v07": {
+    "pairs": 848,
+    "mean_reference": 59.529,
+    "bias": -9.081,
+    "mae": 21.704,
+    "correlation": 0.8914
+   },
+   "era5_land": {
+    "pairs": 848,
+    "mean_reference": 59.529,
+    "bias": -5.069,
+    "mae": 22.218,
+    "correlation": 0.8841
+   },
+   "wapor_pcp": {
+    "pairs": 848,
+    "mean_reference": 59.529,
+    "bias": 0.086,
+    "mae": 0.127,
+    "correlation": 1.0
+   }
+  },
+  "aeti_closure_annual_region_pct": {
+   "all_land": {
+    "min": -0.0,
+    "max": 0.0
+   },
+   "cropland": {
+    "min": -0.0,
+    "max": 0.0
+   }
+  },
+  "aeti_closure_dekads_region_pct": {
+   "all_land": 0.0,
+   "cropland": 0.0
+  },
+  "region_rain_minus_weighted_provinces_max_mm": 0.295,
+  "loukkos_basin_minus_listed_dams_mm3": {
+   "days": 19,
+   "dams": 12,
+   "min": 23.18,
+   "max": 23.79,
+   "reading": "A stable remainder (dams the OCR does not list) supports the scanned figures. Days a dam is missing are interpolated for this check only."
+  },
+  "census_2014": {
+   "communes_matched": 146,
+   "households_communes": 799124,
+   "households_region": 799124,
+   "piped_water_pct_from_communes": 63.925,
+   "piped_water_pct_region": 63.925
+  },
+  "onee_2020_region_minus_provinces": {
+   "subscribers": 0.0,
+   "sales": 0.0,
+   "utilities": 0.0,
+   "production": 0.0
+  }
+ },
+ "tables": {
+  "dim_territory": {
+   "rows": 216,
+   "key": [
+    "geo_id"
+   ],
+   "first_date": null,
+   "last_date": null,
+   "bytes": 21285,
+   "quality": null,
+   "columns": {
+    "geo_id": "object",
+    "geo_type": "object",
+    "official_code": "object",
+    "name_fr": "object",
+    "name_ar": "object",
+    "parent_geo_id": "object",
+    "parent_status": "object",
+    "level": "object",
+    "geometry_version": "object",
+    "upstream_area_km2": "float64",
+    "downstream_geo_id": "object",
+    "area_km2": "float64",
+    "share_in_region": "float64",
+    "cells_chirps": "float64",
+    "cells_era5": "float64",
+    "climate_support": "object",
+    "geometry_ref": "object",
+    "kpi_catalog_geo_id": "object",
+    "method_version": "object"
+   },
+   "sha256": {
+    "dim_territory.parquet": "6c82de9e8b70904ad1d36d0d9b18c96d008bd3d34c1456f636c18519df3cc6aa"
+   }
+  },
+  "dim_indicator": {
+   "rows": 55,
+   "key": [
+    "kpi_id"
+   ],
+   "first_date": null,
+   "last_date": null,
+   "bytes": 10618,
+   "quality": null,
+   "columns": {
+    "kpi_id": "object",
+    "domain": "object",
+    "label_fr": "object",
+    "unit": "object",
+    "priority": "object",
+    "observation_type": "object",
+    "aggregation": "object",
+    "baseline": "object",
+    "definition_fr": "object",
+    "method_version": "object"
+   },
+   "sha256": {
+    "dim_indicator.parquet": "4289350aead9fac814b1f6a7545624d904825ec1f7755158afb1b111a2852014"
+   }
+  },
+  "fact_kpi": {
+   "rows": 1494343,
+   "key": [
+    "kpi_id",
+    "geo_id",
+    "period_start",
+    "period_end",
+    "frequency",
+    "category",
+    "source_id",
+    "mask_id"
+   ],
+   "first_date": "1981-01-01",
+   "last_date": "2026-11-24",
+   "bytes": 10104681,
+   "quality": {
+    "valid": 1364807,
+    "partial_coverage": 109048,
+    "insufficient_coverage": 20414,
+    "pending_visual_review": 74
+   },
+   "columns": {
+    "kpi_id": "object",
+    "geo_id": "object",
+    "period_start": "object",
+    "period_end": "object",
+    "frequency": "object",
+    "category": "object",
+    "source_id": "object",
+    "mask_id": "object",
+    "value": "float64",
+    "unit": "object",
+    "coverage": "float64",
+    "quality_status": "object",
+    "maturity": "object",
+    "observation_type": "object",
+    "geometry_version": "object",
+    "source_release_id": "object",
+    "is_current": "bool",
+    "method_version": "object",
+    "run_id": "object"
+   },
+   "sha256": {
+    "fact_kpi.parquet": "38702fb486778b047a95e1c60935843a1385fb717c2c799410775a1157687eb8"
+   }
+  },
+  "fact_hydroclimate_daily": {
+   "rows": 6800785,
+   "key": [
+    "geo_id",
+    "date",
+    "source_id",
+    "mask_id"
+   ],
+   "first_date": "1981-01-01",
+   "last_date": "2026-11-30",
+   "bytes": 138281999,
+   "quality": null,
+   "columns": {
+    "date": "object",
+    "geo_id": "object",
+    "rain_mm": "float64",
+    "rain_7d_mm": "float64",
+    "rain_30d_mm": "float64",
+    "rain_90d_mm": "float64",
+    "dry_spell_days": "float64",
+    "wet_spell_days": "float64",
+    "coverage": "float64",
+    "source_id": "object",
+    "peak_30min_mmh": "float64",
+    "peak_1h_mm": "float64",
+    "peak_3h_mm": "float64",
+    "peak_6h_mm": "float64",
+    "peak_24h_mm": "float64",
+    "temporal_coverage": "float64",
+    "t_mean_c": "float64",
+    "t_min_c": "float64",
+    "t_max_c": "float64",
+    "vpd_kpa": "float64",
+    "soil_7_28cm_m3m3": "float64",
+    "soil_0_100cm_m3m3": "float64",
+    "soil_0_100cm_percentile": "float64",
+    "mask_id": "object",
+    "source_release_id": "object",
+    "method_version": "object",
+    "run_id": "object"
+   },
+   "sha256": {
+    "fact_hydroclimate_daily/year=1981/part.parquet": "8032080de03f8609bf9a9166a1a611f421db6e77847505e5fa5f4d0ff2304ffb",
+    "fact_hydroclimate_daily/year=1982/part.parquet": "47960f5999aa79f20648f593e8e8afe4775c703352680e2f4512b60beb0b772c",
+    "fact_hydroclimate_daily/year=1983/part.parquet": "0207a37bde200ae90dfc1a401f6dd89faa42ee66d13aa4ed39376595be744c1d",
+    "fact_hydroclimate_daily/year=1984/part.parquet": "69d17eea936f13ddb920ee233a331a06a6ec00e01c82d09255bdaa7d40190cea",
+    "fact_hydroclimate_daily/year=1985/part.parquet": "803240c2336e87e08cac063ead4ca7afacd9cef47f74de1d4b6c49c75644328f",
+    "fact_hydroclimate_daily/year=1986/part.parquet": "59c5ed726f9d4a2a56022d2de9d9a612d417686f951fcd0a493cd2d1a1397c4d",
+    "fact_hydroclimate_daily/year=1987/part.parquet": "288fff80c2fe93917e32828d030b587465dabaaa65845b7b8fd9ec8d34a7fccd",
+    "fact_hydroclimate_daily/year=1988/part.parquet": "bf86d037d06965d1e6d14f21bf138580f38e9702250812ed6ec209b30180353b",
+    "fact_hydroclimate_daily/year=1989/part.parquet": "62dc2fdbf951d0ac3da4a7cb05edae349cec5387e2e257df831f56ddefcd248c",
+    "fact_hydroclimate_daily/year=1990/part.parquet": "d9663ba5b0f0f17a61051751a567b8795204a45e92421d325e2842e9e97fbbb1",
+    "fact_hydroclimate_daily/year=1991/part.parquet": "2517a0316b5272d97aef0c759924dbd84a2cd4fe9b9b9ba0aa33c072d9bbcef5",
+    "fact_hydroclimate_daily/year=1992/part.parquet": "bbe29f73e62d0eab0d5600123bbf1914f6579cb0629ec38a3a3258e493250361",
+    "fact_hydroclimate_daily/year=1993/part.parquet": "cf54dace1e734cabe3dfbf74c2679dad5af205c6c0a423c081d428f6f3d2f1fb",
+    "fact_hydroclimate_daily/year=1994/part.parquet": "ee20bcc178be00199c1f9b14b5dd2801f5d4b2f49b0afdb31bdd674589804f78",
+    "fact_hydroclimate_daily/year=1995/part.parquet": "7e0324c187edf6520714ea3fc905e2a410ce8b6c69fdf1576b3caf55d3fd9f20",
+    "fact_hydroclimate_daily/year=1996/part.parquet": "1eec61879deea0c84cdbecae9c4fb1390c9e6881909fc781316d5456389644f4",
+    "fact_hydroclimate_daily/year=1997/part.parquet": "e0d0541d8f772386ce935700bf8d2d63b1fa8d9c2d8dfaddeb82f0b0843e5403",
+    "fact_hydroclimate_daily/year=1998/part.parquet": "f0f1cc0e2fcc5db6bbc6c1205e7e8f998f428f5150c92b85bc6eb7378bb372d8",
+    "fact_hydroclimate_daily/year=1999/part.parquet": "634057bb9437eceb92fc2bb910c952aee19d612369c4596fdec6fe59c720a184",
+    "fact_hydroclimate_daily/year=2000/part.parquet": "6a6fd62d6c2f4541542af493f9a8acb2746ea65f4d2b9299c6e2b86858c45c50",
+    "fact_hydroclimate_daily/year=2001/part.parquet": "4ac3eca2b911cd0cbb634801d5bd7cb773e4c1a376105d3c87396e8f239db695",
+    "fact_hydroclimate_daily/year=2002/part.parquet": "595db63c46c1d9c9d39438c528899aa34d8717a4e85d44ddf75689de9a981d17",
+    "fact_hydroclimate_daily/year=2003/part.parquet": "728f086670907f0feca77dfb23803bc24399ded41ee1751b871381dc0a459a0b",
+    "fact_hydroclimate_daily/year=2004/part.parquet": "415be8d4905f0995f51ff219466bcab6aa18b8e4c117e6fd971c2bfddb8e7fd4",
+    "fact_hydroclimate_daily/year=2005/part.parquet": "c4f7f23994984be73f3e4ceaa7fafa02365a7b21d70b4d9cf3472a97b4709949",
+    "fact_hydroclimate_daily/year=2006/part.parquet": "1c59a5bda8289c122446489f360a40c2ea6831106fdc1822bab0de3f24a25259",
+    "fact_hydroclimate_daily/year=2007/part.parquet": "18409db1fe27b9bf59386a008599f8eb9a368f7f86c581390e14d192dcef32f6",
+    "fact_hydroclimate_daily/year=2008/part.parquet": "fc7109767a1f16d546e539b439da2074ea72ad141271d8c02ad55ed61b140307",
+    "fact_hydroclimate_daily/year=2009/part.parquet": "1b2e92ff2f2903b03845f66235727a892f1f14a4b5fca50530646a43ad9e6138",
+    "fact_hydroclimate_daily/year=2010/part.parquet": "0e6e62b03e7b30e155d7ed554db9e29c7bebacac387808dabc3d7ee9e464b7d1",
+    "fact_hydroclimate_daily/year=2011/part.parquet": "8750e54f06936626deec1d57a5d4579f892a2e2f87d2c477043087c6082034b3",
+    "fact_hydroclimate_daily/year=2012/part.parquet": "2e2df2e525df673bd3eee9341fef451e730ed1938807d0bdb1f89abe4698b1bd",
+    "fact_hydroclimate_daily/year=2013/part.parquet": "05af0164d93e9ac80f2d692921796a863c40220d612b8312939728ad4f050d29",
+    "fact_hydroclimate_daily/year=2014/part.parquet": "14cab1540516d05f5b3896889b8197328ed1a1ad5ad1d9ab41302f2fe10afe35",
+    "fact_hydroclimate_daily/year=2015/part.parquet": "f4afa3110c4b8f01fefd8124d6a40652fcd16ba01c018e65971339e5b536c056",
+    "fact_hydroclimate_daily/year=2016/part.parquet": "7a2d546b2c2d9e678553a919bcecfa6f3dab87b0404081389db9f83e90b226f1",
+    "fact_hydroclimate_daily/year=2017/part.parquet": "ad2790f7025cfcc6e192f52781da1725ac7fc816ae8ffc7f51b9bed0fa7b5385",
+    "fact_hydroclimate_daily/year=2018/part.parquet": "a0fa49321e93227bc3a79d85cf7992ba53649b6769648997c6c897e5ffe83115",
+    "fact_hydroclimate_daily/year=2019/part.parquet": "05df6c033716a08a42a2bf37a9eade0c2ddb594f71378a368665bdef243f08bb",
+    "fact_hydroclimate_daily/year=2020/part.parquet": "eecf301cf43270c0850d7543465f8038fa1bfe8bfdd8f7324e6ad2b3f1663a99",
+    "fact_hydroclimate_daily/year=2021/part.parquet": "c1006d700129c554ada58e2019c0aca71e921bdddae36b48896d02b147dc5b9b",
+    "fact_hydroclimate_daily/year=2022/part.parquet": "55bb678ecd761df048c746231dff6310c5681c93d2512f2096b147152f7cd824",
+    "fact_hydroclimate_daily/year=2023/part.parquet": "75295a52484f680b645b2a923ad63e522bd00563c060a139bb78c275c1b63e03",
+    "fact_hydroclimate_daily/year=2024/part.parquet": "4162e0e18467c936458b1f5598bf1990ea80de76285baa1b07793d3089149912",
+    "fact_hydroclimate_daily/year=2025/part.parquet": "20db62ba94edac8629152b18a94148c17b0bba705a0de47371084b2577127090",
+    "fact_hydroclimate_daily/year=2026/part.parquet": "8494567b959507bc4850cdca2474074ff411b8a8ee8b7318ea31f2478a26fd2f"
+   }
+  },
+  "fact_agri_period": {
+   "rows": 807198,
+   "key": [
+    "geo_id",
+    "indicator_id",
+    "crop",
+    "mask_id",
+    "period_start",
+    "period_type",
+    "source_id"
+   ],
+   "first_date": "2001-01-01",
+   "last_date": "2026-11-21",
+   "bytes": 9882787,
+   "quality": {
+    "valid": 775286,
+    "insufficient_coverage": 16048,
+    "partial_coverage": 15864
+   },
+   "columns": {
+    "geo_id": "object",
+    "indicator_id": "object",
+    "mask_id": "object",
+    "period_start": "object",
+    "period_end": "object",
+    "period_type": "object",
+    "unit": "object",
+    "value": "float64",
+    "valid_area_m2": "float64",
+    "coverage": "float64",
+    "published_at": "datetime64[ns, UTC]",
+    "source_id": "object",
+    "crop": "object",
+    "volume_m3": "float64",
+    "quality_status": "object",
+    "source_release_id": "object",
+    "method_version": "object",
+    "run_id": "object"
+   },
+   "sha256": {
+    "fact_agri_period.parquet": "ed3f3498eb5648de6e97ee95ad2e9a6503e415e3eeff6d289a78d0cb6c4a513d"
+   }
+  },
+  "fact_discharge_daily": {
+   "rows": 81240,
+   "key": [
+    "geo_id",
+    "date",
+    "model_version"
+   ],
+   "first_date": "2018-01-01",
+   "last_date": "2025-05-31",
+   "bytes": 399174,
+   "quality": null,
+   "columns": {
+    "date": "object",
+    "geo_id": "object",
+    "discharge_m3s": "float64",
+    "discharge_7d_mean_m3s": "float64",
+    "seasonal_percentile": "float64",
+    "match_status": "object",
+    "source_id": "object",
+    "model_version": "object",
+    "observation_type": "object",
+    "percentile_baseline": "object",
+    "source_release_id": "object",
+    "method_version": "object",
+    "run_id": "object"
+   },
+   "sha256": {
+    "fact_discharge_daily.parquet": "81c71722f3a842790b58483605b35e2623434def18962d7d7204ad516cea5266"
+   }
+  },
+  "fact_water_stock": {
+   "rows": 228,
+   "key": [
+    "scope_id",
+    "date"
+   ],
+   "first_date": "2026-10-29",
+   "last_date": "2026-11-23",
+   "bytes": 14557,
+   "quality": {
+    "pending_visual_review": 227,
+    "visual_correction_pending_semantic_review": 1
+   },
+   "columns": {
+    "scope_type": "object",
+    "scope_id": "object",
+    "scope_name": "object",
+    "date": "object",
+    "stock_mm3": "float64",
+    "capacity_mm3": "float64",
+    "fill_rate_pct": "float64",
+    "previous_year_fill_rate_pct": "float64",
+    "fill_rate_origin": "object",
+    "quality_status": "object",
+    "source_url": "object",
+    "source_sha256": "object",
+    "source_id": "object",
+    "observation_type": "object",
+    "source_release_id": "object",
+    "method_version": "object",
+    "run_id": "object"
+   },
+   "sha256": {
+    "fact_water_stock.parquet": "91e022447614ece19a57b61c3f2ee34b7b20ec668b8d1ba9019de78023816500"
+   }
+  },
+  "fact_source_health": {
+   "rows": 10,
+   "key": [
+    "source_id"
+   ],
+   "first_date": "1981-01-01",
+   "last_date": "2026-12-01",
+   "bytes": 9428,
+   "quality": null,
+   "columns": {
+    "source_id": "object",
+    "observation_start": "object",
+    "observation_end": "object",
+    "source_release_id": "object",
+    "files": "int64",
+    "bytes": "int64",
+    "age_days": "int64",
+    "proposed_check": "object",
+    "freshness": "object",
+    "stale_after_days": "Int64",
+    "missing_rain_days": "Int64",
+    "processed_at": "datetime64[us, UTC]",
+    "run_id": "object"
+   },
+   "sha256": {
+    "fact_source_health.parquet": "bccf504b2e9cb7e9303b484722e691f09ef5bd757c041d31188229aacc8e9388"
+   }
+  },
+  "bridge_lineage": {
+   "rows": 20,
+   "key": [
+    "table_name",
+    "source_id"
+   ],
+   "first_date": null,
+   "last_date": null,
+   "bytes": 6744,
+   "quality": null,
+   "columns": {
+    "table_name": "object",
+    "source_id": "object",
+    "source_release_id": "object",
+    "files": "int64",
+    "bytes": "int64",
+    "first_folder": "object",
+    "method_version": "object",
+    "run_id": "object"
+   },
+   "sha256": {
+    "bridge_lineage.parquet": "c3409af652fc0cf8c96072e518f9a3cdb565fd6746cbc3813f75d31bba3c9b9a"
+   }
+  }
+ }
+}

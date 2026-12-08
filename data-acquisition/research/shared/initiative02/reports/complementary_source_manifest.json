@@ -1,0 +1,50 @@
+[
+  {
+    "publisher": "tangermed",
+    "source_url": "https://www.tangermed.ma/fr/",
+    "resolved_url": "https://www.tangermed.ma/fr/",
+    "sha256": "69c8b22761c2be06200959c41d4f5ad6c16ef67d5420bbb520a6795d13af0f28",
+    "retrieved_at": "2026-11-26T02:09:07.058780+00:00",
+    "file": "raw\\source_discovery\\tangermed\\69c8b22761c2be06200959c41d4f5ad6c16ef67d5420bbb520a6795d13af0f28\\landing.html"
+  },
+  {
+    "publisher": "anp",
+    "source_url": "https://www.anp.org.ma/",
+    "resolved_url": "https://www.anp.org.ma/index.html",
+    "sha256": "b933106c5adbbf63eee5310861cbbd1f084fb73236b90122f84c982d5d39918e",
+    "retrieved_at": "2026-11-26T02:09:12.298079+00:00",
+    "file": "raw\\source_discovery\\anp\\b933106c5adbbf63eee5310861cbbd1f084fb73236b90122f84c982d5d39918e\\landing.html"
+  },
+  {
+    "publisher": "ompic",
+    "source_url": "https://www.ompic.ma/",
+    "resolved_url": "https://www.ompic.ma/",
+    "sha256": "14afefefdf7695be10c85546626fea4b521ced11ee089c437857655f93ee7a19",
+    "retrieved_at": "2026-11-26T02:09:14.830048+00:00",
+    "file": "raw\\source_discovery\\ompic\\14afefefdf7695be10c85546626fea4b521ced11ee089c437857655f93ee7a19\\landing.html"
+  },
+  {
+    "publisher": "tourism",
+    "source_url": "https://www.observatoiredutourisme.ma/",
+    "resolved_url": "https://observatoiredutourisme.ma/",
+    "sha256": "7be6fdd118e1bfcfea5e695ad2bdc2614cfbfc350ee52fcdc859df2c47b7ac9d",
+    "retrieved_at": "2026-11-26T02:09:21.630873+00:00",
+    "file": "raw\\source_discovery\\tourism\\7be6fdd118e1bfcfea5e695ad2bdc2614cfbfc350ee52fcdc859df2c47b7ac9d\\landing.html"
+  },
+  {
+    "publisher": "bam",
+    "source_url": "https://www.bkam.ma/",
+    "resolved_url": "https://www.bkam.ma/",
+    "sha256": "a4a0214185327486ad84994b189f2dc3650432f207fdb7595cfaeb39b41a0aa9",
+    "retrieved_at": "2026-11-26T02:09:24.326808+00:00",
+    "file": "raw\\source_discovery\\bam\\a4a0214185327486ad84994b189f2dc3650432f207fdb7595cfaeb39b41a0aa9\\landing.html"
+  },
+  {
+    "publisher": "ancfcc",
+    "source_url": "https://www.ancfcc.gov.ma/IndicePrixImmobiliers/",
+    "resolved_url": "https://www.ancfcc.gov.ma/IndicePrixImmobiliers/",
+    "sha256": "715227802dc43f49795fc3f5265c9e9bc12dfb4c8066d69d983c7b95762c5174",
+    "retrieved_at": "2026-11-26T02:09:27.062255+00:00",
+    "file": "raw\\source_discovery\\ancfcc\\715227802dc43f49795fc3f5265c9e9bc12dfb4c8066d69d983c7b95762c5174\\landing.html"
+  }
+]

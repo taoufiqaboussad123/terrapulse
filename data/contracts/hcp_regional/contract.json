@@ -1,0 +1,416 @@
+{
+  "dataset_id": "hcp_regional",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "Haut-Commissariat au Plan (Morocco)",
+  "grain": "One candidate HCP regional accounts measure per published region, reference year, metric, unit and accounts vintage.",
+  "geography": "HCP regions as published. Region keys identify regions within this extract. No province allocation.",
+  "unique_key": [
+    "region_key",
+    "indicator",
+    "year",
+    "publication_vintage",
+    "unit"
+  ],
+  "columns": {
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Publisher of the regional accounts."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Metric code from the indicator unit registry."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source geography level, region."
+    },
+    "region_key": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized source region identifier within this snapshot."
+    },
+    "region": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Region label as retained from the source."
+    },
+    "year": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Reference year of the observation."
+    },
+    "publication_vintage": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Regional accounts vintage as recorded by extraction."
+    },
+    "value": {
+      "type": "double",
+      "nullable": true,
+      "description": "Normalized numeric observation in the indicator unit."
+    },
+    "raw_value": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Source value text before normalization."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Published metric unit normalized to the registry token."
+    },
+    "accounting_base": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Accounting base of the source table when confirmed."
+    },
+    "published_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Exact publisher release date when confirmed, in ISO 8601 format."
+    },
+    "source_url": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "URL of the representative source document."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the representative source document."
+    },
+    "source_document": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Representative source document title or filename."
+    },
+    "source_location": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Page, sheet, or other recorded locator in the representative source."
+    },
+    "table_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Extraction identifier of the source table."
+    },
+    "source_row": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Row position in the extracted table."
+    },
+    "source_column": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Column position in the extracted table."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Origin classification for an official observation pending review."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Acquisition and review status."
+    },
+    "observation_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Deterministic SHA-256 identifier of the serialized snapshot key."
+    },
+    "source_record_count": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Count of extraction records in the Initiative 02 provenance table. Null for Initiative 03 rows, which use the separate recovery provenance."
+    },
+    "reconstructed_value_position": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Position of the recovered numeric value in the reconstructed table row."
+    },
+    "extraction_method": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Method used to recover the source value."
+    }
+  },
+  "indicator_units": {
+    "gdp_nominal": "MDH",
+    "gdp_national_share": "%",
+    "gdp_per_capita": "DH/person",
+    "gdp_real_growth": "%",
+    "gdp_growth_contribution": "pp",
+    "household_consumption": "MDH",
+    "consumption_national_share": "%",
+    "consumption_per_capita": "DH/person",
+    "va_primary": "MDH",
+    "va_secondary": "MDH",
+    "va_tertiary": "MDH",
+    "net_product_taxes": "MDH",
+    "gdp_primary_share": "%",
+    "gdp_secondary_share": "%",
+    "gdp_tertiary_share": "%",
+    "gdp_net_taxes_share": "%",
+    "national_primary_va_share": "%",
+    "national_secondary_va_share": "%",
+    "national_tertiary_va_share": "%",
+    "national_net_taxes_share": "%"
+  },
+  "missing_values": {
+    "value": "Use null for a blank or suppressed source cell and retain its source representation when available.",
+    "absent_rows": "Leave unreported periods and combinations absent. Do not impute or replace missing values with zero.",
+    "metadata": "Leave publication date and accounting base null unless verified against the source."
+  },
+  "versioning": {
+    "contract_version": "Version of this schema and its semantics.",
+    "source_release_id": "Proposed identifier for a distinct publisher release. Add after reconciling release identities against the archived documents.",
+    "snapshot_id": "Identifier for a packaged Parquet delivery. Record this ID and the contract version together in future delivery manifests.",
+    "release_selection": "Retain revised observations by vintage. Confirm accounting bases and release identities before choosing a default cross-year series."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-and-03-2026-11-26",
+    "path": "data/lakehouse/silver/hcp_website/hcp_regional/hcp_regional_consolidated.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_archive": "https://www.hcp.ma/Comptes-regionaux_r209.html",
+    "source_manifest": "data-acquisition/research/shared/initiative02/reports/hcp_regional_manifest.json",
+    "observation_provenance": "data/lakehouse/silver/hcp_website/hcp_regional/hcp_observation_provenance.parquet",
+    "physical_type_exceptions": {
+      "accounting_base": "null",
+      "published_at": "null"
+    },
+    "complement_provenance": {
+      "path": "data/lakehouse/silver/hcp_website/hcp_regional/hcp_recovery_provenance.parquet",
+      "rows": 2496,
+      "sha256": "4690a7c6ece30091b4b7fb3d0b57385f90580cdf1697cc432cdc755df1894092",
+      "reconciliation": "Use the business key for reconciliation. This recovery table can contain repeated source records.",
+      "research_path": "data-acquisition/research/shared/initiative03/staging/hcp/hcp_recovery_provenance.parquet"
+    },
+    "source_snapshots": [
+      "initiative02-2026-11-26",
+      "initiative03-2026-11-26"
+    ],
+    "complement_rows": 1968,
+    "rows": 3552,
+    "sha256": "825cacc57b73b9e4a0e203a430deb6c3da6e94c4561b75f77ac79dd48b4783dc"
+  },
+  "validation": [
+    "Require unique, non-null keys and a registered indicator-unit pair for every row.",
+    "Within a region, year and vintage, check GDP against the sum of sector value added and net product taxes when all inputs are available. Draft tolerance is 3 million DH.",
+    "Check that the four GDP structure shares sum to 100 when all are present. Draft tolerance is 0.3 percentage points.",
+    "Before approval, reconcile a TTA observation against its original source table and verify accounting bases and release identities across vintages.",
+    "Reconcile Initiative 02 counts by observation_id and Initiative 03 records through the recovery provenance documented in the snapshot."
+  ],
+  "candidate_complement": {
+    "reference_snapshot": {
+      "path": "data-acquisition/research/shared/initiative03/staging/hcp/hcp_complement_candidates.parquet",
+      "rows": 1968,
+      "sha256": "18fe39cee82666fc822405de9cde679983d5f9ed636890408ad8438b09aedcfd",
+      "snapshot_id": "initiative03-2026-11-26",
+      "status": "research_candidate",
+      "observation_provenance": {
+        "path": "data-acquisition/research/shared/initiative03/staging/hcp/hcp_recovery_provenance.parquet",
+        "rows": 2496,
+        "sha256": "4690a7c6ece30091b4b7fb3d0b57385f90580cdf1697cc432cdc755df1894092",
+        "reconciliation": "Use the business key for reconciliation. This recovery table can contain repeated source records."
+      }
+    },
+    "business_key": [
+      "region_key",
+      "indicator",
+      "year",
+      "publication_vintage",
+      "unit"
+    ],
+    "columns": {
+      "publisher": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Publisher of the source measure."
+      },
+      "indicator": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Metric code from the indicator unit registry."
+      },
+      "geo_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source reporting geography type."
+      },
+      "region_key": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized source region identifier within this snapshot."
+      },
+      "region": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Region label as retained from the source."
+      },
+      "year": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Reference year of the observation."
+      },
+      "publication_vintage": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Source bulletin or annual report vintage, distinct from the observation period."
+      },
+      "value": {
+        "type": "double",
+        "nullable": true,
+        "description": "Value in the registered unit."
+      },
+      "raw_value": {
+        "type": "large_string",
+        "nullable": true,
+        "description": "Original value token retained by the extraction."
+      },
+      "unit": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized unit from the indicator unit registry."
+      },
+      "accounting_base": {
+        "type": "null",
+        "nullable": true,
+        "description": "Accounting base of the source table when confirmed."
+      },
+      "published_at": {
+        "type": "null",
+        "nullable": true,
+        "description": "Exact publication date when verified."
+      },
+      "source_url": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "URL of the original source document when available."
+      },
+      "sha256": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "SHA-256 of the source document."
+      },
+      "source_document": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source document identifier or filename retained by the extraction."
+      },
+      "source_location": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Page, sheet, or other recorded locator in the representative source."
+      },
+      "table_id": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Extraction identifier of the source table."
+      },
+      "source_row": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Row position in the extracted table."
+      },
+      "source_column": {
+        "type": "null",
+        "nullable": true,
+        "description": "Column position in the extracted table."
+      },
+      "reconstructed_value_position": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Position of the recovered numeric value in the reconstructed table row."
+      },
+      "observation_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Classification of the value as reported, extracted or derived."
+      },
+      "quality_status": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Review or quality status retained by the delivery."
+      },
+      "extraction_method": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Method used to recover the source value."
+      },
+      "observation_id": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Deterministic SHA-256 identifier of the serialized snapshot key."
+      }
+    },
+    "indicator_units": {
+      "gdp_nominal": "MDH",
+      "gdp_national_share": "%",
+      "gdp_per_capita": "DH/person",
+      "gdp_real_growth": "%",
+      "gdp_growth_contribution": "pp",
+      "household_consumption": "MDH",
+      "consumption_national_share": "%",
+      "consumption_per_capita": "DH/person",
+      "va_primary": "MDH",
+      "va_secondary": "MDH",
+      "va_tertiary": "MDH",
+      "net_product_taxes": "MDH",
+      "gdp_primary_share": "%",
+      "gdp_secondary_share": "%",
+      "gdp_tertiary_share": "%",
+      "gdp_net_taxes_share": "%",
+      "national_primary_va_share": "%",
+      "national_secondary_va_share": "%",
+      "national_tertiary_va_share": "%",
+      "national_net_taxes_share": "%"
+    },
+    "value_null_count": 0,
+    "validation": [
+      "Keep all vintages; accounting base unknown; use business key not local observation_id.",
+      "Preserve accounting base and vintages. Reconcile reconstructed value positions and original table provenance before choosing a release.",
+      "Confirm overlapping keys against the actual Silver snapshot before consolidation. Reconcile candidate schema differences with the existing output contract."
+    ],
+    "examples": [
+      {
+        "kind": "reference_snapshot_row",
+        "row": {
+          "publisher": "HCP",
+          "indicator": "gdp_real_growth",
+          "geo_type": "region",
+          "region_key": "tanger",
+          "region": "Tanger-Tetouan-Al Hoceima",
+          "year": 2021,
+          "publication_vintage": 2022,
+          "value": 9.0,
+          "raw_value": "9.0",
+          "unit": "%",
+          "accounting_base": null,
+          "published_at": null,
+          "source_url": "https://www.hcp.ma/attachment/2636012/",
+          "sha256": "50a8f35e567b2d34c590b12313ba49177d13e1843d953400b14f33aa3422511f",
+          "source_document": "note_comptes régionaux 2022 fr.docx",
+          "source_location": "document",
+          "table_id": "50a8f35e567b2d34_document_1",
+          "source_row": 6,
+          "source_column": null,
+          "reconstructed_value_position": 1,
+          "observation_type": "official_candidate",
+          "quality_status": "complement_pending_semantic_review",
+          "extraction_method": "reconstructed_row",
+          "observation_id": "caeaf5fd05d3fce0f50fb6e3bce24efe7865678e9caa05cb4b5f76b2593b764a"
+        }
+      }
+    ],
+    "silver_integration": {
+      "path": "data/lakehouse/silver/hcp_website/hcp_regional/hcp_regional_consolidated.parquet",
+      "rows_added": 1968
+    }
+  }
+}

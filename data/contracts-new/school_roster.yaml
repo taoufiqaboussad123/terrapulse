@@ -1,0 +1,54 @@
+dataset: school_roster
+status: draft
+file: school_roster.geoparquet
+grain: One listing in a July 2026 establishment workbook. A site may have listings at several levels.
+key: [source_file, source_sheet, source_row]
+
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  roster_source: Six July 2026 establishment workbooks in raw/etablissement-open-data.
+  source_release_date: null
+  reviewed_input: data/interim/school_commune_review/roster_with_reviewed_osm_coordinates.csv
+  coordinate_source: OpenStreetMap contributors
+  coordinate_license: ODbL
+  coordinate_snapshot_utc: "2026-11-30T23:27:36Z"
+
+columns:
+  source_file: {type: string}
+  source_sheet: {type: string}
+  niveau: {type: string}
+  secteur: {type: string}
+  LL_REG: {type: string}
+  geography_vintage: {type: string}
+  commune_geo_id: {type: string}
+  commune: {type: string}
+  commune_province: {type: string}
+  commune_match_status: {type: string}
+  coordinate_match_status: {type: string}
+  source_row: {type: int64}
+  NOM_ETABL: {type: string, nullable: true}
+  NOM_ETABA: {type: string, nullable: true}
+  AdresseL: {type: string, nullable: true}
+  AdresseA: {type: string, nullable: true}
+  LL_COM: {type: string, nullable: true}
+  LL_PROV: {type: string, nullable: true}
+  arrondissement_geo_id: {type: string, nullable: true}
+  arrondissement: {type: string, nullable: true}
+  osm_id: {type: string, nullable: true}
+  osm_coordinate_method: {type: string, nullable: true}
+  latitude: {type: float64, nullable: true}
+  longitude: {type: float64, nullable: true}
+  geometry: {type: binary, nullable: true}
+
+geometry:
+  column: geometry
+  encoding: WKB
+  types: [Point]
+  crs: OGC:CRS84
+  coordinate_order: [longitude, latitude]
+
+checks:
+  - Preserve all roster listings, their level, sector, original geographic labels and workbook record locator.
+  - Commune assignments retain the geography vintage and source-label match status.
+  - Coordinates require an accepted match and must agree with the recorded OSM object and commune.
+  - Unresolved listings have null coordinates, geometry, OSM ID and OSM coordinate method.

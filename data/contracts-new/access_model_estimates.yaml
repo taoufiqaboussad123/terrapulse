@@ -1,0 +1,32 @@
+dataset: access_model_estimates
+status: draft
+layer: gold
+file: access_model_estimates.parquet
+path: data/lakehouse/gold/access_analytics/access_model_estimates.parquet
+grain: One regression term or index weight per model, domain and outcome.
+key: [model, name, outcome, term]
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/access_analytics/build_access_gold.py
+  method_version: access_analytics_v0.2.0
+  population: WorldPop R2025A constrained 100 m, 2025
+  inputs: [ministry_health_facilities, school_roster, school_facilities, admin_areas, admin_boundaries, HCP multidimensional poverty 2024 (pauvrete_multidimensionnelle_2025.xls),
+    OpenStreetMap road network (ODbL)]
+  run_manifest: data/lakehouse/gold/access_analytics/manifest.json
+columns:
+  model: {type: string}
+  name: {type: string}
+  outcome: {type: string}
+  term: {type: string}
+  term_label: {type: string, nullable: true}
+  coefficient: {type: float64}
+  std_error_hc3: {type: float64, nullable: true}
+  t_value: {type: float64, nullable: true}
+  n_communes: {type: float64, nullable: true}
+  r_squared: {type: float64, nullable: true}
+  residual_moran_i: {type: float64, nullable: true}
+  residual_moran_p: {type: float64, nullable: true}
+  sample: {type: string}
+  method_version: {type: string}
+checks: [Index weights are non-negative and sum to one per domain., Retained measures have the expected sign and t >= 1.64 for at least one outcome., Standard errors
+    are HC3; residual Moran's I is reported because neighbouring communes are not independent.]

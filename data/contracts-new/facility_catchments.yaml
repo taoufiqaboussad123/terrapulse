@@ -1,0 +1,40 @@
+dataset: facility_catchments
+status: draft
+layer: gold
+file: facility_catchments.geoparquet
+path: data/lakehouse/gold/access_analytics/facility_catchments.geoparquet
+grain: One facility per analysis layer (health_primary, hospital, school_primary, school_lower_secondary, school_upper_secondary).
+key: [layer, facility_id]
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/access_analytics/build_access_gold.py
+  method_version: access_analytics_v0.2.0
+  population: WorldPop R2025A constrained 100 m, 2025
+  inputs: [ministry_health_facilities, school_roster, school_facilities, admin_areas, admin_boundaries, OpenStreetMap road network (ODbL)]
+  run_manifest: data/lakehouse/gold/access_analytics/manifest.json
+columns:
+  layer: {type: string}
+  travel_mode: {type: string}
+  facility_id: {type: string}
+  name: {type: string}
+  longitude: {type: float64}
+  latitude: {type: float64}
+  catchment_population: {type: float64, description: WorldPop population whose nearest facility of the layer this is}
+  catchment_mean_time_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240'}
+  shares_network_node: {type: boolean}
+  doctors: {type: float64, nullable: true}
+  paramedics: {type: float64, nullable: true}
+  beds: {type: float64, nullable: true}
+  category: {type: string, nullable: true}
+  catchment_population_per_doctor: {type: float64, nullable: true, description: WorldPop inhabitants per facility located in the unit}
+  commune_geo_id: {type: string}
+  method_version: {type: string}
+  geometry: {type: binary}
+checks: [Keys are unique., Population totals equal the WorldPop total of cells inside commune polygons., Coverage shares are within 0-100 and nested (15 <= 30 <=
+    60 minutes)., School distance fields are null where fewer than 50% of roster schools have coordinates., 'Travel times are theoretical free-flow times, not observed
+    availability.']
+geometry:
+  column: geometry
+  encoding: WKB
+  crs: OGC:CRS84
+  coordinate_order: [longitude, latitude]

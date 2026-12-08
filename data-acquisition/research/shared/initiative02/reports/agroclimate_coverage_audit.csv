@@ -1,0 +1,5 @@
+dataset,rows,expected_rows,duplicate_keys,missing_keys,unexpected_keys,boundary_versions,invalid_temperature_order,low_quality_rows
+era5_2001_2025_candidates,2400,2400,0,0,0,1,0.0,
+era5_2024_2024_candidates,96,96,0,0,0,1,0.0,
+modis_2001_2025_candidates,2400,2400,0,0,0,1,,45.0
+modis_2024_2024_candidates,96,96,0,0,0,1,,0.0

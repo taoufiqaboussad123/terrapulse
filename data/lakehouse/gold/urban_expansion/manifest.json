@@ -1,0 +1,279 @@
+{
+  "method_version": "urban_expansion_v0.1.0",
+  "status": "research_candidate",
+  "source": "GHSL R2023A, 1 km, Mollweide (JRC): GHS-BUILT-S, GHS-BUILT-V, GHS-POP, GHS-SMOD",
+  "epochs": {
+    "BUILT_S": [
+      1975,
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
+      2005,
+      2010,
+      2015,
+      2020,
+      2025,
+      2030
+    ],
+    "BUILT_V": [
+      1975,
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
+      2005,
+      2010,
+      2015,
+      2020,
+      2025,
+      2030
+    ],
+    "POP": [
+      1975,
+      1980,
+      1985,
+      1990,
+      2000,
+      2005,
+      2010,
+      2025,
+      2030
+    ],
+    "SMOD": [
+      1975,
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
+      2005,
+      2010,
+      2015,
+      2020,
+      2025,
+      2030
+    ]
+  },
+  "projected_epochs": [
+    2025,
+    2030
+  ],
+  "assumptions": {
+    "cell_built_threshold_m2": 20000,
+    "urban_smod_classes": ">= 21",
+    "smod_labels": {
+      "10": "water",
+      "11": "very_low_density_rural",
+      "12": "low_density_rural",
+      "13": "rural_cluster",
+      "21": "suburban",
+      "22": "semi_dense_urban",
+      "23": "dense_urban",
+      "30": "urban_centre"
+    },
+    "lcrpgr_period": "2010-2025",
+    "cell_assignment": "cell centre within commune polygon"
+  },
+  "ghsl_files": {
+    "GHS_BUILT_S_E1975_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 137475761
+    },
+    "GHS_BUILT_S_E1980_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 140297747
+    },
+    "GHS_BUILT_S_E1985_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 142668904
+    },
+    "GHS_BUILT_S_E1990_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 144694515
+    },
+    "GHS_BUILT_S_E1995_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 145692912
+    },
+    "GHS_BUILT_S_E2000_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 146576029
+    },
+    "GHS_BUILT_S_E2005_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 148148309
+    },
+    "GHS_BUILT_S_E2010_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 149485394
+    },
+    "GHS_BUILT_S_E2015_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 150989270
+    },
+    "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 152527564
+    },
+    "GHS_BUILT_S_E2025_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 153290977
+    },
+    "GHS_BUILT_S_E2030_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 153999281
+    },
+    "GHS_BUILT_V_E1975_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 147961812
+    },
+    "GHS_BUILT_V_E1980_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 150821557
+    },
+    "GHS_BUILT_V_E1985_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 153283519
+    },
+    "GHS_BUILT_V_E1990_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 155345294
+    },
+    "GHS_BUILT_V_E1995_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 156381083
+    },
+    "GHS_BUILT_V_E2000_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 157274128
+    },
+    "GHS_BUILT_V_E2005_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 158936241
+    },
+    "GHS_BUILT_V_E2010_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 160243321
+    },
+    "GHS_BUILT_V_E2015_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 161748089
+    },
+    "GHS_BUILT_V_E2020_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 163306022
+    },
+    "GHS_BUILT_V_E2025_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 164162429
+    },
+    "GHS_BUILT_V_E2030_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 164936159
+    },
+    "GHS_POP_E1975_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 297529739
+    },
+    "GHS_POP_E1980_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 301666645
+    },
+    "GHS_POP_E1985_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 306277912
+    },
+    "GHS_POP_E1990_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 309449770
+    },
+    "GHS_POP_E2000_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 312516037
+    },
+    "GHS_POP_E2005_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 315390340
+    },
+    "GHS_POP_E2010_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 317876163
+    },
+    "GHS_POP_E2025_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 323340844
+    },
+    "GHS_POP_E2030_GLOBE_R2023A_54009_1000_V1_0.zip": {
+      "release": "R2023A",
+      "bytes": 324363154
+    },
+    "GHS_SMOD_E1975_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 27038097
+    },
+    "GHS_SMOD_E1980_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 27432734
+    },
+    "GHS_SMOD_E1985_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 27819661
+    },
+    "GHS_SMOD_E1990_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 28153425
+    },
+    "GHS_SMOD_E1995_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 28357289
+    },
+    "GHS_SMOD_E2000_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 28517558
+    },
+    "GHS_SMOD_E2005_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 28735385
+    },
+    "GHS_SMOD_E2010_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 28962224
+    },
+    "GHS_SMOD_E2015_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 29185689
+    },
+    "GHS_SMOD_E2020_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 35853870
+    },
+    "GHS_SMOD_E2025_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 29624748
+    },
+    "GHS_SMOD_E2030_GLOBE_R2023A_54009_1000_V2_0.zip": {
+      "release": "R2023A",
+      "bytes": 29792213
+    }
+  },
+  "inputs": {
+    "data/lakehouse/silver/administrative_geography/tta-local-v1-bff6f82cc0895ee1/admin_boundaries.geoparquet": "31679861a7742765a333d62665c4facc7e7c1dedb2bf3a58ff34e292ce4c0a9a",
+    "data/lakehouse/silver/overture_maps/manual-ee16f00e790dc5db/tta_building.parquet": "26a67239bc112d7ce76bfb6bd699a90b1d863a3853e8f83d51d13391dc07ee5f",
+    "data/lakehouse/silver/overture_maps/manual-ee16f00e790dc5db/tta_place.parquet": "ecf2a12de89ca4a9e04c04aab09e7fa629ca731424cced395f4c8799a27e67c5",
+    "data/lakehouse/gold/access_analytics/commune_access_indicators.geoparquet": "acaad53fdb598c5d5b4740d523d13ae516faae85d1b082d545ef9e2b939b6f6f"
+  },
+  "totals": {
+    "built_km2_2020": 64.324986,
+    "population_ghsl_2025": 4266623.015361959
+  },
+  "rows": {
+    "communes": 146,
+    "commune_series": 1752,
+    "territories": 9,
+    "territory_series": 108,
+    "grid_cells": 4777
+  }
+}

@@ -1,0 +1,45 @@
+dataset: water_needs_fact_water_volume
+status: draft
+layer: gold
+file: fact_water_volume.parquet
+path: data/lakehouse/gold/water_needs/fact_water_volume.parquet
+grain: One zone and year observed.
+key:
+- zone_id
+- year
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/water_needs/build_water_needs.py
+  method_version: water_needs_v0.1.0
+  run_manifest: data/lakehouse/gold/water_needs/manifest.json
+columns:
+  zone_id:
+    type: string
+    description: 'Zone: a province, the region, or zone:tetouan-mdiq'
+  year:
+    type: int64
+    description: Calendar year
+  source_id:
+    type: string
+    description: Source document, see the README
+  produced_m3:
+    type: double
+    description: Water produced by ONEE in the zone, m3
+  delivered_m3:
+    type: double
+    description: Water sold by ONEE to its customers and to distributors, m3
+  population:
+    type: double
+    description: Mid-year population, interpolated between or extended from the censuses
+  litres_per_person_day:
+    type: double
+    description: Delivered water per inhabitant, litres per day
+  observation_type:
+    type: string
+    description: official for observed volumes, scenario for needs
+  method_version:
+    type: string
+    description: Method
+  run_id:
+    type: string
+    description: Build time, UTC

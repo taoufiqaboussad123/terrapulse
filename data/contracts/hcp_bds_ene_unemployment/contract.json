@@ -1,0 +1,128 @@
+{
+  "dataset_id": "hcp_bds_ene_unemployment",
+  "contract_version": "1.0.0",
+  "status": "approved",
+  "publication_allowed": true,
+  "schema_status": "approved_normalized_output",
+  "publisher": "Haut-Commissariat au Plan (HCP)",
+  "source_producer": "MAR_HCP ENQUETE NATIONALE SUR L'EMPLOI",
+  "source_indicator_id": "IMT_TXCH_02",
+  "description": "Annual ENE unemployment rate by province or prefecture and residence stratum.",
+  "grain": "One annual ENE unemployment rate by province or prefecture and residence stratum per reference period, source dimension combination and release.",
+  "frequency": "annual",
+  "geography": "Published province or prefecture. The audit covers eight TTA provinces and prefectures. Preserve the source Milieu codes and labels. A National label in this dimension is a residence stratum within the row geography.",
+  "observation_type": "official_survey_estimate",
+  "unit": "%",
+  "source_unit": "POURCENTAGE",
+  "unique_key": [
+    "year",
+    "territory_id",
+    "residence_id",
+    "source_release_id"
+  ],
+  "columns": {
+    "year": {
+      "type": "string",
+      "description": "Calendar reference year, YYYY.",
+      "nullable": false
+    },
+    "territory_id": {
+      "type": "string",
+      "description": "Indicator-scoped source option ID from BDS dimension Provinces/Préfectures.",
+      "nullable": false
+    },
+    "residence_id": {
+      "type": "string",
+      "description": "Indicator-scoped source option ID from BDS dimension Milieu.",
+      "nullable": false
+    },
+    "source_release_id": {
+      "type": "string",
+      "description": "Stable identifier of the archived source vintage or payload revision.",
+      "nullable": false
+    },
+    "value": {
+      "type": "double",
+      "description": "Numeric official survey estimate in %.",
+      "nullable": true
+    },
+    "raw_value": {
+      "type": "string",
+      "description": "Original source token when available.",
+      "nullable": true
+    },
+    "source_period": {
+      "type": "string",
+      "description": "Original period label in the source payload or bulletin.",
+      "nullable": false
+    },
+    "source_url": {
+      "type": "string",
+      "description": "Original BDS endpoint or documented source bulletin.",
+      "nullable": false
+    },
+    "source_sha256": {
+      "type": "string",
+      "description": "SHA-256 of the original response or document.",
+      "nullable": false
+    },
+    "source_locator": {
+      "type": "string",
+      "description": "Source observation key or bulletin page/table locator.",
+      "nullable": false
+    },
+    "published_at": {
+      "type": "string",
+      "description": "Verified release date in ISO 8601 format.",
+      "nullable": true
+    },
+    "retrieved_at": {
+      "type": "string",
+      "description": "Retrieval timestamp in ISO 8601 format.",
+      "nullable": false
+    },
+    "quality_status": {
+      "type": "string",
+      "description": "Review status or retained source reliability classification.",
+      "nullable": false
+    }
+  },
+  "source_dimensions": {
+    "territory_id": {
+      "id": 763,
+      "name": "Provinces/Préfectures"
+    },
+    "residence_id": {
+      "id": 1,
+      "name": "Milieu"
+    }
+  },
+  "missing_values": {
+    "value": "Preserve source blanks, unavailable or suppressed cells as null when retained, with the original token and status when available. Preserve valid zeros.",
+    "absent_rows": "Preserve gaps without interpolation or zero filling.",
+    "metadata": "Leave unknown release dates and vintages null."
+  },
+  "versioning": {
+    "contract_version": "Schema and semantic version.",
+    "source_release_id": "Use a verified source release identifier or a deterministic archived payload hash. Keep revisions separately.",
+    "snapshot_id": "Record the delivery snapshot ID and contract version in the publication manifest."
+  },
+  "source": {
+    "api_url": "https://bds.hcp.ma/api/v1/indicators/IMT_TXCH_02",
+    "inventory": "data-acquisition/research/shared/bds_hcp_api/pulling-indicators-inventory/hcp/inventory.tsv",
+    "audit": "data-acquisition/research/shared/economics/DATA_SOURCES_AUDIT_DR004.md",
+    "coverage_table": "data-acquisition/research/shared/economics/DATA_COVERAGE_DR004.csv"
+  },
+  "audited_coverage": {
+    "scope": "DR004_EXTENDED",
+    "period": "2017–2025",
+    "available": 146,
+    "expected": 216,
+    "missing": 70
+  },
+  "validation": [
+    "Require non-null unique keys, source indicator option IDs, valid periods and an archived source hash.",
+    "Require finite values where present. Require percentages in [0,100].",
+    "Qualify the 70 missing cells and preserve any published reliability flags. Keep the ENE method distinct from EMO and RGPH."
+  ]
+}

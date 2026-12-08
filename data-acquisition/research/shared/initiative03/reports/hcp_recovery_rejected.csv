@@ -1,0 +1,7 @@
+table_id,family,reason
+7c0f9dccad09e210_page_9_1,GROWTH,"Missing or ambiguous numeric segmentation; region=Tanger-Tetouan-Al Hoceima; row=4; raw=99 073 101 564 7,9 2,5 0,8 0,3"
+64dc8be42fcef05d_page_4_1,GDP,Only 11 regions recovered; missing=['fes']
+64dc8be42fcef05d_page_5_1,DCFM,Only 11 regions recovered; missing=['fes']
+64dc8be42fcef05d_page_6_1,SECTOR_VALUE,Only 11 regions recovered; missing=['fes']
+64dc8be42fcef05d_page_7_1,SECTOR_CONTRIBUTION,Sector contribution title requires verification
+64dc8be42fcef05d_page_8_1,SECTOR_STRUCTURE,Only 11 regions recovered; missing=['fes']

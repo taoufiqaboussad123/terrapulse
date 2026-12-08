@@ -1,0 +1,379 @@
+{
+  "dataset_id": "ipai_property",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "Bank Al-Maghrib / ANCFCC",
+  "grain": "One candidate published quarterly change per city, reference quarter, property category, indicator and unit.",
+  "geography": "Published city of Tanger. TANGER_CITY is an internal identifier with no province equivalence.",
+  "unique_key": [
+    "geo_type",
+    "geo_code",
+    "indicator",
+    "category",
+    "period",
+    "unit"
+  ],
+  "columns": {
+    "publisher": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Joint publishers, Bank Al-Maghrib and ANCFCC."
+    },
+    "indicator": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Published property price or transaction-count change. The metric code identifies quarter-over-quarter or year-over-year comparison."
+    },
+    "geo_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Published geography level, city."
+    },
+    "geo_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Local normalized city identifier. TANGER_CITY identifies Tanger in this snapshot."
+    },
+    "geography": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Retained city label."
+    },
+    "period": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Calendar reference quarter in YYYYQn format."
+    },
+    "category": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Published property category. The all category is a published aggregate."
+    },
+    "value": {
+      "type": "double",
+      "nullable": true,
+      "description": "Signed percentage change on the comparison basis encoded in the indicator."
+    },
+    "unit": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Normalized unit, percent."
+    },
+    "published_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Exact source release date in ISO 8601 format when verified."
+    },
+    "observation_type": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Origin classification for an official observation pending review."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Extraction and review status."
+    },
+    "sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the representative IPAI bulletin."
+    },
+    "source_url": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Bulletin URL when available."
+    },
+    "source_title": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Bulletin title from the historical archive when available."
+    },
+    "source_page": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Page locator recorded by the extraction."
+    },
+    "source_line": {
+      "type": "double",
+      "nullable": true,
+      "description": "Line locator in the historical extraction when available."
+    },
+    "source_dataset": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Identifier of the source extraction dataset."
+    },
+    "source_record_index": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Record index in the source extraction dataset."
+    },
+    "observation_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Deterministic identifier used to join the snapshot to its provenance."
+    },
+    "source_record_count": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Count of extraction records in the Initiative 02 provenance table. Null for Initiative 03 rows, which use the separate recovery provenance."
+    },
+    "source_document": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Filename or document label from the initial extraction when available."
+    },
+    "raw_value": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Original extracted token when available, including missing-value markers."
+    },
+    "block_id": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Identifier of the extracted table block when available."
+    },
+    "layout": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Historical IPAI table layout identifier."
+    },
+    "category_line": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Line position of the property category label in the extracted block."
+    }
+  },
+  "indicator_units": {
+    "property_price_qoq": "%",
+    "property_transactions_qoq": "%",
+    "property_price_yoy": "%"
+  },
+  "categories": [
+    "all",
+    "apartment",
+    "house",
+    "villa",
+    "urban_land",
+    "commercial_premises",
+    "office"
+  ],
+  "missing_values": {
+    "value": "Keep source dashes and suppressed or unavailable values as null. Preserve the original token where available.",
+    "absent_rows": "Leave missing quarters and category combinations absent. Do not impute.",
+    "metadata": "Leave publication dates null until verified."
+  },
+  "versioning": {
+    "contract_version": "Version of this schema and its semantics.",
+    "source_release_id": "Proposed identifier for a distinct joint IPAI bulletin release. Reconcile release identities and revision history before requiring it.",
+    "snapshot_id": "Identifier for a packaged Parquet delivery. Record it alongside the contract version in future delivery manifests.",
+    "release_selection": "Preserve conflicting extractions for review. Validate the applicable comparison basis and disclosure thresholds before combining historical vintages."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-and-03-2026-11-26",
+    "path": "data/lakehouse/silver/bam_ancfcc/finance/finance_consolidated_candidates.parquet",
+    "row_filter": {
+      "column": "geo_type",
+      "values": [
+        "city"
+      ]
+    },
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "source_manifest": "data-acquisition/research/shared/initiative02/reports/historical_document_manifest.json",
+    "coverage_audit": "data-acquisition/research/shared/initiative02/reports/economic_temporal_coverage.csv",
+    "observation_provenance": "data/lakehouse/silver/bam_ancfcc/finance/finance_observation_provenance.parquet",
+    "physical_type_exceptions": {
+      "published_at": "null"
+    },
+    "parser_evidence": "data-acquisition/research/shared/initiative02/reports/ipai_parser_reconciliation.csv",
+    "complement_provenance": {
+      "path": "data/lakehouse/silver/bam_ancfcc/finance/ipai_recovery_provenance.parquet",
+      "rows": 182,
+      "sha256": "3daf7e981dbcc440948f960b128eee4e944ad8ab27959194f42f5f7f3ad0e4ce",
+      "reconciliation": "Use the business key and source locators. Retain the conflict marker.",
+      "research_path": "data-acquisition/research/shared/initiative03/staging/ipai/ipai_recovery_provenance.parquet"
+    },
+    "source_snapshots": [
+      "initiative02-2026-11-26",
+      "initiative03-2026-11-26"
+    ],
+    "complement_rows": 182,
+    "rows": 504,
+    "sha256": "78eaf3046727d21e67e1907b404e1bf05dfeb4cac79c01cfcb0a6afd279bf894"
+  },
+  "validation": [
+    "Require unique non-null keys, a registered metric and category, percent units and a valid calendar quarter.",
+    "Require finite values when present. Keep the published signs and the published all aggregate.",
+    "Before approval, visually reconcile historical and recent Tanger table blocks, confirm comparison basis and disclosure thresholds, and count missing quarters per category and metric.",
+    "Reconcile Initiative 02 counts by observation_id and Initiative 03 records through the recovery provenance documented in the snapshot."
+  ],
+  "candidate_complement": {
+    "reference_snapshot": {
+      "path": "data-acquisition/research/shared/initiative03/staging/ipai/ipai_complement_candidates.parquet",
+      "rows": 182,
+      "sha256": "0ebde3ef079c96699667bc1c65ab7cac4a93142072ebe99250758069bd892e5d",
+      "snapshot_id": "initiative03-2026-11-26",
+      "status": "research_candidate",
+      "observation_provenance": {
+        "path": "data-acquisition/research/shared/initiative03/staging/ipai/ipai_recovery_provenance.parquet",
+        "rows": 182,
+        "sha256": "3daf7e981dbcc440948f960b128eee4e944ad8ab27959194f42f5f7f3ad0e4ce",
+        "reconciliation": "Use the business key and source locators. Retain the conflict marker."
+      }
+    },
+    "business_key": [
+      "geo_type",
+      "geo_code",
+      "period",
+      "indicator",
+      "category",
+      "unit"
+    ],
+    "columns": {
+      "publisher": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Publisher of the source measure."
+      },
+      "geo_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source reporting geography type."
+      },
+      "geo_code": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Source-scoped identifier for the reporting geography."
+      },
+      "geography": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Readable reporting geography as retained by the extraction."
+      },
+      "period": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized reference period."
+      },
+      "indicator": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Metric code from the indicator unit registry."
+      },
+      "category": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Published property category. The all category is a published aggregate."
+      },
+      "value": {
+        "type": "double",
+        "nullable": true,
+        "description": "Value in the registered unit."
+      },
+      "raw_value": {
+        "type": "large_string",
+        "nullable": true,
+        "description": "Original value token retained by the extraction."
+      },
+      "unit": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Normalized unit from the indicator unit registry."
+      },
+      "layout": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Historical IPAI table layout identifier."
+      },
+      "source_url": {
+        "type": "large_string",
+        "nullable": true,
+        "description": "URL of the original source document when available."
+      },
+      "sha256": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "SHA-256 of the source document."
+      },
+      "source_page": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Page locator in the primary source document."
+      },
+      "source_line": {
+        "type": "int64",
+        "nullable": true,
+        "description": "Line locator when retained by the extraction."
+      },
+      "category_line": {
+        "type": "int64",
+        "nullable": false,
+        "description": "Line position of the property category label in the extracted block."
+      },
+      "block_id": {
+        "type": "large_string",
+        "nullable": true,
+        "description": "Identifier of the extracted historical table block."
+      },
+      "published_at": {
+        "type": "null",
+        "nullable": true,
+        "description": "Exact publication date when verified."
+      },
+      "observation_type": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Classification of the value as reported, extracted or derived."
+      },
+      "quality_status": {
+        "type": "large_string",
+        "nullable": false,
+        "description": "Review or quality status retained by the delivery."
+      }
+    },
+    "indicator_units": {
+      "property_price_qoq": "%",
+      "property_price_yoy": "%",
+      "property_transactions_qoq": "%"
+    },
+    "value_null_count": 11,
+    "validation": [
+      "Keep QoQ and YoY and category distinct; nulls as published; no index level.",
+      "The complement adds property_price_yoy as a signed percentage change. Verify comparable definitions and disclosure rules before consolidation.",
+      "Confirm overlapping keys against the actual Silver snapshot before consolidation. Reconcile candidate schema differences with the existing output contract."
+    ],
+    "examples": [
+      {
+        "kind": "reference_snapshot_row",
+        "row": {
+          "publisher": "Bank Al-Maghrib / ANCFCC",
+          "geo_type": "city",
+          "geo_code": "TANGER_CITY",
+          "geography": "Tanger",
+          "period": "2024Q2",
+          "indicator": "property_price_qoq",
+          "category": "apartment",
+          "value": -0.2,
+          "raw_value": "-0,2",
+          "unit": "%",
+          "layout": "price_transactions_qoq",
+          "source_url": "https://www.ancfcc.gov.ma/media/ipai/ipai-t2-2024-fr.pdf",
+          "sha256": "954862a8591f136d90b5c388878c0b07a6b80491abe2123acec200cd246fe932",
+          "source_page": 4,
+          "source_line": 39,
+          "category_line": 40,
+          "block_id": "954862a8591f136d_p4_l43",
+          "published_at": null,
+          "observation_type": "official_candidate",
+          "quality_status": "pending_visual_review"
+        }
+      }
+    ],
+    "silver_integration": {
+      "path": "data/lakehouse/silver/bam_ancfcc/finance/finance_consolidated_candidates.parquet",
+      "rows_added": 182
+    }
+  }
+}

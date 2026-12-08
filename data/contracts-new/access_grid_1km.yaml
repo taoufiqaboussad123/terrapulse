@@ -1,0 +1,39 @@
+dataset: access_grid_1km
+status: draft
+layer: gold
+file: access_grid_1km.parquet
+path: data/lakehouse/gold/access_analytics/access_grid_1km.parquet
+grain: One populated 1 km cell (UTM 30N block of WorldPop 100 m cells).
+key: [cell_longitude, cell_latitude]
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/access_analytics/build_access_gold.py
+  method_version: access_analytics_v0.2.0
+  population: WorldPop R2025A constrained 100 m, 2025
+  inputs: [ministry_health_facilities, school_roster, school_facilities, admin_areas, admin_boundaries, OpenStreetMap road network (ODbL)]
+  run_manifest: data/lakehouse/gold/access_analytics/manifest.json
+columns:
+  longitude: {type: float64, description: Population-weighted longitude of the cell}
+  latitude: {type: float64, description: Population-weighted latitude of the cell}
+  population: {type: float64}
+  commune_geo_id: {type: string}
+  health_primary_time_min: {type: float64, description: 'Population-weighted mean travel time in minutes, capped at 240; null for school layers where schools lack
+      coordinates'}
+  health_primary_walk_time_min: {type: float64, description: 'Population-weighted mean travel time in minutes, capped at 240; null for school layers where schools
+      lack coordinates'}
+  hospital_time_min: {type: float64, description: 'Population-weighted mean travel time in minutes, capped at 240; null for school layers where schools lack coordinates'}
+  school_any_time_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240; null for school layers where
+      schools lack coordinates'}
+  school_primary_time_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240; null for school layers where
+      schools lack coordinates'}
+  school_lower_secondary_time_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240; null for school layers
+      where schools lack coordinates'}
+  school_upper_secondary_time_min: {type: float64, nullable: true, description: 'Population-weighted mean travel time in minutes, capped at 240; null for school layers
+      where schools lack coordinates'}
+  cell_longitude: {type: float64, description: Longitude of the centre of the 1 km block}
+  cell_latitude: {type: float64, description: Latitude of the centre of the 1 km block}
+  cell_size_m: {type: int64, description: Side of the square block in metres (UTM 30N)}
+  method_version: {type: string}
+checks: [Keys are unique., Population totals equal the WorldPop total of cells inside commune polygons., Coverage shares are within 0-100 and nested (15 <= 30 <=
+    60 minutes)., School distance fields are null where fewer than 50% of roster schools have coordinates., 'Travel times are theoretical free-flow times, not observed
+    availability.']

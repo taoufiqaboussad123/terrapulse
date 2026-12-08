@@ -1,0 +1,87 @@
+dataset: growth_cells_100m
+status: draft
+layer: gold
+file: growth_cells_100m.parquet
+path: data/lakehouse/gold/urban_growth_outlook/growth_cells_100m.parquet
+grain: One 100 m GHSL cell (Mollweide) that becomes urban in at least one scenario and holds few or no buildings today.
+key:
+- lon1
+- lat1
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  publisher: European Commission, Joint Research Centre (GHSL R2023A); ESA WorldCover consortium; Overture Maps Foundation
+  built_by: data-acquisition/research/shared/urban_expansion/build_growth_outlook.py
+  method_version: urban_growth_outlook_v0.2.0
+  inputs:
+  - GHS-BUILT-S R2023A, 100 m, Mollweide, tile R5_C18
+  - ESA WorldCover 2021 v200, 10 m
+  - Copernicus DEM GLO-30, 30 m
+  - overture_tta_buildings
+  - admin_areas
+  - admin_boundaries
+  observation_period: 2000-2020 (directions); projections to 2030 and 2040; land cover 2021
+  run_manifest: data/lakehouse/gold/urban_growth_outlook/manifest.json
+observation_kind: Scenario, not an observation or an official forecast
+columns:
+  commune_geo_id:
+    type: string
+  lon1:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  lat1:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  lon2:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  lat2:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  lon3:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  lat3:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  lon4:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  lat4:
+    type: float64
+    description: Cell corner, degrees (EPSG:4326), drawn in order 1 to 4
+  ghsl_2030:
+    type: bool
+    description: In GHSL's 2030 projection
+  trend_2030:
+    type: bool
+    description: In the trend scenario to 2030
+  trend_2040:
+    type: bool
+    description: In the trend scenario to 2040 (contains trend_2030)
+  slope_deg:
+    type: float32
+    description: 'Mean slope of the cell in degrees, from the Copernicus DEM (surface model: includes trees and buildings)'
+  trees_ha:
+    type: float32
+    description: WorldCover 2021 class inside the cell
+  shrubland_ha:
+    type: float32
+    description: WorldCover 2021 class inside the cell
+  grassland_ha:
+    type: float32
+    description: WorldCover 2021 class inside the cell
+  cropland_ha:
+    type: float32
+    description: WorldCover 2021 class inside the cell
+  wetland_ha:
+    type: float32
+    description: WorldCover 2021 class inside the cell
+  geography_vintage:
+    type: string
+  method_version:
+    type: string
+checks:
+- Keys are unique.
+- Commune, province and region totals agree for every scenario.
+- trend_2040 contains trend_2030.
+- Trend cells are never steeper than the limit recorded in the manifest.

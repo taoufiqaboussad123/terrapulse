@@ -1,0 +1,40 @@
+dataset: water_agriculture_bridge_lineage
+status: draft
+layer: gold
+file: bridge_lineage.parquet
+path: data/lakehouse/gold/water_agriculture/bridge_lineage.parquet
+grain: One Gold table and one source it was built from.
+key:
+- table_name
+- source_id
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma and the level 8 river basins that touch it
+  built_by: data-acquisition/research/shared/water_agriculture/build_gold.py
+  method_version: water_agriculture_v0.1.0
+  run_manifest: data/lakehouse/gold/water_agriculture/manifest.json
+observation_kind: Reference
+columns:
+  table_name:
+    type: string
+    description: Gold table
+  source_id:
+    type: string
+    description: Source, key to fact_source_health
+  source_release_id:
+    type: string
+    description: sha256 over the list of input file hashes of the source
+  files:
+    type: int64
+    description: Input files
+  bytes:
+    type: int64
+    description: Input size
+  first_folder:
+    type: string
+    description: Folder of the first input file
+  method_version:
+    type: string
+    description: Version of the calculation
+  run_id:
+    type: string
+    description: Build time, UTC

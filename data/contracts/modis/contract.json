@@ -1,0 +1,150 @@
+{
+  "dataset_id": "modis",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "publisher": "NASA",
+  "grain": "One monthly MODIS vegetation aggregate per candidate province and boundary version.",
+  "geography": "Eight candidate TTA province boundaries. Verify polygon compatibility before joining to other sources.",
+  "unique_key": [
+    "province_code",
+    "period",
+    "boundary_sha256"
+  ],
+  "columns": {
+    "province_code": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Candidate province identifier tied to the boundary file."
+    },
+    "province_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Candidate province name retained by the extraction."
+    },
+    "dataset": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Short identifier for the acquisition adapter output."
+    },
+    "collection_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source Earth Engine collection identifier."
+    },
+    "year": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Calendar year of the aggregate."
+    },
+    "month": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Calendar month number."
+    },
+    "period": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Calendar month identifier in YYYY-MM format."
+    },
+    "source_image_count": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Number of source images selected for the month."
+    },
+    "spatial_scale_m": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Nominal reduction scale in metres."
+    },
+    "boundary_sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "SHA-256 of the exact GeoJSON used to reduce source pixels."
+    },
+    "method_version": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Version of the spatial and temporal aggregation method."
+    },
+    "retrieved_at": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Recorded retrieval timestamp in ISO 8601 format."
+    },
+    "source_available_at": {
+      "type": "large_string",
+      "nullable": true,
+      "description": "Verified source availability timestamp in ISO 8601 format."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review status of the candidate aggregate."
+    },
+    "ndvi_mean": {
+      "type": "double",
+      "nullable": true,
+      "description": "Mean valid normalized difference vegetation index."
+    },
+    "evi_mean": {
+      "type": "double",
+      "nullable": true,
+      "description": "Mean valid enhanced vegetation index."
+    },
+    "valid_pixel_fraction": {
+      "type": "double",
+      "nullable": true,
+      "description": "Combined spatial and temporal fraction of valid pixels."
+    },
+    "valid_pixel_pct": {
+      "type": "double",
+      "nullable": true,
+      "description": "Valid pixel fraction expressed as a percentage."
+    },
+    "pixel_quality_class": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "HIGH at 80% or above, MODERATE at 50% to below 80%, LOW below 50%."
+    },
+    "feature_eligible_candidate": {
+      "type": "bool",
+      "nullable": false,
+      "description": "Provisional flag for a usable aggregate with at least 50% valid pixels."
+    }
+  },
+  "field_units": {
+    "ndvi_mean": "index",
+    "evi_mean": "index",
+    "valid_pixel_pct": "%",
+    "valid_pixel_fraction": "fraction"
+  },
+  "missing_values": {
+    "metrics": "Keep unavailable aggregates null, flag them MISSING with eligibility false, and preserve LOW observations and coverage gaps.",
+    "metadata": "Leave unknown source availability null. Verify availability before using the data as of a historical forecast date."
+  },
+  "versioning": {
+    "contract_version": "Version of the schema and its semantics.",
+    "snapshot_id": "Identifier of the packaged data delivery. Record the contract version alongside it.",
+    "source_release_id": "Use the collection ID and method version to identify the input product and aggregation. Record input image IDs and upstream release details when available.",
+    "revision_policy": "Keep geography and method versions explicit. Review changes before comparing or joining snapshots."
+  },
+  "reference_snapshot": {
+    "snapshot_id": "initiative02-2026-11-26",
+    "path": "data/lakehouse/silver/nasa/modis/modis_2001_2025_quality_flagged.parquet",
+    "catalog": "data-acquisition/research/shared/initiative02/DELIVERY_DATASET_CATALOG.csv",
+    "boundaries": "data-acquisition/research/shared/initiative02/staging/geography/tta_provinces_candidates.geojson",
+    "boundary_manifest": "data-acquisition/research/shared/initiative02/reports/geography_manifest.json",
+    "collection": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD13Q1",
+    "quality_audit": "data-acquisition/research/shared/initiative02/reports/modis_quality_by_province.csv",
+    "physical_type_exceptions": {
+      "source_available_at": "null"
+    }
+  },
+  "validation": [
+    "Require non-null unique keys and declared field types.",
+    "Verify the boundary file hash, calendar fields and the collection and method version. Evaluate geographic compatibility before approval.",
+    "Use MODIS/061/MOD13Q1 at 250 m. Assign each 16-day composite to its start month. Keep SummaryQA=0 pixels with both raw indices in [-2000,10000], scale by 0.0001, average valid composites by pixel, then average spatially.",
+    "Check both indices in [-0.2,1], fraction in [0,1], percent equal to 100 times fraction, and quality and eligibility flags against their thresholds. Keep LOW rows in the dataset."
+  ]
+}

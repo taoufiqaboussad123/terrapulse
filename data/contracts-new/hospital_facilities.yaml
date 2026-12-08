@@ -1,0 +1,71 @@
+dataset: hospital_facilities
+status: draft
+file: hospital_facilities.geoparquet
+grain: One Ministry hospital listing or OSM hospital object per source release.
+key: [source_dataset, source_release_id, source_facility_id]
+
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  sources:
+    carte_sanitaire:
+      publisher: Morocco Ministry of Health and Social Protection
+      source: data/raw/carte_sanitaire_2025/ws_etab_csv.ashx
+      observation_period: "2025-03"
+      release_date: null
+      categories: [HIR, HP, HPr, HPsyP, HPsyR, HR, CPU]
+    osm:
+      publisher: OpenStreetMap contributors
+      license: ODbL
+      source: x.json
+      layer: elements
+      selection: Hospital-classified objects in the archived regional research extract.
+      snapshot_utc: "2026-11-30T23:27:36Z"
+      supplemental_source: etablissements-sante-osm.csv
+      supplemental_snapshot_date: null
+
+columns:
+  source_dataset: {type: string}
+  source_release_id: {type: string}
+  source_facility_id: {type: string}
+  source_row_ref: {type: string}
+  observation_period: {type: string}
+  source_category: {type: string}
+  coordinate_method: {type: string}
+  geo_match_method: {type: string}
+  facility_name: {type: string, nullable: true}
+  name_fr: {type: string, nullable: true}
+  name_ar: {type: string, nullable: true}
+  source_category_code: {type: string, nullable: true}
+  source_network: {type: string, nullable: true}
+  source_region: {type: string, nullable: true}
+  source_province: {type: string, nullable: true}
+  source_delegation: {type: string, nullable: true}
+  source_commune: {type: string, nullable: true}
+  source_health_district: {type: string, nullable: true}
+  source_region_code: {type: string, nullable: true}
+  source_province_code: {type: string, nullable: true}
+  source_commune_code: {type: string, nullable: true}
+  source_health_district_code: {type: string, nullable: true}
+  source_city: {type: string, nullable: true}
+  source_street: {type: string, nullable: true}
+  candidate_province_code: {type: string, nullable: true}
+  geo_id: {type: string, nullable: true}
+  geography_vintage: {type: string, nullable: true}
+  supplemental_source_ref: {type: string, nullable: true}
+  longitude: {type: float64, nullable: true}
+  latitude: {type: float64, nullable: true}
+  geometry: {type: binary, nullable: true}
+
+geometry:
+  column: geometry
+  encoding: WKB
+  types: [Point]
+  crs: OGC:CRS84
+  coordinate_order: [longitude, latitude]
+
+checks:
+  - Source keys are unique and required fields are populated.
+  - The reviewed source snapshots yield 23 Ministry listings and 64 OSM objects.
+  - Coordinates are paired and in range. Geometry matches the coordinates or is null with them.
+  - Geography IDs and vintages are paired. This candidate leaves both null pending verification.
+  - Candidate province codes are research polygon assignments and are kept separately from original source codes.

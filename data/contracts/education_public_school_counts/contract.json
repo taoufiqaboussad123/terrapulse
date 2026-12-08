@@ -1,0 +1,73 @@
+{
+  "dataset_id": "education_public_school_counts",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "grain": "One published public-school count per province or prefecture, reference year, school level and source release.",
+  "unique_key": [
+    "source_dataset",
+    "source_release_id",
+    "source_geo_ref",
+    "reference_year",
+    "school_level"
+  ],
+  "columns": {
+    "source_dataset": {
+      "type": "string",
+      "nullable": false,
+      "description": "Identifier for the publisher and source table or export."
+    },
+    "source_release_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Version in an acquisition manifest linking the original file or response, checksum, retrieval and known dates."
+    },
+    "source_row_ref": {
+      "type": "string",
+      "nullable": false,
+      "description": "Row, feature or record locator in the archived source."
+    },
+    "source_geo_ref": {
+      "type": "string",
+      "nullable": false,
+      "description": "Published province or prefecture identifier, retained verbatim."
+    },
+    "geography_vintage": {
+      "type": "string",
+      "nullable": true,
+      "description": "Vintage of the verified administrative geography assignment."
+    },
+    "geo_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Most detailed verified unit. Join to administrative_geography using geography_vintage and geo_id."
+    },
+    "geo_match_method": {
+      "type": "string",
+      "nullable": false,
+      "description": "One of verified_source_mapping, point_in_polygon, unresolved."
+    },
+    "reference_year": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Year reported by the publisher."
+    },
+    "school_level": {
+      "type": "string",
+      "nullable": false,
+      "description": "One of total, primary, lower_secondary, upper_secondary."
+    },
+    "school_count": {
+      "type": "int64",
+      "nullable": true,
+      "description": "Published number of public schools."
+    }
+  },
+  "missing_values": "Preserve unavailable values as null. Preserve reported zeros.",
+  "validation": [
+    "Enforce declared types, nullability and unique key.",
+    "Require source_geo_ref. Where resolved, require a province or prefecture, with geo_id and geography_vintage populated together.",
+    "Require nonnegative counts. Compare total to the sum of the three levels when all four are reported.",
+    "Select either the published total or the relevant component levels for aggregation."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version": "tta-74a81fc5ef9ccd29",
+  "inputs": {
+    "data/raw/carte_sanitaire_2025/ws_etab_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_etab_csv.ashx",
+      "sha256": "261c967a7335b4280122ff77be051fd47ce168e521ac5483cf467c4702b974d6"
+    },
+    "data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx",
+      "sha256": "21f8e85f6a052fe4c51b9126cd0b6d53dad658b74f43ae56204867a2e2377367"
+    },
+    "data/raw/carte_sanitaire_2025/ws_etab_ressp.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_etab_ressp.ashx",
+      "sha256": "b96bceb36cca1f15bef6ad0ab6ec3159bb351ede16f183efba4d077eaa34a090"
+    },
+    "data/raw/carte_sanitaire_2025/ws_etab_plat_tech.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_etab_plat_tech.ashx",
+      "sha256": "ddf3b3ddb8a6c3fab6a3fec4515873132a05a95c61fc45babd1e0673a932ed97"
+    },
+    "data/raw/carte_sanitaire_2025/ws_equip_biom.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_equip_biom.ashx",
+      "sha256": "50a5ee4951e266863a8cf7706ee684bc3696725b261bb62a52b2ae52c16d7a77"
+    },
+    "data/raw/carte_sanitaire_2025/ws_moy_mob.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_moy_mob.ashx",
+      "sha256": "3c7798151cc56239d0386627e88b90d3d033fd1f3b7347a80f4b5ad19f50b187"
+    },
+    "data/raw/carte_sanitaire_2025/ws_rh_med_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_rh_med_csv.ashx",
+      "sha256": "22afd398802e847f1e254bbb90c8a83eb7a0a89ec6f6d9649730c4f16bfd4503"
+    },
+    "data/raw/carte_sanitaire_2025/ws_rh_paramed_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_rh_paramed_csv.ashx",
+      "sha256": "1a45e5bf2d13b1ffff92b663066bf291e7f302d0c994e8f68be93b30bcd54582"
+    },
+    "data/raw/carte_sanitaire_2025/ws_rh_administratif_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_rh_administratif_csv.ashx",
+      "sha256": "1315228c566469b0949588c5ab68ad3391824bcc5f826b636ab989d3f08c2de3"
+    },
+    "data/raw/carte_sanitaire_2025/ws_rh_technique_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_rh_technique_csv.ashx",
+      "sha256": "2f1b140b0ec8a9b8939f06a1eabd2c8bd82b0fc577bcd776b29d00fdf38fe327"
+    },
+    "contract": {
+      "path": "data/contracts-new/ministry_health_facilities.yaml",
+      "sha256": "5b0dfe6b3a029ebda6e7b3e71ee6c5269d155dc5ba17b9fc0c98d98a5962165b"
+    },
+    "view": {
+      "path": "data/sql/views/health/ministry_health_facilities.sql",
+      "sha256": "4702410f79e4439760aa1ad0620c20f5a803c318848c3d8eed127573f48526b5"
+    },
+    "builder": {
+      "path": "data-acquisition/research/shared/hospital_facilities/build.py",
+      "sha256": "45e271bddcf045bae86c2418bc78979fb712fad06197913934601c9263891972"
+    }
+  },
+  "provenance": {
+    "coverage": "Tanger\u2013T\u00e9touan\u2013Al Hoce\u00efma",
+    "sources": {
+      "carte_sanitaire": {
+        "publisher": "Morocco Ministry of Health and Social Protection",
+        "source": "data/raw/carte_sanitaire_2025/ws_etab_csv.ashx",
+        "locality_reference": "data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx",
+        "observation_period": "2025-03",
+        "release_date": null,
+        "selection": "All regional listings across all networks."
+      }
+    }
+  },
+  "output_sha256": "108437666cc37a71b4936bcc4e5df5b41e279346a651d6fe3ae916b6d72a5490",
+  "validation": {
+    "source_counts": {
+      "carte_sanitaire": 365
+    },
+    "missing_geometry": 1,
+    "unresolved_geography": 365,
+    "duckdb_view": "health.ministry_health_facilities",
+    "network_counts": {
+      "RESSP": 299,
+      "RH": 46,
+      "REMS": 19,
+      "RISUM": 1
+    },
+    "detail_rows": {
+      "primary_care": 227,
+      "technical_services": 202,
+      "biomedical_equipment": 178,
+      "mobility_resources": 86,
+      "medical_staff": 568,
+      "paramedical_staff": 958,
+      "administrative_staff": 52,
+      "technical_staff": 127
+    }
+  }
+}

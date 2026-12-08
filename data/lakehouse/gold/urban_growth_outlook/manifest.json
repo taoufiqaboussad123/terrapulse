@@ -1,0 +1,118 @@
+{
+  "method_version": "urban_growth_outlook_v0.2.0",
+  "status": "research_candidate",
+  "geography_vintage": "tta-local-v1-bff6f82cc0895ee1",
+  "source": "GHS-BUILT-S R2023A, 100 m (JRC); Overture buildings; ESA WorldCover 2021 v200; Copernicus DEM GLO-30",
+  "land_cover": "ESA WorldCover 2021 v200, 10 m",
+  "past_period": [
+    2000,
+    2020
+  ],
+  "models_averaged": 10,
+  "scenarios": {
+    "ghsl_2030": "GHSL's own 2030 projection",
+    "trend_2030": "2000-2020 pace of each province continued to 2030, placed by the growth model",
+    "trend_2040": "Same, continued to 2040 (includes the 2030 cells)"
+  },
+  "assumptions": {
+    "urban_cell_built_share_pct": 10.0,
+    "town_min_ha_2000": 30,
+    "town_reach_m": 3000,
+    "arrow_min_share_pct": 12.5,
+    "typical_built_share_of_new_cell_pct": 14.540936279296876,
+    "already_built": "Overture footprints cover at least 10% of the cell",
+    "green_classes": {
+      "trees": [
+        10,
+        95
+      ],
+      "shrubland": [
+        20
+      ],
+      "grassland": [
+        30
+      ],
+      "cropland": [
+        40
+      ],
+      "wetland": [
+        90
+      ]
+    }
+  },
+  "slope": {
+    "limit_deg": 17.09360694885254,
+    "limit_rule": "99th percentile of the cells urbanised 2000-2020",
+    "land_above_limit_pct": 36.123541477894946,
+    "median_deg": {
+      "region": 13.576146125793457,
+      "urbanised_2000_2020": 4.242991924285889,
+      "ghsl_2030": 4.3985748291015625,
+      "trend_2030": 4.0628790855407715,
+      "trend_2040": 4.135860443115234
+    },
+    "cells_above_limit": {
+      "ghsl_2030": 77,
+      "trend_2030": 0,
+      "trend_2040": 0
+    }
+  },
+  "validation": {
+    "train": "2000-2010",
+    "test": "2010-2020",
+    "new_urban_ha_test": 3088,
+    "model": {
+      "hits": 1277,
+      "hit_rate_pct": 41.35362694300518,
+      "figure_of_merit_pct": 26.066544192692387,
+      "within_300m_pct": 83.0958549222798
+    },
+    "model_without_slope": {
+      "hits": 1265,
+      "hit_rate_pct": 40.965025906735754,
+      "figure_of_merit_pct": 25.758501323559358,
+      "within_300m_pct": 82.7720207253886
+    },
+    "baseline_nearest_to_urban_edge": {
+      "hits": 422,
+      "hit_rate_pct": 13.66580310880829,
+      "figure_of_merit_pct": 7.334028501911714,
+      "within_300m_pct": 57.189119170984455
+    },
+    "baseline_random_within_500m_of_urban": {
+      "hits": 90,
+      "hit_rate_pct": 2.9145077720207255,
+      "figure_of_merit_pct": 1.4788038120276044,
+      "within_300m_pct": 27.849740932642487
+    }
+  },
+  "totals": {
+    "new_urban_ha_2000_2020": 7723,
+    "assigned_to_a_town_ha": 5600
+  },
+  "inputs": {
+    "data/lakehouse/silver/administrative_geography/tta-local-v1-bff6f82cc0895ee1/admin_boundaries.geoparquet": "31679861a7742765a333d62665c4facc7e7c1dedb2bf3a58ff34e292ce4c0a9a",
+    "data/lakehouse/silver/overture_maps/manual-ee16f00e790dc5db/tta_building.parquet": "26a67239bc112d7ce76bfb6bd699a90b1d863a3853e8f83d51d13391dc07ee5f",
+    "GHS_BUILT_S_E1975_GLOBE_R2023A_54009_100_V1_0_R5_C18.zip": "efe756fea1cf8e004c2c41639a2d2da3655aca612186b7ee9945bb63e37787cd",
+    "GHS_BUILT_S_E1990_GLOBE_R2023A_54009_100_V1_0_R5_C18.zip": "21a47b1298425944aabb3f9f3d76c6b2322734dc91204728b55a61d22f8e62e7",
+    "GHS_BUILT_S_E2000_GLOBE_R2023A_54009_100_V1_0_R5_C18.zip": "0cca20d339b4442d56796bdde784eeec655325164b12a301e4cdafef3ca8c491",
+    "GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100_V1_0_R5_C18.zip": "74982f0e7b2f0bd205b0fe5f5cd2d4549cfbcce389b69ce0c6729e9dc3a5b4a4",
+    "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R5_C18.zip": "ab381fa4aabf58d4a50e8991ec8a01e716c3082cf28da196be394058b400e191",
+    "GHS_BUILT_S_E2030_GLOBE_R2023A_54009_100_V1_0_R5_C18.zip": "d9c4f808049e9bb1676cf38b6876aa8cec551a05303656fd52d4466625a04afa",
+    "ESA_WorldCover_10m_2021_v200_N33W006_Map.tif": "9af7a063b715f6d7e15af46820fbda9cd7ce47aa5f3f720ac08c64d9ff037f13",
+    "ESA_WorldCover_10m_2021_v200_N33W009_Map.tif": "69ae4b183296853c097eb7dc31d834e853b01f80f00c11568eeeb13d0a950864",
+    "Copernicus_DSM_COG_10_N34_00_W004_00_DEM.tif": "05a5b30a193ca2eea717c56beb72f2102d8d55b08b3477da5dd805e5dc5f0f90",
+    "Copernicus_DSM_COG_10_N34_00_W005_00_DEM.tif": "a8c8b3744bb6d0c26d51d45440a8e8249a54d0f8a0d33f01d8f22473936f2519",
+    "Copernicus_DSM_COG_10_N34_00_W006_00_DEM.tif": "e51c43b2a8d16000928d88a2b3a8be9f6b69ebaef0be74dd10d8fd9a3c642617",
+    "Copernicus_DSM_COG_10_N34_00_W007_00_DEM.tif": "3e88706bf3d2c9d9cabb1ab35ed9e27777134910ce4b62c54feda5e0f1b5302b",
+    "Copernicus_DSM_COG_10_N35_00_W004_00_DEM.tif": "b1a6443094f5b32be98efed51aa26416894afd3b0c139b39115a7a231d750bbb",
+    "Copernicus_DSM_COG_10_N35_00_W005_00_DEM.tif": "6295dae0542f33ddd56aaececce754b4ba2429ea61f86f5e3fba86112b4d6bb6",
+    "Copernicus_DSM_COG_10_N35_00_W006_00_DEM.tif": "61fceedd4de14b709e9158254b27cdb73185998f8a63c593495979bde6b67ecc",
+    "Copernicus_DSM_COG_10_N35_00_W007_00_DEM.tif": "ea2a2a8ef6abf891a485a679a178ffa922fb657d55e2377448ce20ae6673ee56"
+  },
+  "rows": {
+    "directions": 200,
+    "cells": 6565,
+    "outlook": 465
+  }
+}

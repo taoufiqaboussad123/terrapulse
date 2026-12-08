@@ -1,0 +1,97 @@
+{
+  "dataset_id": "education_facilities",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "grain": "One education facility or mapped education object per source release.",
+  "unique_key": [
+    "source_dataset",
+    "source_release_id",
+    "source_facility_id"
+  ],
+  "columns": {
+    "source_dataset": {
+      "type": "string",
+      "nullable": false,
+      "description": "Identifier for the publisher and source table or export."
+    },
+    "source_release_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Version in an acquisition manifest linking the original file or response, checksum, retrieval and known dates."
+    },
+    "source_row_ref": {
+      "type": "string",
+      "nullable": false,
+      "description": "Row, feature or record locator in the archived source."
+    },
+    "source_facility_id": {
+      "type": "string",
+      "nullable": false,
+      "description": "Identifier scoped to the source dataset. Keep leading zeros and object type prefixes."
+    },
+    "facility_name": {
+      "type": "string",
+      "nullable": true,
+      "description": "Name as published or mapped."
+    },
+    "facility_type": {
+      "type": "string",
+      "nullable": false,
+      "description": "Source facility classification."
+    },
+    "observation_period": {
+      "type": "string",
+      "nullable": false,
+      "description": "Source snapshot month or date, expressed in ISO format."
+    },
+    "latitude": {
+      "type": "float64",
+      "nullable": true,
+      "description": "WGS 84 latitude in decimal degrees."
+    },
+    "longitude": {
+      "type": "float64",
+      "nullable": true,
+      "description": "WGS 84 longitude in decimal degrees."
+    },
+    "coordinate_method": {
+      "type": "string",
+      "nullable": false,
+      "description": "Location origin such as ministry_reported, osm_node, overpass_center or unavailable."
+    },
+    "source_classification": {
+      "type": "string",
+      "nullable": true,
+      "description": "Original tag or classification used to select the object."
+    },
+    "source_geo_ref": {
+      "type": "string",
+      "nullable": true,
+      "description": "Source geography code or qualified labels, retained verbatim when available."
+    },
+    "geography_vintage": {
+      "type": "string",
+      "nullable": true,
+      "description": "Vintage of the verified administrative geography assignment."
+    },
+    "geo_id": {
+      "type": "string",
+      "nullable": true,
+      "description": "Most detailed verified unit. Join to administrative_geography using geography_vintage and geo_id."
+    },
+    "geo_match_method": {
+      "type": "string",
+      "nullable": false,
+      "description": "One of verified_source_mapping, point_in_polygon, unresolved."
+    }
+  },
+  "missing_values": "Preserve unavailable values as null. Preserve reported zeros.",
+  "validation": [
+    "Enforce declared types, nullability and unique key.",
+    "Require coordinates as a pair, latitude in [-90, 90] and longitude in [-180, 180]. Retain records missing both coordinates.",
+    "Require geography_vintage and geo_id together for resolved assignments. Leave both null when unresolved.",
+    "Preserve source identifiers. Reconcile overlapping sources explicitly before counting physical sites.",
+    "Keep registry and mapped-object coverage explicit in the source manifest. OSM buildings and centers can represent parts or approximate locations of sites."
+  ]
+}

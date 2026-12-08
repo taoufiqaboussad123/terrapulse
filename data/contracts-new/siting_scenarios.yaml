@@ -1,0 +1,29 @@
+dataset: siting_scenarios
+status: draft
+layer: gold
+file: siting_scenarios.parquet
+path: data/lakehouse/gold/access_analytics/siting_scenarios.parquet
+grain: One proposed site per scenario and rank (greedy maximal covering).
+key: [scenario, rank]
+provenance:
+  coverage: Tanger–Tétouan–Al Hoceïma
+  built_by: data-acquisition/research/shared/access_analytics/build_access_gold.py
+  method_version: access_analytics_v0.2.0
+  population: WorldPop R2025A constrained 100 m, 2025
+  inputs: [ministry_health_facilities, school_roster, school_facilities, admin_areas, admin_boundaries, OpenStreetMap road network (ODbL)]
+  run_manifest: data/lakehouse/gold/access_analytics/manifest.json
+columns:
+  scenario: {type: string}
+  rank: {type: int64}
+  longitude: {type: float64}
+  latitude: {type: float64}
+  newly_covered_population: {type: float64}
+  cumulative_covered_population: {type: float64}
+  uncovered_population_before: {type: float64}
+  commune_geo_id: {type: string}
+  commune_name: {type: string}
+  province_name: {type: string}
+  method_version: {type: string}
+checks: [Keys are unique., Population totals equal the WorldPop total of cells inside commune polygons., Coverage shares are within 0-100 and nested (15 <= 30 <=
+    60 minutes)., School distance fields are null where fewer than 50% of roster schools have coordinates., 'Travel times are theoretical free-flow times, not observed
+    availability.']

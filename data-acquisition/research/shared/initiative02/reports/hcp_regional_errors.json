@@ -1,0 +1,7 @@
+[
+  {
+    "url": "http://bds-tanger.hcp.ma/fr/indicator/24",
+    "stage": "discovery",
+    "error": "HTTPConnectionPool(host='bds-tanger.hcp.ma', port=80): Max retries exceeded with url: /fr/indicator/24 (Caused by ConnectTimeoutError(<HTTPConnection(host='bds-tanger.hcp.ma', port=80) at 0x15696dfcda0>, 'Connection to bds-tanger.hcp.ma timed out. (connect timeout=15)'))"
+  }
+]

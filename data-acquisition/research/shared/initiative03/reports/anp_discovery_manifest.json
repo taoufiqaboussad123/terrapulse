@@ -1,0 +1,23 @@
+[
+  {
+    "source_url": "https://www.anp.org.ma/fra/Statistiques/Forms/AllItems.aspx",
+    "resolved_url": "https://www.anp.org.ma/fra/Statistiques/Forms/AllItems.aspx",
+    "sha256": "1d4cafcf839fd4c3bb1a7e6d5da10fa04ae72511632cc73ad9527a592431145e",
+    "retrieved_at": "2026-11-26T13:38:36.470049+00:00",
+    "file": "raw\\anp\\discovery\\1d4cafcf839fd4c3bb1a7e6d5da10fa04ae72511632cc73ad9527a592431145e\\source.html"
+  },
+  {
+    "source_url": "https://anp.org.ma/fr/services/statistiques",
+    "resolved_url": "https://anp.org.ma/fr/services/statistiques",
+    "sha256": "d58041d1ce0e53aad98e5c63af205435026ce130837830f3c201037aa98fa919",
+    "retrieved_at": "2026-11-26T13:38:37.220076+00:00",
+    "file": "raw\\anp\\discovery\\d58041d1ce0e53aad98e5c63af205435026ce130837830f3c201037aa98fa919\\source.html"
+  },
+  {
+    "source_url": "https://www.anp.org.ma/fr/services/rapportsannuels",
+    "resolved_url": "https://www.anp.org.ma/fr/services/rapportsannuels",
+    "sha256": "d58041d1ce0e53aad98e5c63af205435026ce130837830f3c201037aa98fa919",
+    "retrieved_at": "2026-11-26T13:38:37.391625+00:00",
+    "file": "raw\\anp\\discovery\\d58041d1ce0e53aad98e5c63af205435026ce130837830f3c201037aa98fa919\\source.html"
+  }
+]

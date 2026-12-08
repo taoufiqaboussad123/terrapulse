@@ -1,0 +1,16 @@
+key|name|sector_label|is_textile_apparel|textile_subsector|zone_type|zone_name|province_prefecture|area_ha|employees|export_orientation|free_zone_status
+gzenaya|Zone industrielle de Gzenaya|Multi-sector|true|multi_sector|industrial_zone||Tanger-Assilah|129.2|||
+tfz|Tangier Free Zone|Multi-sector|true|multi_sector|free_zone||Tanger-Assilah||||true
+tac|Tanger Automotive City|Automotive|false|none|free_zone||Fahs-Anjra||||true
+tetouan_park|Tétouan Park|Light industry and logistics|false|none|industrial_park||Tétouan||||
+tetouan_martil|Zone industrielle de Tétouan, route de Martil|Multi-sector|true|multi_sector|industrial_zone||Tétouan|48|||
+ait_kamra|Zone d’activités économiques d’Aït Kamra|Multi-sector|true|multi_sector|economic_activity_zone||Al Hoceima|27|||
+loukkos|Agropole du Loukkos|Agro-industry|false|none|agropole||Larache|100|||
+apdn|Zone industrielle de Tanger – Route de Tétouan (Mghogha)|Multi-sector||multi_sector|industrial_zone||Tanger-Assilah||||
+iyad|Iyadstyle Textile Morocco|Apparel|true|cut_make_trim|manufacturing_facility|Zone industrielle de Gzenaya|Tanger-Assilah||400|export|
+finotex|Finotex|Textile|true|multi_sector|manufacturing_facility|Zone industrielle de Tanger – Route de Tétouan (Mghogha)|Tanger-Assilah||||
+zahra|Zahra & Zahra|Apparel|true||manufacturing_facility|Zone industrielle de Tanger – Route de Tétouan (Mghogha)|Tanger-Assilah|||export|
+jinane|Jinane Fashion|Apparel|true||manufacturing_facility|Tangier Free Zone|Tanger-Assilah||||
+al_majd|Zone industrielle Al Majd|Multi-sector||multi_sector|industrial_zone||Tanger-Assilah||||
+tanger_tech|Tanger Tech|Multi-sector||multi_sector|industrial_acceleration_zone|||467|||
+tmz_pole|Zone d’activités économiques de Fnideq|Commerce and distribution|false|none|economic_activity_zone||M'diq-Fnideq|95|||

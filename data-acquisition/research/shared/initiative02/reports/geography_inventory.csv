@@ -1,0 +1,88 @@
+﻿level,source_name,normalized_name,shape_id,matched
+ADM1,Laâyoune-Sakia El Hamra,laayounesakiaelhamra,70788906B89532291078161,False
+ADM1,Tangier-Tetouan-Al Hoceima,tangiertetouanalhoceima,70788906B66040098455254,False
+ADM1,Oriental,oriental,70788906B40056535803135,False
+ADM1,Drâa-Tafilalet,draatafilalet,70788906B26242154300952,False
+ADM1,Souss-Massa,soussmassa,70788906B1820144472977,False
+ADM1,Guelmim-Oued Noun,guelmimouednoun,70788906B64069740334949,False
+ADM1,Casablanca-Settat,casablancasettat,70788906B33851053053385,False
+ADM1,Marrakech-Safi,marrakechsafi,70788906B60308563647099,False
+ADM1,Dakhla-Oued Ed-Dahab,dakhlaouededdahab,70788906B40522022577718,False
+ADM1,Rabat-Salé-Kenitra,rabatsalekenitra,70788906B15955360211262,False
+ADM1,Fez-Meknes,fezmeknes,70788906B83815134303720,False
+ADM1,Béni Mellal-Khénifra,benimellalkhenifra,70788906B63032885328780,False
+ADM2,Province de Khémisset إقليم الخميسات,provincedekhemisset,96644757B24539393832458,False
+ADM2,Rhamna Province,rhamnaprovince,96644757B21316479060137,False
+ADM2,Province de Sidi Slimane إقليم سيدي سليمان,provincedesidislimane,96644757B64432809888793,False
+ADM2,Province de Kenitra إقليم القنيطرة,provincedekenitra,96644757B12662883146655,False
+ADM2,Taroudant Province,taroudantprovince,96644757B53703826618026,False
+ADM2,Sidi Ifni Province,sidiifniprovince,96644757B51161748863193,False
+ADM2,Tata Province,tataprovince,96644757B26550498921337,False
+ADM2,Province d'Errachidia إقليم الرشيدية,provincederrachidia,96644757B35891480133263,False
+ADM2,Boujdour Province,boujdourprovince,96644757B48127384361052,False
+ADM2,Province de Safi إقليم أسفي,provincedesafi,96644757B23117375948520,False
+ADM2,Province de Youssoufia إقليم اليوسفية,provincedeyoussoufia,96644757B54259280648674,False
+ADM2,Province de Moulay Yacoub إقليم مولاي يعقوب,provincedemoulayyacoub,96644757B42104761334354,False
+ADM2,Province de Nador إقليم الناظور,provincedenador,96644757B25654465299878,False
+ADM2,Chefchaouen Province,chefchaouenprovince,96644757B54306876372793,True
+ADM2,Préfecture de Skhirate-Témara عمالة الصخيرات-تمارة,prefecturedeskhiratetemara,96644757B91342156363380,False
+ADM2,Settat Province,settatprovince,96644757B9799798831472,False
+ADM2,Chtouka-Ait Baha Province,chtoukaaitbahaprovince,96644757B99021473747258,False
+ADM2,Préfecture de M'diq-Fnideq عمالة المضيق الفنيدق,prefecturedemdiqfnideq,96644757B89687162507810,True
+ADM2,Province de Taza اقليم تازة,provincedetaza,96644757B85287588144355,False
+ADM2,Province d'Ouezzane إقليم وزان,provincedouezzane,96644757B93440982531475,True
+ADM2,Fahs-Anjra Province,fahsanjraprovince,96644757B56432502406176,True
+ADM2,Al Hoceima Province,alhoceimaprovince,96644757B99920267922653,True
+ADM2,Province de Benslimane إقليم بن سليمان,provincedebenslimane,96644757B34372354169334,False
+ADM2,Tarfaya Province,tarfayaprovince,96644757B75888110493475,False
+ADM2,Province de Figuig إقليم الناظور,provincedefiguig,96644757B25874170222857,False
+ADM2,Province de Sidi Kacem إقليم سيدي قاسم,provincedesidikacem,96644757B9718685225615,False
+ADM2,Médiouna Province,mediounaprovince,96644757B92138134403299,False
+ADM2,Préfecture d'Oujda-Angad عمالة وجدة - أنجاد,prefecturedoujdaangad,96644757B53695376753874,False
+ADM2,Province de Khouribga إقليم خريبكة,provincedekhouribga,96644757B15248572972708,False
+ADM2,Province de Tan-Tan إقليم طانطان,provincedetantan,96644757B8060198419886,False
+ADM2,Tiznit Province,tiznitprovince,96644757B52167870329218,False
+ADM2,Chichaoua Province,chichaouaprovince,96644757B46616002618727,False
+ADM2,Province de Sidi Bennour إقليم سيدي بنور,provincedesidibennour,96644757B30309850889145,False
+ADM2,Guelmim Province,guelmimprovince,96644757B36466177595872,False
+ADM2,Agadir Ida-Outanane Prefecture,agadiridaoutananeprefecture,96644757B63187791317705,False
+ADM2,Al Haouz Province,alhaouzprovince,96644757B698999344864,False
+ADM2,Inezgane-Ait Melloul Prefecture,inezganeaitmelloulprefecture,96644757B99662254658575,False
+ADM2,Larache Province,laracheprovince,96644757B18768670389586,True
+ADM2,Nouaceur Province,nouaceurprovince,96644757B89345886069248,False
+ADM2,Ouarzazate Province,ouarzazateprovince,96644757B41522516415054,False
+ADM2,Préfecture de Fès عمالة فاس,prefecturedefes,96644757B2759448404756,False
+ADM2,Préfecture de Marrakech عمالة مراكش,prefecturedemarrakech,96644757B80339347175881,False
+ADM2,Prefecture of Mohammédia,prefectureofmohammedia,96644757B27397508075839,False
+ADM2,Essaouira Province,essaouiraprovince,96644757B53936679900609,False
+ADM2,Prefecture of Rabat,prefectureofrabat,96644757B91545835536411,False
+ADM2,Province d'Azilal إقليم أزيلال,provincedazilal,96644757B10773066300421,False
+ADM2,Province de Beni Mellal إقليم بني ملال,provincedebenimellal,96644757B40957387644980,False
+ADM2,Assa-Zag Province,assazagprovince,96644757B62254917052717,False
+ADM2,Province de Boulemane إقليم بولمان,provincedeboulemane,96644757B81090244987905,False
+ADM2,Province de Fquih Ben Saleh إقليم الفقيه بن صالح,provincedefquihbensaleh,96644757B50122508033550,False
+ADM2,Province de Guercif إقليم جرسيف,provincedeguercif,96644757B63064605054668,False
+ADM2,Province de Jerada إقليم جرادة,provincedejerada,96644757B21390270390615,False
+ADM2,Province de Khénifra إقليم خنيفرة,provincedekhenifra,96644757B52871738396395,False
+ADM2,Province d'El Hajeb إقليم الحاجب,provincedelhajeb,96644757B90056368806308,False
+ADM2,Province d'El Kelâat Es-Sraghna إقليم قلعة السراغنة,provincedelkelaatessraghna,96644757B21870556317795,False
+ADM2,Province de Midelt إقليم ميدلت,provincedemidelt,96644757B71822601453569,False
+ADM2,Province de Sefrou إقليم صفرو,provincedesefrou,96644757B1478822582790,False
+ADM2,Province d'Es-Semara إقليم السمارة,provincedessemara,96644757B70524131405695,False
+ADM2,Province de Taourirt إقليم تاوريرت,provincedetaourirt,96644757B4563753155162,False
+ADM2,Province de Tinghir إقليم تنغير,provincedetinghir,96644757B39685617616684,False
+ADM2,Province d'Ifrane ⵜⴰⵙⴳⴰ ⵏ ⵉⴼⵔⴰⵏ إقليم إفران,provincedifrane,96644757B64717664824106,False
+ADM2,Tetouan Province,tetouanprovince,96644757B84561517472973,True
+ADM2,Zagora Province,zagoraprovince,96644757B83322507681707,False
+ADM2,Laayoune Province,laayouneprovince,96644757B90795389022281,False
+ADM2,Prefecture de Meknès عمالة مكناس,prefecturedemeknes,96644757B60043813814440,False
+ADM2,Prefecture of Tangier - Assilah,prefectureoftangierassilah,96644757B99361415702964,True
+ADM2,Province de Berkane إقليم بركان,provincedeberkane,96644757B69343874835814,False
+ADM2,Province de Driouch إقليم الدريوش,provincededriouch,96644757B88930410593624,False
+ADM2,Province de Taounate إقليم تاونات,provincedetaounate,96644757B36967765471663,False
+ADM2,Prefecture of Salé,prefectureofsale,96644757B6720908192283,False
+ADM2,Province d'Aousserd إقليم أوسرد,provincedaousserd,96644757B25593504689486,False
+ADM2,Prefecture of Casablanca,prefectureofcasablanca,96644757B69656421663665,False
+ADM2,Berrechid Province,berrechidprovince,96644757B26045285741175,False
+ADM2,El Jadida Province,eljadidaprovince,96644757B5863178934624,False
+ADM2,Oued Ed-Dahab Province,ouededdahabprovince,96644757B78111329468616,False

@@ -1,0 +1,90 @@
+[
+  {
+    "dataset": "hcp",
+    "previous_rows": 1584,
+    "new_rows": 1968,
+    "overlap": 0,
+    "status": "PASS",
+    "keys": [
+      "region_key",
+      "indicator",
+      "year",
+      "publication_vintage",
+      "unit"
+    ]
+  },
+  {
+    "dataset": "ipai",
+    "previous_rows": 322,
+    "new_rows": 182,
+    "overlap": 0,
+    "status": "PASS",
+    "keys": [
+      "geo_type",
+      "geo_code",
+      "period",
+      "indicator",
+      "category",
+      "unit"
+    ]
+  },
+  {
+    "dataset": "bam",
+    "previous_rows": 6126,
+    "new_rows": 80,
+    "overlap": 0,
+    "status": "PASS",
+    "keys": [
+      "geo_type",
+      "geo_code",
+      "indicator",
+      "period",
+      "unit"
+    ]
+  },
+  {
+    "dataset": "tangermed",
+    "previous_rows": 43,
+    "new_rows": 27,
+    "overlap": 0,
+    "status": "PASS",
+    "keys": [
+      "geo_code",
+      "indicator",
+      "period_start",
+      "period_end",
+      "aggregation"
+    ]
+  },
+  {
+    "dataset": "ompic_ytd",
+    "previous_rows": 90,
+    "new_rows": 6,
+    "overlap": 0,
+    "status": "PASS",
+    "keys": [
+      "geo_type",
+      "geography",
+      "indicator",
+      "period_start",
+      "period_end",
+      "aggregation",
+      "unit"
+    ]
+  },
+  {
+    "dataset": "ompic_monthly",
+    "previous_rows": 81,
+    "new_rows": 9,
+    "overlap": 0,
+    "status": "PASS",
+    "keys": [
+      "geo_type",
+      "geography",
+      "indicator",
+      "period",
+      "aggregation",
+      "unit"
+    ]
+  }
+]

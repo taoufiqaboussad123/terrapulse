@@ -1,0 +1,43 @@
+{
+  "version": "tta-08a1a22c2941d379",
+  "inputs": {
+    "data-acquisition/research/local/new/data/interim/school_commune_review/roster_with_reviewed_osm_coordinates.csv": "482cfd9f1e1e1787cbfe14552e533308cc7764cf4a665bff17f2ffca5b639da4",
+    "data-acquisition/research/local/new/data/interim/school_commune_review/osm_schools_with_commune.csv": "d6e702fa55120dcb782d0160346b2116732cd18b0f1304bdcd16a28c51998440",
+    "data/contracts-new/school_roster.yaml": "724ef5123e8d74524fce51f515518b485df29157992fe058e1939e7643fe4709",
+    "data/sql/views/education/school_roster.sql": "c8f8050716b41b839fcec5800ba3ae18471c7631e8264f9491a04e9953ad2f98",
+    "data-acquisition/research/shared/schools/build_roster.py": "468acf580bbb37c1b0c16471e958c1a18daf267f1da531a8bf5ed418eb38be2a",
+    "data-acquisition/research/shared/schools/build.py": "41ebf7572b18656fca1ad04fa337932c93fb44ba68706ee27c3882be14330ec3"
+  },
+  "output_sha256": "b28a75d95238429ee66ab54b3e2fc0ae307443f5a167bff8ad4192c5274745f3",
+  "provenance": {
+    "coverage": "Tanger\u2013T\u00e9touan\u2013Al Hoce\u00efma",
+    "roster_source": "Six July 2026 establishment workbooks in raw/etablissement-open-data.",
+    "source_release_date": null,
+    "reviewed_input": "data/interim/school_commune_review/roster_with_reviewed_osm_coordinates.csv",
+    "coordinate_source": "OpenStreetMap contributors",
+    "coordinate_license": "ODbL",
+    "coordinate_snapshot_utc": "2026-11-30T23:27:36Z"
+  },
+  "validation": {
+    "rows": 1337,
+    "with_coordinates": 866,
+    "missing_geometry": 471,
+    "by_level": {
+      "qualifiant": 184,
+      "CPGE": 7,
+      "BTS": 6,
+      "coll\u00e9gial": 250,
+      "primaire": 890
+    },
+    "by_coordinate_status": {
+      "exact_name_in_commune": 814,
+      "no_name_candidate": 406,
+      "reviewed_name_in_commune": 22,
+      "review_similar_name": 46,
+      "review_arrondissement_conflict": 15,
+      "review_multiple_exact": 4,
+      "user_reviewed_name_in_commune": 30
+    },
+    "duckdb_view": "education.school_roster"
+  }
+}

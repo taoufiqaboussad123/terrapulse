@@ -1,0 +1,58 @@
+dataset: maritime_activity_fact_port_visit
+status: draft
+layer: gold
+file: fact_port_visit.parquet
+path: data/lakehouse/gold/maritime_activity/fact_port_visit.parquet
+grain: One port, year and group of ships. The group 'all' is the sum of the others.
+key:
+- port_id
+- year
+- vessel_group
+provenance:
+  coverage: Strait of Gibraltar and western Alboran Sea, 34.5 to 36.5 N, 7 to 3 W, Spanish side included
+  publisher: Global Fishing Watch
+  built_by: data-acquisition/research/shared/maritime_activity/build_maritime_activity.py
+  method_version: maritime_activity_v0.1.0
+  observation_period: 2023-01 to 2026-10
+  run_manifest: data/lakehouse/gold/maritime_activity/manifest.json
+observation_kind: Estimate from ship tracking (AIS), not an official statistic
+columns:
+  port_id:
+    type: string
+    description: Port group of Global Fishing Watch
+  port_name:
+    type: string
+    description: Name shown on the map
+  country_iso3:
+    type: string
+    description: Country given by the source
+  latitude:
+    type: double
+    description: Median latitude of the places where ships stopped
+  longitude:
+    type: double
+    description: Median longitude of the places where ships stopped
+  year:
+    type: int64
+    description: Year of arrival, UTC
+  months:
+    type: int64
+    description: Months covered in the year
+  vessel_group:
+    type: string
+    description: all, passenger (includes pleasure craft), cargo, fishing or other
+  visits:
+    type: int64
+    description: Visits detected from AIS
+  visits_per_month:
+    type: double
+    description: Visits divided by the months covered
+  median_hours:
+    type: double
+    description: Median length of a visit, hours
+  method_version:
+    type: string
+    description: Method
+  run_id:
+    type: string
+    description: Build time, UTC

@@ -1,0 +1,45 @@
+dataset: maritime_activity_fact_strait_transit
+status: draft
+layer: gold
+file: fact_strait_transit.parquet
+path: data/lakehouse/gold/maritime_activity/fact_strait_transit.parquet
+grain: One year and group of ships in the Strait of Gibraltar.
+key:
+- year
+- vessel_group
+provenance:
+  coverage: Strait of Gibraltar and western Alboran Sea, 34.5 to 36.5 N, 7 to 3 W, Spanish side included
+  publisher: IMF PortWatch
+  built_by: data-acquisition/research/shared/maritime_activity/build_maritime_activity.py
+  method_version: maritime_activity_v0.1.0
+  observation_period: 2023-01 to 2026-10
+  run_manifest: data/lakehouse/gold/maritime_activity/manifest.json
+observation_kind: Estimate from ship tracking (AIS), not an official statistic
+columns:
+  latitude:
+    type: double
+    description: Reference point of the source
+  longitude:
+    type: double
+    description: Reference point of the source
+  year:
+    type: int64
+    description: Year
+  days:
+    type: int64
+    description: Days covered in the year
+  vessel_group:
+    type: string
+    description: all, container, dry_bulk, general_cargo, roro or tanker
+  transits:
+    type: int64
+    description: Passages of merchant ships estimated from AIS
+  transits_per_day:
+    type: double
+    description: Passages divided by the days covered
+  method_version:
+    type: string
+    description: Method
+  run_id:
+    type: string
+    description: Build time, UTC

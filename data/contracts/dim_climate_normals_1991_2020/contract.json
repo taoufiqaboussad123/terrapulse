@@ -1,0 +1,75 @@
+{
+  "dataset_id": "dim_climate_normals_1991_2020",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "scope": "Existing Silver snapshot",
+  "source": "Derived from CHIRPS-v3.0-monthly-final",
+  "grain": "One 1991–2020 baseline normal per territory and calendar month of year.",
+  "geography": "Eight TTA territories with the CHIRPS geometry fingerprint. Verify boundary versions before joining across products.",
+  "unique_key": [
+    "territory_id",
+    "month"
+  ],
+  "columns": {
+    "territory_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Internal TTA territory identifier. Interpret using the source geography and boundary metadata."
+    },
+    "month": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Calendar month of year (1 to 12)."
+    },
+    "normal_mean_mm": {
+      "type": "double",
+      "nullable": false,
+      "description": "Arithmetic mean of monthly rainfall for the corresponding calendar month in 1991–2020."
+    },
+    "normal_std_mm": {
+      "type": "double",
+      "nullable": false,
+      "description": "Sample standard deviation of those monthly rainfall values."
+    },
+    "normal_n": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Number of monthly rainfall values contributing to the normal."
+    }
+  },
+  "field_units": {
+    "normal_mean_mm": "mm",
+    "normal_std_mm": "mm"
+  },
+  "missing_values": "Build normals from available valid inputs and retain their count. The reference snapshot has 30 values per normal.",
+  "provenance": {
+    "documentation": "data/README.md",
+    "upstream_archive_status": "Recover the original derived source export and delivery manifest to establish source-file hashes and historical availability."
+  },
+  "versioning": {
+    "contract_version": "Version of the schema and its semantics.",
+    "snapshot_sha256": "Reference file fingerprint. Record upstream release and geometry versions when regenerating."
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/gold/climate_analytics/dim_climate_normals_1991_2020.parquet",
+    "sha256": "750f597802509236f0b73fde7c28344395ba4cddb8dcd4ced51ce7412e5cfd3c",
+    "rows": 96,
+    "upstream_contract": "data/contracts/fact_monthly_rainfall/contract.json"
+  },
+  "validation": [
+    "Require unique non-null keys and the declared fields and types.",
+    "Recompute the mean, sample standard deviation, and count from the matching monthly rainfall rows in 1991–2020."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "territory_id": "TTA-AH",
+        "month": 1,
+        "normal_mean_mm": 91.11582125,
+        "normal_std_mm": 61.51085968,
+        "normal_n": 30
+      }
+    }
+  ]
+}

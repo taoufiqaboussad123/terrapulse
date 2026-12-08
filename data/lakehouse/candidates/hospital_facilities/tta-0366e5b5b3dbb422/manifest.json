@@ -1,0 +1,76 @@
+{
+  "version": "tta-0366e5b5b3dbb422",
+  "inputs": {
+    "data/raw/carte_sanitaire_2025/ws_etab_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_etab_csv.ashx",
+      "sha256": "261c967a7335b4280122ff77be051fd47ce168e521ac5483cf467c4702b974d6"
+    },
+    "data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx": {
+      "path": "data-acquisition/research/local/new/data/raw/carte_sanitaire_2025/ws_ds_com_csv.ashx",
+      "sha256": "21f8e85f6a052fe4c51b9126cd0b6d53dad658b74f43ae56204867a2e2377367"
+    },
+    "x.json": {
+      "path": "data-acquisition/research/local/new/x.json",
+      "sha256": "fb9c1bfff15b358e342b14039fcbbaea9af8cf75827b3bf1e4ebbc62d7e06c02"
+    },
+    "data/interim/tta_health_facilities.csv": {
+      "path": "data-acquisition/research/local/new/data/interim/tta_health_facilities.csv",
+      "sha256": "5dd59b0fe89f577d5c495178e86cd478227092cb7106cae681d1abeb5bb23492"
+    },
+    "etablissements-sante-osm.csv": {
+      "path": "data-acquisition/research/local/new/etablissements-sante-osm.csv",
+      "sha256": "42657c132dcfa8402308ab6816a50f237d1ced59d7cde0d0f09d4cc37aac4798"
+    },
+    "contract": {
+      "path": "data/contracts-new/hospital_facilities.yaml",
+      "sha256": "23b31d16a2d6a2fd91ac5122413e1b1cde4b7b64f9f7b85c025f14c7e91076f3"
+    },
+    "view": {
+      "path": "data/sql/views/health/hospital_facilities.sql",
+      "sha256": "36f834e51b9350de46fb20335010689a9dd1baee742bfb54299402a9ca50067b"
+    },
+    "builder": {
+      "path": "data-acquisition/research/shared/hospital_facilities/build.py",
+      "sha256": "2b8a975a8efe30f72ba6e30fbf494c89ea821d01f9ccf722a2e886b03b14b8b5"
+    }
+  },
+  "provenance": {
+    "coverage": "Tanger\u2013T\u00e9touan\u2013Al Hoce\u00efma",
+    "sources": {
+      "carte_sanitaire": {
+        "publisher": "Morocco Ministry of Health and Social Protection",
+        "source": "data/raw/carte_sanitaire_2025/ws_etab_csv.ashx",
+        "observation_period": "2025-03",
+        "release_date": null,
+        "categories": [
+          "HIR",
+          "HP",
+          "HPr",
+          "HPsyP",
+          "HPsyR",
+          "HR"
+        ]
+      },
+      "osm": {
+        "publisher": "OpenStreetMap contributors",
+        "license": "ODbL",
+        "source": "x.json",
+        "layer": "elements",
+        "selection": "Hospital-classified objects in the archived regional research extract.",
+        "snapshot_utc": "2026-11-30T23:27:36Z",
+        "supplemental_source": "etablissements-sante-osm.csv",
+        "supplemental_snapshot_date": null
+      }
+    }
+  },
+  "output_sha256": "02067309ca0a7bb5f7a1b0e6860e505ed31e348f9d9ee30b0c03892dbc5bad36",
+  "validation": {
+    "source_counts": {
+      "carte_sanitaire": 22,
+      "osm": 64
+    },
+    "missing_geometry": 0,
+    "unresolved_geography": 86,
+    "duckdb_view": "health.hospital_facilities"
+  }
+}

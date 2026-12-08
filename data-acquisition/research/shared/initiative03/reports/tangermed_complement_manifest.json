@@ -1,0 +1,32 @@
+[
+  {
+    "reference_year": 2020,
+    "publisher": "Tanger Med",
+    "source_url": "https://www.tangermed.ma/fr/chiffres-definitifs-du-bilan-portuaire-arretes-au-31-12-2020/",
+    "resolved_url": "https://www.tangermed.ma/fr/chiffres-definitifs-du-bilan-portuaire-arretes-au-31-12-2020/",
+    "sha256": "a986d400892c15fe299b411f33749b31260906d11319f45c0136f50b1e4fcdca",
+    "published_at": "2021-01-25",
+    "retrieved_at": "2026-11-26T13:26:29.934109+00:00",
+    "file": "raw\\tangermed\\2020\\a986d400892c15fe299b411f33749b31260906d11319f45c0136f50b1e4fcdca\\source.html"
+  },
+  {
+    "reference_year": 2021,
+    "publisher": "Tanger Med",
+    "source_url": "https://www.tangermed.ma/fr/bilan-de-lactivite-portuaire-en-2021/",
+    "resolved_url": "https://www.tangermed.ma/fr/bilan-de-lactivite-portuaire-en-2021/",
+    "sha256": "e6fa18c0b9f8be5321d41321e8011dbe3b15ece7d5a4a0f8af3e23c77419fa13",
+    "published_at": "2021-12-31",
+    "retrieved_at": "2026-11-26T13:26:31.044869+00:00",
+    "file": "raw\\tangermed\\2021\\e6fa18c0b9f8be5321d41321e8011dbe3b15ece7d5a4a0f8af3e23c77419fa13\\source.html"
+  },
+  {
+    "reference_year": 2023,
+    "publisher": "Tanger Med",
+    "source_url": "https://www.tangermed.ma/wp-content/uploads/2024/10/Rapport-annuel-2023.pdf",
+    "resolved_url": "https://www.tangermed.ma/wp-content/uploads/2024/10/Rapport-annuel-2023.pdf",
+    "sha256": "d0a8e33a4cef90d6c1650a19c75cf1d0d8614451cfd9efb62292ce2f4ec134c1",
+    "published_at": null,
+    "retrieved_at": "2026-11-26T13:26:40.630880+00:00",
+    "file": "raw\\tangermed\\2023\\d0a8e33a4cef90d6c1650a19c75cf1d0d8614451cfd9efb62292ce2f4ec134c1\\source.pdf"
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "dataset_id": "province_reference_candidates",
+  "contract_version": "0.1.0",
+  "status": "draft",
+  "publication_allowed": false,
+  "grain": "One candidate province or prefecture record per province code in the TTA reference.",
+  "geography": "Candidate TTA reference. Spatial associations require semantic and geometry verification before analytical joins.",
+  "unique_key": [
+    "province_code_candidate"
+  ],
+  "columns": {
+    "province_code_candidate": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Candidate province or prefecture code pending official validation."
+    },
+    "province_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Readable province or prefecture name."
+    },
+    "source_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Shape name from the geography source."
+    },
+    "source_shape_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Source polygon identifier."
+    },
+    "boundary_id": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Boundary release identifier."
+    },
+    "boundary_sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Hash of the full upstream ADM2 boundary file."
+    },
+    "quality_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Review status of the association or reference record."
+    },
+    "region_name": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Parent region label."
+    },
+    "boundary_reference_year": {
+      "type": "int64",
+      "nullable": false,
+      "description": "Reference year of the boundary vintage."
+    },
+    "geometry_file_sha256": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Hash of the derived eight-feature TTA GeoJSON."
+    },
+    "code_validation_status": {
+      "type": "large_string",
+      "nullable": false,
+      "description": "Status of official code validation."
+    }
+  },
+  "reference_snapshot": {
+    "path": "data/lakehouse/silver/geoboundaries/province_reference/province_reference_candidates.parquet",
+    "rows": 8,
+    "sha256": "3e6eac1ca01e110179614c8f04102d04ae83846282f2c41074abba3b87be5b5e",
+    "snapshot_id": "initiative03-2026-11-26",
+    "status": "research_candidate",
+    "geometry": "data-acquisition/research/shared/initiative02/staging/geography/tta_provinces_candidates.geojson",
+    "research_path": "data-acquisition/research/shared/initiative03/staging/geography/province_reference_candidates.parquet"
+  },
+  "missing_values": "Keep unmapped parent codes null. Use the source value and review status for unresolved mappings.",
+  "versioning": "Keep candidate code and boundary versions with the snapshot.",
+  "validation": [
+    "Require unique non-null keys.",
+    "Verify the derived geometry hash independently of the upstream boundary hash."
+  ],
+  "examples": [
+    {
+      "kind": "reference_snapshot_row",
+      "row": {
+        "province_code_candidate": "1151",
+        "province_name": "Chefchaouen",
+        "source_name": "Chefchaouen Province",
+        "source_shape_id": "96644757B54306876372793",
+        "boundary_id": "MAR-ADM2-96644757",
+        "boundary_sha256": "6264d424308670c18b31068061e39091a07bde56abb75fca3805cab69a2b9b29",
+        "quality_status": "pending_validation",
+        "region_name": "Tanger-Tetouan-Al Hoceima",
+        "boundary_reference_year": 2017,
+        "geometry_file_sha256": "cf3ddf1c7ffea698dbb61c4ca2905f145b0137c69fbbdd44922c796046ecd5ab",
+        "code_validation_status": "pending_official_validation"
+      }
+    }
+  ]
+}
