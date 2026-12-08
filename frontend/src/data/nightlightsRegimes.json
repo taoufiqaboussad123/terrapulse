@@ -1,0 +1,496 @@
+{
+  "generatedAt": "2026-12-08",
+  "status": "trained_univariate_nightlights_hmm",
+  "model": "Gaussian HMM univarié; Baum–Welch, 5 initialisations déterministes par K; forward–backward.",
+  "signal": {
+    "name": "Croissance annuelle de radiance Black Marble",
+    "source": "NASA VNP46A3 Collection 002, QA=0, TTA agrégé aux provinces",
+    "qualityRule": "Radiance strictement positive; couverture QA0 >=70 % pour le mois et son homologue annuel.",
+    "period": {
+      "first": "2022-07",
+      "last": "2025-12",
+      "usableMonths": 42,
+      "otherUsableSequences": [
+        {
+          "first": "2020-01",
+          "last": "2021-05",
+          "months": 17
+        },
+        {
+          "first": "2021-07",
+          "last": "2022-05",
+          "months": 11
+        }
+      ]
+    }
+  },
+  "selection": {
+    "criterion": "BIC in-sample among K=2,3,4",
+    "selectedStates": 2,
+    "bic": {
+      "2": 112.49,
+      "3": 133.4,
+      "4": 161.43
+    }
+  },
+  "states": [
+    {
+      "id": 0,
+      "label": "croissance lumineuse basse",
+      "meanYoYGrowthPct": 3.62,
+      "sdPct": 28.25,
+      "expectedDurationMonths": 3.2
+    },
+    {
+      "id": 1,
+      "label": "croissance lumineuse haute",
+      "meanYoYGrowthPct": 4.05,
+      "sdPct": 5.14,
+      "expectedDurationMonths": 7.9
+    }
+  ],
+  "transitionMatrix": [
+    [
+      0.6844,
+      0.3156
+    ],
+    [
+      0.1262,
+      0.8738
+    ]
+  ],
+  "current": {
+    "month": "2025-12",
+    "state": 0,
+    "probabilities": [
+      0.9832,
+      0.0168
+    ],
+    "observedRadianceGrowthPct": -16.27
+  },
+  "forecast": [
+    {
+      "months": 1,
+      "probabilities": [
+        0.675,
+        0.325
+      ],
+      "expectedRadianceGrowthPct": 3.76
+    },
+    {
+      "months": 2,
+      "probabilities": [
+        0.503,
+        0.497
+      ],
+      "expectedRadianceGrowthPct": 3.84
+    },
+    {
+      "months": 4,
+      "probabilities": [
+        0.3534,
+        0.6466
+      ],
+      "expectedRadianceGrowthPct": 3.9
+    },
+    {
+      "months": 12,
+      "probabilities": [
+        0.2864,
+        0.7136
+      ],
+      "expectedRadianceGrowthPct": 3.93
+    }
+  ],
+  "backtest": {
+    "method": "Expanding one-step predictive log-density; BIC selects K=2/3 per origin; normal iid Gaussian benchmark.",
+    "initialTrainingMonths": 30,
+    "forecastMonths": 12,
+    "meanLogDensity": {
+      "HMM": -3.435,
+      "GaussianBenchmark": -2.423
+    },
+    "HMMWins": 6
+  },
+  "history": [
+    {
+      "month": "2022-07",
+      "growthPct": 6.869,
+      "state": 1,
+      "probabilities": [
+        0.0163,
+        0.9837
+      ]
+    },
+    {
+      "month": "2022-08",
+      "growthPct": 1.386,
+      "state": 1,
+      "probabilities": [
+        0.0168,
+        0.9832
+      ]
+    },
+    {
+      "month": "2022-09",
+      "growthPct": 10.382,
+      "state": 1,
+      "probabilities": [
+        0.0272,
+        0.9728
+      ]
+    },
+    {
+      "month": "2022-10",
+      "growthPct": 7.044,
+      "state": 1,
+      "probabilities": [
+        0.0194,
+        0.9806
+      ]
+    },
+    {
+      "month": "2022-11",
+      "growthPct": 1.18,
+      "state": 1,
+      "probabilities": [
+        0.0292,
+        0.9708
+      ]
+    },
+    {
+      "month": "2022-12",
+      "growthPct": -6.824,
+      "state": 1,
+      "probabilities": [
+        0.1049,
+        0.8951
+      ]
+    },
+    {
+      "month": "2023-01",
+      "growthPct": 0.488,
+      "state": 1,
+      "probabilities": [
+        0.0304,
+        0.9696
+      ]
+    },
+    {
+      "month": "2023-02",
+      "growthPct": 2.463,
+      "state": 1,
+      "probabilities": [
+        0.0156,
+        0.9844
+      ]
+    },
+    {
+      "month": "2023-03",
+      "growthPct": 5.275,
+      "state": 1,
+      "probabilities": [
+        0.0136,
+        0.9864
+      ]
+    },
+    {
+      "month": "2023-04",
+      "growthPct": 4.701,
+      "state": 1,
+      "probabilities": [
+        0.0155,
+        0.9845
+      ]
+    },
+    {
+      "month": "2023-05",
+      "growthPct": -2.834,
+      "state": 1,
+      "probabilities": [
+        0.0342,
+        0.9658
+      ]
+    },
+    {
+      "month": "2023-06",
+      "growthPct": 10.825,
+      "state": 1,
+      "probabilities": [
+        0.034,
+        0.966
+      ]
+    },
+    {
+      "month": "2023-07",
+      "growthPct": 7.12,
+      "state": 1,
+      "probabilities": [
+        0.0185,
+        0.9815
+      ]
+    },
+    {
+      "month": "2023-08",
+      "growthPct": 5.42,
+      "state": 1,
+      "probabilities": [
+        0.0168,
+        0.9832
+      ]
+    },
+    {
+      "month": "2023-09",
+      "growthPct": -2.444,
+      "state": 1,
+      "probabilities": [
+        0.0354,
+        0.9646
+      ]
+    },
+    {
+      "month": "2023-10",
+      "growthPct": -4.187,
+      "state": 1,
+      "probabilities": [
+        0.0493,
+        0.9507
+      ]
+    },
+    {
+      "month": "2023-11",
+      "growthPct": 6.562,
+      "state": 1,
+      "probabilities": [
+        0.0207,
+        0.9793
+      ]
+    },
+    {
+      "month": "2023-12",
+      "growthPct": 7.686,
+      "state": 1,
+      "probabilities": [
+        0.0217,
+        0.9783
+      ]
+    },
+    {
+      "month": "2024-01",
+      "growthPct": -1.216,
+      "state": 1,
+      "probabilities": [
+        0.042,
+        0.958
+      ]
+    },
+    {
+      "month": "2024-02",
+      "growthPct": -6.328,
+      "state": 1,
+      "probabilities": [
+        0.1143,
+        0.8857
+      ]
+    },
+    {
+      "month": "2024-03",
+      "growthPct": -0.101,
+      "state": 1,
+      "probabilities": [
+        0.0718,
+        0.9282
+      ]
+    },
+    {
+      "month": "2024-04",
+      "growthPct": 0.906,
+      "state": 1,
+      "probabilities": [
+        0.169,
+        0.831
+      ]
+    },
+    {
+      "month": "2024-05",
+      "growthPct": -10.185,
+      "state": 0,
+      "probabilities": [
+        0.8765,
+        0.1235
+      ]
+    },
+    {
+      "month": "2024-06",
+      "growthPct": -36.42,
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "month": "2024-07",
+      "growthPct": -23.124,
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "month": "2024-08",
+      "growthPct": 0.972,
+      "state": 1,
+      "probabilities": [
+        0.1668,
+        0.8332
+      ]
+    },
+    {
+      "month": "2024-09",
+      "growthPct": 1.255,
+      "state": 1,
+      "probabilities": [
+        0.0377,
+        0.9623
+      ]
+    },
+    {
+      "month": "2024-10",
+      "growthPct": 4.412,
+      "state": 1,
+      "probabilities": [
+        0.0182,
+        0.9818
+      ]
+    },
+    {
+      "month": "2024-11",
+      "growthPct": 6.888,
+      "state": 1,
+      "probabilities": [
+        0.0289,
+        0.9711
+      ]
+    },
+    {
+      "month": "2024-12",
+      "growthPct": 14.072,
+      "state": 1,
+      "probabilities": [
+        0.1058,
+        0.8942
+      ]
+    },
+    {
+      "month": "2025-01",
+      "growthPct": 12.719,
+      "state": 1,
+      "probabilities": [
+        0.0909,
+        0.9091
+      ]
+    },
+    {
+      "month": "2025-02",
+      "growthPct": 9.898,
+      "state": 1,
+      "probabilities": [
+        0.0539,
+        0.9461
+      ]
+    },
+    {
+      "month": "2025-03",
+      "growthPct": 9.991,
+      "state": 1,
+      "probabilities": [
+        0.0682,
+        0.9318
+      ]
+    },
+    {
+      "month": "2025-04",
+      "growthPct": 6.568,
+      "state": 1,
+      "probabilities": [
+        0.1647,
+        0.8353
+      ]
+    },
+    {
+      "month": "2025-05",
+      "growthPct": 19.142,
+      "state": 0,
+      "probabilities": [
+        0.9157,
+        0.0843
+      ]
+    },
+    {
+      "month": "2025-06",
+      "growthPct": 57.87,
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "month": "2025-07",
+      "growthPct": 33.936,
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "month": "2025-08",
+      "growthPct": 4.224,
+      "state": 1,
+      "probabilities": [
+        0.1463,
+        0.8537
+      ]
+    },
+    {
+      "month": "2025-09",
+      "growthPct": 6.447,
+      "state": 1,
+      "probabilities": [
+        0.0386,
+        0.9614
+      ]
+    },
+    {
+      "month": "2025-10",
+      "growthPct": 6.287,
+      "state": 1,
+      "probabilities": [
+        0.0381,
+        0.9619
+      ]
+    },
+    {
+      "month": "2025-11",
+      "growthPct": 3.387,
+      "state": 1,
+      "probabilities": [
+        0.1449,
+        0.8551
+      ]
+    },
+    {
+      "month": "2025-12",
+      "growthPct": -16.273,
+      "state": 0,
+      "probabilities": [
+        0.9832,
+        0.0168
+      ]
+    }
+  ],
+  "warning": "États latents de croissance lumineuse, pas régimes de PIB. Le backtest note la densité prédictive de la radiance, pas une crise économique."
+}

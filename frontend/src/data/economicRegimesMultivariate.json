@@ -1,0 +1,1275 @@
+{
+  "generatedAt": "2026-12-08",
+  "status": "experimental_multisignal_uncalibrated",
+  "model": "HMM gaussien multivarié à émissions diagonales; EM/Baum–Welch, 12 initialisations par K; probabilités forward–backward.",
+  "selection": {
+    "criterion": "BIC comparé entre K=2 et K=3",
+    "selectedStates": 3,
+    "alternatives": {
+      "2": {
+        "logLikelihood": -336.538,
+        "bic": 753.797,
+        "minimumExpectedMonthsInAState": 20.22
+      },
+      "3": {
+        "logLikelihood": -303.353,
+        "bic": 742.657,
+        "minimumExpectedMonthsInAState": 4.0
+      }
+    },
+    "note": "BIC est un critère interne; il ne remplace pas la validation HCP ni un backtest hors échantillon."
+  },
+  "period": {
+    "first": "2020-01",
+    "last": "2025-12",
+    "completeMonths": 70,
+    "sequenceCount": 3,
+    "sequenceStarts": [
+      "2020-01",
+      "2021-07",
+      "2022-07"
+    ],
+    "missingBlackMarbleMonth": "2021-06"
+  },
+  "features": [
+    {
+      "key": "portwatch_calls_yoy_log_pct",
+      "label": "Escales PortWatch · croissance annuelle log (%)",
+      "role": "activité_proxy",
+      "status": "signal observé ou dérivé"
+    },
+    {
+      "key": "portwatch_tonnes_yoy_log_pct",
+      "label": "Tonnage AIS estimé · croissance annuelle log (%)",
+      "role": "activité_proxy",
+      "status": "signal observé ou dérivé"
+    },
+    {
+      "key": "blackmarble_radiance_yoy_log_pct",
+      "label": "Black Marble QA0 · croissance annuelle log (%)",
+      "role": "activité_proxy",
+      "status": "signal observé ou dérivé"
+    },
+    {
+      "key": "hcp_fuel_cpi_three_city_mean_yoy_pct",
+      "label": "IPC carburants HCP · moyenne annuelle 3 villes (%)",
+      "role": "prix",
+      "status": "signal observé ou dérivé"
+    }
+  ],
+  "states": [
+    {
+      "id": 0,
+      "label": "Proxy d’activité bas",
+      "expectedMonths": 43.02,
+      "meanActivityScoreStandardized": -0.109,
+      "emissionMeans": {
+        "portwatch_calls_yoy_log_pct": 3.241,
+        "portwatch_tonnes_yoy_log_pct": 12.378,
+        "blackmarble_radiance_yoy_log_pct": 2.877,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -9.762
+      },
+      "emissionStd": {
+        "portwatch_calls_yoy_log_pct": 13.671,
+        "portwatch_tonnes_yoy_log_pct": 9.436,
+        "blackmarble_radiance_yoy_log_pct": 13.766,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 8.049
+      }
+    },
+    {
+      "id": 1,
+      "label": "Proxy d’activité intermédiaire",
+      "expectedMonths": 22.98,
+      "meanActivityScoreStandardized": 0.069,
+      "emissionMeans": {
+        "portwatch_calls_yoy_log_pct": 11.175,
+        "portwatch_tonnes_yoy_log_pct": 12.729,
+        "blackmarble_radiance_yoy_log_pct": 4.125,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 30.595
+      },
+      "emissionStd": {
+        "portwatch_calls_yoy_log_pct": 9.302,
+        "portwatch_tonnes_yoy_log_pct": 9.538,
+        "blackmarble_radiance_yoy_log_pct": 4.41,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 18.718
+      }
+    },
+    {
+      "id": 2,
+      "label": "Proxy d’activité haut",
+      "expectedMonths": 4.0,
+      "meanActivityScoreStandardized": 0.776,
+      "emissionMeans": {
+        "portwatch_calls_yoy_log_pct": 56.479,
+        "portwatch_tonnes_yoy_log_pct": 35.25,
+        "blackmarble_radiance_yoy_log_pct": -6.721,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -3.651
+      },
+      "emissionStd": {
+        "portwatch_calls_yoy_log_pct": 7.478,
+        "portwatch_tonnes_yoy_log_pct": 5.429,
+        "blackmarble_radiance_yoy_log_pct": 3.393,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 13.15
+      }
+    }
+  ],
+  "transitionMatrix": [
+    {
+      "fromState": 0,
+      "transitions": [
+        {
+          "toState": 0,
+          "probability": 0.9356,
+          "ci90Low": 0.8629,
+          "ci90High": 0.9808
+        },
+        {
+          "toState": 1,
+          "probability": 0.0432,
+          "ci90Low": 0.0084,
+          "ci90High": 0.1043
+        },
+        {
+          "toState": 2,
+          "probability": 0.0213,
+          "ci90Low": 0.0012,
+          "ci90High": 0.0658
+        }
+      ]
+    },
+    {
+      "fromState": 1,
+      "transitions": [
+        {
+          "toState": 0,
+          "probability": 0.0781,
+          "ci90Low": 0.0162,
+          "ci90High": 0.1922
+        },
+        {
+          "toState": 1,
+          "probability": 0.8834,
+          "ci90Low": 0.7489,
+          "ci90High": 0.9628
+        },
+        {
+          "toState": 2,
+          "probability": 0.0385,
+          "ci90Low": 0.0022,
+          "ci90High": 0.1222
+        }
+      ]
+    },
+    {
+      "fromState": 2,
+      "transitions": [
+        {
+          "toState": 0,
+          "probability": 0.2222,
+          "ci90Low": 0.0629,
+          "ci90High": 0.5819
+        },
+        {
+          "toState": 1,
+          "probability": 0.1111,
+          "ci90Low": 0.0085,
+          "ci90High": 0.3931
+        },
+        {
+          "toState": 2,
+          "probability": 0.6666,
+          "ci90Low": 0.2712,
+          "ci90High": 0.8468
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "month": "2020-01",
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 58.16,
+        "portwatch_tonnes_yoy_log_pct": 28.027,
+        "blackmarble_radiance_yoy_log_pct": -4.452,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 13.461
+      }
+    },
+    {
+      "month": "2020-02",
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 60.504,
+        "portwatch_tonnes_yoy_log_pct": 37.211,
+        "blackmarble_radiance_yoy_log_pct": -2.912,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 2.256
+      }
+    },
+    {
+      "month": "2020-03",
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 63.325,
+        "portwatch_tonnes_yoy_log_pct": 42.78,
+        "blackmarble_radiance_yoy_log_pct": -7.776,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -8.144
+      }
+    },
+    {
+      "month": "2020-04",
+      "state": 2,
+      "probabilities": [
+        0.0012,
+        0.0,
+        0.9988
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 43.913,
+        "portwatch_tonnes_yoy_log_pct": 32.978,
+        "blackmarble_radiance_yoy_log_pct": -11.751,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -22.199
+      }
+    },
+    {
+      "month": "2020-05",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 17.997,
+        "portwatch_tonnes_yoy_log_pct": 1.381,
+        "blackmarble_radiance_yoy_log_pct": -11.035,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -25.77
+      }
+    },
+    {
+      "month": "2020-06",
+      "state": 0,
+      "probabilities": [
+        0.9999,
+        0.0001,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 16.315,
+        "portwatch_tonnes_yoy_log_pct": 4.187,
+        "blackmarble_radiance_yoy_log_pct": -5.023,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -18.858
+      }
+    },
+    {
+      "month": "2020-07",
+      "state": 0,
+      "probabilities": [
+        0.9998,
+        0.0002,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 36.188,
+        "portwatch_tonnes_yoy_log_pct": 12.092,
+        "blackmarble_radiance_yoy_log_pct": -0.312,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -12.806
+      }
+    },
+    {
+      "month": "2020-08",
+      "state": 0,
+      "probabilities": [
+        0.9999,
+        0.0001,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 36.074,
+        "portwatch_tonnes_yoy_log_pct": 9.213,
+        "blackmarble_radiance_yoy_log_pct": -3.896,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -12.433
+      }
+    },
+    {
+      "month": "2020-09",
+      "state": 0,
+      "probabilities": [
+        0.9994,
+        0.0006,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 23.94,
+        "portwatch_tonnes_yoy_log_pct": -0.838,
+        "blackmarble_radiance_yoy_log_pct": 0.912,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -12.633
+      }
+    },
+    {
+      "month": "2020-10",
+      "state": 0,
+      "probabilities": [
+        0.9994,
+        0.0006,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 20.646,
+        "portwatch_tonnes_yoy_log_pct": 26.243,
+        "blackmarble_radiance_yoy_log_pct": 0.637,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -16.169
+      }
+    },
+    {
+      "month": "2020-11",
+      "state": 0,
+      "probabilities": [
+        0.9992,
+        0.0008,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 16.602,
+        "portwatch_tonnes_yoy_log_pct": 25.473,
+        "blackmarble_radiance_yoy_log_pct": 6.022,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -15.492
+      }
+    },
+    {
+      "month": "2020-12",
+      "state": 0,
+      "probabilities": [
+        0.9995,
+        0.0005,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 4.517,
+        "portwatch_tonnes_yoy_log_pct": 14.198,
+        "blackmarble_radiance_yoy_log_pct": -0.763,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -11.426
+      }
+    },
+    {
+      "month": "2021-01",
+      "state": 0,
+      "probabilities": [
+        0.9972,
+        0.0028,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -1.25,
+        "portwatch_tonnes_yoy_log_pct": 24.608,
+        "blackmarble_radiance_yoy_log_pct": -4.446,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -11.206
+      }
+    },
+    {
+      "month": "2021-02",
+      "state": 0,
+      "probabilities": [
+        0.7931,
+        0.2069,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 2.917,
+        "portwatch_tonnes_yoy_log_pct": 25.041,
+        "blackmarble_radiance_yoy_log_pct": 2.294,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -3.285
+      }
+    },
+    {
+      "month": "2021-03",
+      "state": 1,
+      "probabilities": [
+        0.1715,
+        0.8285,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 6.28,
+        "portwatch_tonnes_yoy_log_pct": 27.539,
+        "blackmarble_radiance_yoy_log_pct": 6.735,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 5.327
+      }
+    },
+    {
+      "month": "2021-04",
+      "state": 1,
+      "probabilities": [
+        0.0006,
+        0.9994,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 18.984,
+        "portwatch_tonnes_yoy_log_pct": 24.628,
+        "blackmarble_radiance_yoy_log_pct": 13.344,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 19.984
+      }
+    },
+    {
+      "month": "2021-05",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        0.9999,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 33.085,
+        "portwatch_tonnes_yoy_log_pct": 35.157,
+        "blackmarble_radiance_yoy_log_pct": 6.33,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 22.717
+      }
+    },
+    {
+      "month": "2021-07",
+      "state": 1,
+      "probabilities": [
+        0.0001,
+        0.9999,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 8.536,
+        "portwatch_tonnes_yoy_log_pct": 24.705,
+        "blackmarble_radiance_yoy_log_pct": 0.812,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 11.726
+      }
+    },
+    {
+      "month": "2021-08",
+      "state": 1,
+      "probabilities": [
+        0.0001,
+        0.9999,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 6.118,
+        "portwatch_tonnes_yoy_log_pct": 18.428,
+        "blackmarble_radiance_yoy_log_pct": 2.971,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 11.29
+      }
+    },
+    {
+      "month": "2021-09",
+      "state": 1,
+      "probabilities": [
+        0.0001,
+        0.9999,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 1.6,
+        "portwatch_tonnes_yoy_log_pct": 17.164,
+        "blackmarble_radiance_yoy_log_pct": 0.606,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 14.108
+      }
+    },
+    {
+      "month": "2021-10",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 9.614,
+        "portwatch_tonnes_yoy_log_pct": 25.243,
+        "blackmarble_radiance_yoy_log_pct": 4.57,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 20.122
+      }
+    },
+    {
+      "month": "2021-11",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -14.288,
+        "portwatch_tonnes_yoy_log_pct": 2.854,
+        "blackmarble_radiance_yoy_log_pct": 0.878,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 23.993
+      }
+    },
+    {
+      "month": "2021-12",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 4.019,
+        "portwatch_tonnes_yoy_log_pct": 18.112,
+        "blackmarble_radiance_yoy_log_pct": 8.374,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 17.142
+      }
+    },
+    {
+      "month": "2022-01",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 16.22,
+        "portwatch_tonnes_yoy_log_pct": 6.97,
+        "blackmarble_radiance_yoy_log_pct": 7.468,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 16.635
+      }
+    },
+    {
+      "month": "2022-02",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 6.494,
+        "portwatch_tonnes_yoy_log_pct": 0.55,
+        "blackmarble_radiance_yoy_log_pct": 2.676,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 21.152
+      }
+    },
+    {
+      "month": "2022-03",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 12.772,
+        "portwatch_tonnes_yoy_log_pct": 3.434,
+        "blackmarble_radiance_yoy_log_pct": -0.648,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 30.779
+      }
+    },
+    {
+      "month": "2022-04",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 4.783,
+        "portwatch_tonnes_yoy_log_pct": -0.657,
+        "blackmarble_radiance_yoy_log_pct": 2.47,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 51.84
+      }
+    },
+    {
+      "month": "2022-05",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 14.404,
+        "portwatch_tonnes_yoy_log_pct": 9.551,
+        "blackmarble_radiance_yoy_log_pct": 11.147,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 57.25
+      }
+    },
+    {
+      "month": "2022-07",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 16.962,
+        "portwatch_tonnes_yoy_log_pct": 4.849,
+        "blackmarble_radiance_yoy_log_pct": 6.869,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 69.787
+      }
+    },
+    {
+      "month": "2022-08",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 12.795,
+        "portwatch_tonnes_yoy_log_pct": 4.974,
+        "blackmarble_radiance_yoy_log_pct": 1.386,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 50.413
+      }
+    },
+    {
+      "month": "2022-09",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 20.585,
+        "portwatch_tonnes_yoy_log_pct": 11.933,
+        "blackmarble_radiance_yoy_log_pct": 10.382,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 53.481
+      }
+    },
+    {
+      "month": "2022-10",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 13.249,
+        "portwatch_tonnes_yoy_log_pct": 1.156,
+        "blackmarble_radiance_yoy_log_pct": 7.044,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 46.682
+      }
+    },
+    {
+      "month": "2022-11",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 23.484,
+        "portwatch_tonnes_yoy_log_pct": 12.86,
+        "blackmarble_radiance_yoy_log_pct": 1.18,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 56.13
+      }
+    },
+    {
+      "month": "2022-12",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 22.193,
+        "portwatch_tonnes_yoy_log_pct": 12.677,
+        "blackmarble_radiance_yoy_log_pct": -6.824,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 43.996
+      }
+    },
+    {
+      "month": "2023-01",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 6.471,
+        "portwatch_tonnes_yoy_log_pct": 6.734,
+        "blackmarble_radiance_yoy_log_pct": 0.488,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 33.999
+      }
+    },
+    {
+      "month": "2023-02",
+      "state": 1,
+      "probabilities": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 9.694,
+        "portwatch_tonnes_yoy_log_pct": 11.722,
+        "blackmarble_radiance_yoy_log_pct": 2.463,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 22.618
+      }
+    },
+    {
+      "month": "2023-03",
+      "state": 1,
+      "probabilities": [
+        0.195,
+        0.805,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 3.015,
+        "portwatch_tonnes_yoy_log_pct": 12.26,
+        "blackmarble_radiance_yoy_log_pct": 5.275,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 6.054
+      }
+    },
+    {
+      "month": "2023-04",
+      "state": 0,
+      "probabilities": [
+        0.8943,
+        0.1057,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 7.411,
+        "portwatch_tonnes_yoy_log_pct": 10.202,
+        "blackmarble_radiance_yoy_log_pct": 4.701,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -11.199
+      }
+    },
+    {
+      "month": "2023-05",
+      "state": 0,
+      "probabilities": [
+        0.998,
+        0.002,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 0.487,
+        "portwatch_tonnes_yoy_log_pct": 6.943,
+        "blackmarble_radiance_yoy_log_pct": -2.834,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -16.548
+      }
+    },
+    {
+      "month": "2023-06",
+      "state": 0,
+      "probabilities": [
+        0.9998,
+        0.0002,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 4.338,
+        "portwatch_tonnes_yoy_log_pct": 10.761,
+        "blackmarble_radiance_yoy_log_pct": 10.825,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -22.637
+      }
+    },
+    {
+      "month": "2023-07",
+      "state": 0,
+      "probabilities": [
+        0.9993,
+        0.0007,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 9.972,
+        "portwatch_tonnes_yoy_log_pct": 12.046,
+        "blackmarble_radiance_yoy_log_pct": 7.12,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -25.985
+      }
+    },
+    {
+      "month": "2023-08",
+      "state": 0,
+      "probabilities": [
+        0.9991,
+        0.0009,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 10.64,
+        "portwatch_tonnes_yoy_log_pct": 8.422,
+        "blackmarble_radiance_yoy_log_pct": 5.42,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -10.486
+      }
+    },
+    {
+      "month": "2023-09",
+      "state": 0,
+      "probabilities": [
+        0.9996,
+        0.0004,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 6.502,
+        "portwatch_tonnes_yoy_log_pct": 8.628,
+        "blackmarble_radiance_yoy_log_pct": -2.444,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -7.175
+      }
+    },
+    {
+      "month": "2023-10",
+      "state": 0,
+      "probabilities": [
+        0.9996,
+        0.0004,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 7.045,
+        "portwatch_tonnes_yoy_log_pct": 25.619,
+        "blackmarble_radiance_yoy_log_pct": -4.187,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -3.75
+      }
+    },
+    {
+      "month": "2023-11",
+      "state": 0,
+      "probabilities": [
+        0.9996,
+        0.0004,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 1.793,
+        "portwatch_tonnes_yoy_log_pct": 19.404,
+        "blackmarble_radiance_yoy_log_pct": 6.562,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -12.741
+      }
+    },
+    {
+      "month": "2023-12",
+      "state": 0,
+      "probabilities": [
+        0.9995,
+        0.0005,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -0.243,
+        "portwatch_tonnes_yoy_log_pct": 20.709,
+        "blackmarble_radiance_yoy_log_pct": 7.686,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -6.352
+      }
+    },
+    {
+      "month": "2024-01",
+      "state": 0,
+      "probabilities": [
+        0.9995,
+        0.0005,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 0.0,
+        "portwatch_tonnes_yoy_log_pct": 17.45,
+        "blackmarble_radiance_yoy_log_pct": -1.216,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -4.306
+      }
+    },
+    {
+      "month": "2024-02",
+      "state": 0,
+      "probabilities": [
+        0.9997,
+        0.0003,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 6.062,
+        "portwatch_tonnes_yoy_log_pct": 21.413,
+        "blackmarble_radiance_yoy_log_pct": -6.328,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -2.813
+      }
+    },
+    {
+      "month": "2024-03",
+      "state": 0,
+      "probabilities": [
+        0.9959,
+        0.0041,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -6.124,
+        "portwatch_tonnes_yoy_log_pct": 5.433,
+        "blackmarble_radiance_yoy_log_pct": -0.101,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 1.851
+      }
+    },
+    {
+      "month": "2024-04",
+      "state": 0,
+      "probabilities": [
+        0.9834,
+        0.0166,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 0.0,
+        "portwatch_tonnes_yoy_log_pct": 18.039,
+        "blackmarble_radiance_yoy_log_pct": 0.905,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 7.335
+      }
+    },
+    {
+      "month": "2024-05",
+      "state": 0,
+      "probabilities": [
+        0.9992,
+        0.0008,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 1.923,
+        "portwatch_tonnes_yoy_log_pct": 15.479,
+        "blackmarble_radiance_yoy_log_pct": -10.185,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 7.306
+      }
+    },
+    {
+      "month": "2024-06",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -7.592,
+        "portwatch_tonnes_yoy_log_pct": 6.258,
+        "blackmarble_radiance_yoy_log_pct": -36.42,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 5.749
+      }
+    },
+    {
+      "month": "2024-07",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -12.3,
+        "portwatch_tonnes_yoy_log_pct": 10.731,
+        "blackmarble_radiance_yoy_log_pct": -23.123,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": 6.721
+      }
+    },
+    {
+      "month": "2024-08",
+      "state": 0,
+      "probabilities": [
+        0.9997,
+        0.0003,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -8.063,
+        "portwatch_tonnes_yoy_log_pct": 17.645,
+        "blackmarble_radiance_yoy_log_pct": 0.972,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -2.332
+      }
+    },
+    {
+      "month": "2024-09",
+      "state": 0,
+      "probabilities": [
+        0.9999,
+        0.0001,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -11.265,
+        "portwatch_tonnes_yoy_log_pct": 13.424,
+        "blackmarble_radiance_yoy_log_pct": 1.255,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -11.963
+      }
+    },
+    {
+      "month": "2024-10",
+      "state": 0,
+      "probabilities": [
+        0.9999,
+        0.0001,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -7.289,
+        "portwatch_tonnes_yoy_log_pct": 18.04,
+        "blackmarble_radiance_yoy_log_pct": 4.412,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -17.194
+      }
+    },
+    {
+      "month": "2024-11",
+      "state": 0,
+      "probabilities": [
+        0.9998,
+        0.0002,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 1.01,
+        "portwatch_tonnes_yoy_log_pct": 26.215,
+        "blackmarble_radiance_yoy_log_pct": 6.888,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -17.711
+      }
+    },
+    {
+      "month": "2024-12",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -21.045,
+        "portwatch_tonnes_yoy_log_pct": 0.9,
+        "blackmarble_radiance_yoy_log_pct": 14.072,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -15.238
+      }
+    },
+    {
+      "month": "2025-01",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -25.239,
+        "portwatch_tonnes_yoy_log_pct": 2.674,
+        "blackmarble_radiance_yoy_log_pct": 12.719,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -12.942
+      }
+    },
+    {
+      "month": "2025-02",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -37.4,
+        "portwatch_tonnes_yoy_log_pct": -7.479,
+        "blackmarble_radiance_yoy_log_pct": 9.898,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -9.609
+      }
+    },
+    {
+      "month": "2025-03",
+      "state": 0,
+      "probabilities": [
+        0.9999,
+        0.0001,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -1.058,
+        "portwatch_tonnes_yoy_log_pct": 24.21,
+        "blackmarble_radiance_yoy_log_pct": 9.991,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -11.421
+      }
+    },
+    {
+      "month": "2025-04",
+      "state": 0,
+      "probabilities": [
+        0.9997,
+        0.0003,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 3.509,
+        "portwatch_tonnes_yoy_log_pct": 10.732,
+        "blackmarble_radiance_yoy_log_pct": 6.568,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -15.5
+      }
+    },
+    {
+      "month": "2025-05",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -2.899,
+        "portwatch_tonnes_yoy_log_pct": 7.601,
+        "blackmarble_radiance_yoy_log_pct": 19.142,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -15.971
+      }
+    },
+    {
+      "month": "2025-06",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 4.721,
+        "portwatch_tonnes_yoy_log_pct": 10.69,
+        "blackmarble_radiance_yoy_log_pct": 57.87,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -13.791
+      }
+    },
+    {
+      "month": "2025-07",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 5.352,
+        "portwatch_tonnes_yoy_log_pct": 16.707,
+        "blackmarble_radiance_yoy_log_pct": 33.937,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -11.669
+      }
+    },
+    {
+      "month": "2025-08",
+      "state": 0,
+      "probabilities": [
+        0.9991,
+        0.0009,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 5.928,
+        "portwatch_tonnes_yoy_log_pct": 19.611,
+        "blackmarble_radiance_yoy_log_pct": 4.224,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -9.355
+      }
+    },
+    {
+      "month": "2025-09",
+      "state": 0,
+      "probabilities": [
+        0.9987,
+        0.0013,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 13.184,
+        "portwatch_tonnes_yoy_log_pct": 22.67,
+        "blackmarble_radiance_yoy_log_pct": 6.447,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -8.685
+      }
+    },
+    {
+      "month": "2025-10",
+      "state": 0,
+      "probabilities": [
+        0.9994,
+        0.0006,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": -3.474,
+        "portwatch_tonnes_yoy_log_pct": -11.652,
+        "blackmarble_radiance_yoy_log_pct": 6.287,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -6.094
+      }
+    },
+    {
+      "month": "2025-11",
+      "state": 0,
+      "probabilities": [
+        0.9989,
+        0.0011,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 2.236,
+        "portwatch_tonnes_yoy_log_pct": -6.627,
+        "blackmarble_radiance_yoy_log_pct": 3.387,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -4.534
+      }
+    },
+    {
+      "month": "2025-12",
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "features": {
+        "portwatch_calls_yoy_log_pct": 17.074,
+        "portwatch_tonnes_yoy_log_pct": 7.652,
+        "blackmarble_radiance_yoy_log_pct": -16.273,
+        "hcp_fuel_cpi_three_city_mean_yoy_pct": -4.827
+      }
+    }
+  ],
+  "current": {
+    "month": "2025-12",
+    "state": 0,
+    "label": "Proxy d’activité bas",
+    "probabilities": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "observedFeatures": {
+      "portwatch_calls_yoy_log_pct": 17.074,
+      "portwatch_tonnes_yoy_log_pct": 7.652,
+      "blackmarble_radiance_yoy_log_pct": -16.273,
+      "hcp_fuel_cpi_three_city_mean_yoy_pct": -4.827
+    },
+    "nextMonthConditionalRegimeProbabilities": [
+      0.9356,
+      0.0432,
+      0.0213
+    ]
+  },
+  "officialCalibration": {
+    "status": "not_calibrated",
+    "target": "PIB réel et valeur ajoutée sectorielle HCP TTA",
+    "lastYear": 2024,
+    "reason": "Comptes régionaux annuels; trop peu de variations réelles pour valider des états mensuels. Le modèle infère les régimes des émissions, il n’est pas une mesure de PIB."
+  },
+  "limits": [
+    "Les états décrivent la distribution jointe des indicateurs disponibles; les étiquettes bas/intermédiaire/haut ordonnent les émissions d’activité (port + lumières) et ne signifient pas contraction, expansion ou crise du PIB.",
+    "Les tonnes PortWatch sont estimées AIS; les radiances sont un proxy spatial; le CPI carburant est un signal de prix non pondéré sur trois villes.",
+    "La moyenne des trois villes CPI est dérivée et n’est pas un IPC officiel régional.",
+    "Les probabilités de régime et de transition sont conditionnelles au modèle; elles ne constituent pas des probabilités de crise ni une prévision économique validée.",
+    "Les intervalles de transition ne couvrent pas l’incertitude de spécification, de qualité satellitaire ou de révision de source.",
+    "Aucune causalité ou TVTP de choc n’est estimée. Les chocs énergie, demande européenne, stress hydrique et perturbations portuaires restent à intégrer après harmonisation et validation hors échantillon.",
+    "Le panel conjoint s’arrête à décembre 2025; il ne fournit pas encore un nowcast quasi réel de 2026."
+  ]
+}

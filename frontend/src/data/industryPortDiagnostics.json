@@ -1,0 +1,1163 @@
+{
+  "generatedAt": "2026-12-08",
+  "universe": "HCP CEE permanent employment, 2023–2024; four mutually exhaustive sectors in the provided table.",
+  "regional": {
+    "permanentJobs": 501547,
+    "industrialJobs": 236124,
+    "industrialEstablishments": 16618,
+    "topTwoProvincesIndustrySharePct": 84.17
+  },
+  "provinces": [
+    {
+      "province": "Tanger-Assilah",
+      "permanentJobs": 301551,
+      "regionalPermanentJobsSharePct": 60.12,
+      "industrialJobs": 163407,
+      "regionalIndustrialJobsSharePct": 69.2,
+      "industrialEstablishments": 8619,
+      "jobsPerIndustrialEstablishment": 18.96,
+      "industryLq": 1.151,
+      "sectorMixHhi": 0.3928,
+      "sectorDiversityEntropy": 0.7736,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 163407,
+          "sharePct": 54.19,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 1.151,
+          "establishments": 8619
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 6708,
+          "sharePct": 2.22,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 0.88,
+          "establishments": 1792
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 52884,
+          "sharePct": 17.54,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 0.755,
+          "establishments": 26981
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 78552,
+          "sharePct": 26.05,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 0.959,
+          "establishments": 20379
+        }
+      ]
+    },
+    {
+      "province": "Fahs-Anjra",
+      "permanentJobs": 41507,
+      "regionalPermanentJobsSharePct": 8.28,
+      "industrialJobs": 35330,
+      "regionalIndustrialJobsSharePct": 14.96,
+      "industrialEstablishments": 305,
+      "jobsPerIndustrialEstablishment": 115.84,
+      "industryLq": 1.808,
+      "sectorMixHhi": 0.7379,
+      "sectorDiversityEntropy": 0.3771,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 35330,
+          "sharePct": 85.12,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 1.808,
+          "establishments": 305
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 303,
+          "sharePct": 0.73,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 0.289,
+          "establishments": 49
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 1240,
+          "sharePct": 2.99,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 0.129,
+          "establishments": 790
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 4634,
+          "sharePct": 11.16,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 0.411,
+          "establishments": 581
+        }
+      ]
+    },
+    {
+      "province": "Larache",
+      "permanentJobs": 49908,
+      "regionalPermanentJobsSharePct": 9.95,
+      "industrialJobs": 15795,
+      "regionalIndustrialJobsSharePct": 6.69,
+      "industrialEstablishments": 1732,
+      "jobsPerIndustrialEstablishment": 9.12,
+      "industryLq": 0.672,
+      "sectorMixHhi": 0.3311,
+      "sectorDiversityEntropy": 0.8442,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 15795,
+          "sharePct": 31.65,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 0.672,
+          "establishments": 1732
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 1346,
+          "sharePct": 2.7,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 1.067,
+          "establishments": 616
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 20657,
+          "sharePct": 41.39,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 1.782,
+          "establishments": 8055
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 12110,
+          "sharePct": 24.26,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 0.893,
+          "establishments": 4489
+        }
+      ]
+    },
+    {
+      "province": "Tétouan",
+      "permanentJobs": 52300,
+      "regionalPermanentJobsSharePct": 10.43,
+      "industrialJobs": 14101,
+      "regionalIndustrialJobsSharePct": 5.97,
+      "industrialEstablishments": 2506,
+      "jobsPerIndustrialEstablishment": 5.63,
+      "industryLq": 0.573,
+      "sectorMixHhi": 0.3158,
+      "sectorDiversityEntropy": 0.8695,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 14101,
+          "sharePct": 26.96,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 0.573,
+          "establishments": 2506
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 1837,
+          "sharePct": 3.51,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 1.39,
+          "establishments": 730
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 18634,
+          "sharePct": 35.63,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 1.534,
+          "establishments": 10777
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 17728,
+          "sharePct": 33.9,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 1.248,
+          "establishments": 5894
+        }
+      ]
+    },
+    {
+      "province": "M’diq-Fnideq",
+      "permanentJobs": 19881,
+      "regionalPermanentJobsSharePct": 3.96,
+      "industrialJobs": 2366,
+      "regionalIndustrialJobsSharePct": 1.0,
+      "industrialEstablishments": 1166,
+      "jobsPerIndustrialEstablishment": 2.03,
+      "industryLq": 0.253,
+      "sectorMixHhi": 0.3664,
+      "sectorDiversityEntropy": 0.8092,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 2366,
+          "sharePct": 11.9,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 0.253,
+          "establishments": 1166
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 904,
+          "sharePct": 4.55,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 1.799,
+          "establishments": 360
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 7832,
+          "sharePct": 39.39,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 1.696,
+          "establishments": 5520
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 8779,
+          "sharePct": 44.16,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 1.626,
+          "establishments": 2673
+        }
+      ]
+    },
+    {
+      "province": "Al Hoceima",
+      "permanentJobs": 16908,
+      "regionalPermanentJobsSharePct": 3.37,
+      "industrialJobs": 2235,
+      "regionalIndustrialJobsSharePct": 0.95,
+      "industrialEstablishments": 840,
+      "jobsPerIndustrialEstablishment": 2.66,
+      "industryLq": 0.281,
+      "sectorMixHhi": 0.3561,
+      "sectorDiversityEntropy": 0.825,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 2235,
+          "sharePct": 13.22,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 0.281,
+          "establishments": 840
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 806,
+          "sharePct": 4.77,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 1.886,
+          "establishments": 416
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 6955,
+          "sharePct": 41.13,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 1.771,
+          "establishments": 4741
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 6912,
+          "sharePct": 40.88,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 1.505,
+          "establishments": 2961
+        }
+      ]
+    },
+    {
+      "province": "Ouezzane",
+      "permanentJobs": 8383,
+      "regionalPermanentJobsSharePct": 1.67,
+      "industrialJobs": 1595,
+      "regionalIndustrialJobsSharePct": 0.68,
+      "industrialEstablishments": 964,
+      "jobsPerIndustrialEstablishment": 1.65,
+      "industryLq": 0.404,
+      "sectorMixHhi": 0.3349,
+      "sectorDiversityEntropy": 0.8554,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 1595,
+          "sharePct": 19.03,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 0.404,
+          "establishments": 964
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 384,
+          "sharePct": 4.58,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 1.813,
+          "establishments": 143
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 3613,
+          "sharePct": 43.1,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 1.855,
+          "establishments": 2777
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 2791,
+          "sharePct": 33.29,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 1.226,
+          "establishments": 1549
+        }
+      ]
+    },
+    {
+      "province": "Chefchaouen",
+      "permanentJobs": 11109,
+      "regionalPermanentJobsSharePct": 2.21,
+      "industrialJobs": 1295,
+      "regionalIndustrialJobsSharePct": 0.55,
+      "industrialEstablishments": 486,
+      "jobsPerIndustrialEstablishment": 2.66,
+      "industryLq": 0.248,
+      "sectorMixHhi": 0.3749,
+      "sectorDiversityEntropy": 0.7897,
+      "sectors": [
+        {
+          "key": "industry",
+          "label": "Emploi industriel",
+          "jobs": 1295,
+          "sharePct": 11.66,
+          "regionalSharePct": 47.08,
+          "locationQuotient": 0.248,
+          "establishments": 486
+        },
+        {
+          "key": "construction",
+          "label": "Construction",
+          "jobs": 386,
+          "sharePct": 3.47,
+          "regionalSharePct": 2.53,
+          "locationQuotient": 1.375,
+          "establishments": 136
+        },
+        {
+          "key": "commerce",
+          "label": "Commerce",
+          "jobs": 4699,
+          "sharePct": 42.3,
+          "regionalSharePct": 23.23,
+          "locationQuotient": 1.821,
+          "establishments": 3567
+        },
+        {
+          "key": "services",
+          "label": "Services",
+          "jobs": 4729,
+          "sharePct": 42.57,
+          "regionalSharePct": 27.16,
+          "locationQuotient": 1.567,
+          "establishments": 2059
+        }
+      ]
+    }
+  ],
+  "ports": {
+    "anp": {
+      "period": "S1 2026",
+      "tonnes": 83867563.0,
+      "yoyPct": 6.7,
+      "nationalGlobalSharePct": null,
+      "nationalDomesticSharePct": null,
+      "status": "observation officielle ANP; la part globale comprend le transbordement"
+    },
+    "portWatchMonthly": [
+      {
+        "month": "2019-01",
+        "calls": 180,
+        "tonnes": 4738445,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2019-02",
+        "calls": 166,
+        "tonnes": 4038198,
+        "daysObserved": 28,
+        "partial": false
+      },
+      {
+        "month": "2019-03",
+        "calls": 172,
+        "tonnes": 4117692,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2019-04",
+        "calls": 185,
+        "tonnes": 4451078,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2019-05",
+        "calls": 213,
+        "tonnes": 5418945,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2019-06",
+        "calls": 237,
+        "tonnes": 5694419,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2019-07",
+        "calls": 211,
+        "tonnes": 5002118,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2019-08",
+        "calls": 221,
+        "tonnes": 5457666,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2019-09",
+        "calls": 244,
+        "tonnes": 5534575,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2019-10",
+        "calls": 266,
+        "tonnes": 5117893,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2019-11",
+        "calls": 299,
+        "tonnes": 5433848,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2019-12",
+        "calls": 303,
+        "tonnes": 5500493,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2020-01",
+        "calls": 322,
+        "tonnes": 6271250,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2020-02",
+        "calls": 304,
+        "tonnes": 5858597,
+        "daysObserved": 29,
+        "partial": false
+      },
+      {
+        "month": "2020-03",
+        "calls": 324,
+        "tonnes": 6316031,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2020-04",
+        "calls": 287,
+        "tonnes": 6189918,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2020-05",
+        "calls": 255,
+        "tonnes": 5494329,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2020-06",
+        "calls": 279,
+        "tonnes": 5937885,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2020-07",
+        "calls": 303,
+        "tonnes": 5645040,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2020-08",
+        "calls": 317,
+        "tonnes": 5984379,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2020-09",
+        "calls": 310,
+        "tonnes": 5488397,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2020-10",
+        "calls": 327,
+        "tonnes": 6653707,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2020-11",
+        "calls": 353,
+        "tonnes": 7010271,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2020-12",
+        "calls": 317,
+        "tonnes": 6339612,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2021-01",
+        "calls": 318,
+        "tonnes": 8020918,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2021-02",
+        "calls": 313,
+        "tonnes": 7525694,
+        "daysObserved": 28,
+        "partial": false
+      },
+      {
+        "month": "2021-03",
+        "calls": 345,
+        "tonnes": 8318510,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2021-04",
+        "calls": 347,
+        "tonnes": 7918525,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2021-05",
+        "calls": 355,
+        "tonnes": 7809111,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2021-06",
+        "calls": 342,
+        "tonnes": 7752826,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2021-07",
+        "calls": 330,
+        "tonnes": 7227001,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2021-08",
+        "calls": 337,
+        "tonnes": 7195349,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2021-09",
+        "calls": 315,
+        "tonnes": 6516089,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2021-10",
+        "calls": 360,
+        "tonnes": 8564318,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2021-11",
+        "calls": 306,
+        "tonnes": 7213219,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2021-12",
+        "calls": 330,
+        "tonnes": 7598426,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2022-01",
+        "calls": 374,
+        "tonnes": 8599947,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2022-02",
+        "calls": 334,
+        "tonnes": 7567168,
+        "daysObserved": 28,
+        "partial": false
+      },
+      {
+        "month": "2022-03",
+        "calls": 392,
+        "tonnes": 8609116,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2022-04",
+        "calls": 364,
+        "tonnes": 7866696,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2022-05",
+        "calls": 410,
+        "tonnes": 8591714,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2022-06",
+        "calls": 406,
+        "tonnes": 8660927,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2022-07",
+        "calls": 391,
+        "tonnes": 7586043,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2022-08",
+        "calls": 383,
+        "tonnes": 7562302,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2022-09",
+        "calls": 387,
+        "tonnes": 7341939,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2022-10",
+        "calls": 411,
+        "tonnes": 8663914,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2022-11",
+        "calls": 387,
+        "tonnes": 8203155,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2022-12",
+        "calls": 412,
+        "tonnes": 8625402,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2023-01",
+        "calls": 399,
+        "tonnes": 9198994,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2023-02",
+        "calls": 368,
+        "tonnes": 8508299,
+        "daysObserved": 28,
+        "partial": false
+      },
+      {
+        "month": "2023-03",
+        "calls": 404,
+        "tonnes": 9732059,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2023-04",
+        "calls": 392,
+        "tonnes": 8711662,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2023-05",
+        "calls": 412,
+        "tonnes": 9209424,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2023-06",
+        "calls": 424,
+        "tonnes": 9644939,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2023-07",
+        "calls": 432,
+        "tonnes": 8557199,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2023-08",
+        "calls": 426,
+        "tonnes": 8226769,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2023-09",
+        "calls": 413,
+        "tonnes": 8003522,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2023-10",
+        "calls": 441,
+        "tonnes": 11193794,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2023-11",
+        "calls": 394,
+        "tonnes": 9959784,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2023-12",
+        "calls": 411,
+        "tonnes": 10609994,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2024-01",
+        "calls": 399,
+        "tonnes": 10952828,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2024-02",
+        "calls": 391,
+        "tonnes": 10539905,
+        "daysObserved": 29,
+        "partial": false
+      },
+      {
+        "month": "2024-03",
+        "calls": 380,
+        "tonnes": 10275419,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2024-04",
+        "calls": 392,
+        "tonnes": 10433853,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2024-05",
+        "calls": 420,
+        "tonnes": 10751228,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2024-06",
+        "calls": 393,
+        "tonnes": 10267832,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2024-07",
+        "calls": 382,
+        "tonnes": 9526585,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2024-08",
+        "calls": 393,
+        "tonnes": 9814327,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2024-09",
+        "calls": 369,
+        "tonnes": 9153401,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2024-10",
+        "calls": 410,
+        "tonnes": 13406748,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2024-11",
+        "calls": 398,
+        "tonnes": 12944961,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2024-12",
+        "calls": 333,
+        "tonnes": 10705916,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2025-01",
+        "calls": 310,
+        "tonnes": 11249692,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2025-02",
+        "calls": 269,
+        "tonnes": 9780379,
+        "daysObserved": 28,
+        "partial": false
+      },
+      {
+        "month": "2025-03",
+        "calls": 376,
+        "tonnes": 13090144,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2025-04",
+        "calls": 406,
+        "tonnes": 11615848,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2025-05",
+        "calls": 408,
+        "tonnes": 11600333,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2025-06",
+        "calls": 412,
+        "tonnes": 11426218,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2025-07",
+        "calls": 403,
+        "tonnes": 11258887,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2025-08",
+        "calls": 417,
+        "tonnes": 11940731,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2025-09",
+        "calls": 421,
+        "tonnes": 11482530,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2025-10",
+        "calls": 396,
+        "tonnes": 11932229,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2025-11",
+        "calls": 407,
+        "tonnes": 12114914,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2025-12",
+        "calls": 395,
+        "tonnes": 11557254,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2026-01",
+        "calls": 343,
+        "tonnes": 10116572,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2026-02",
+        "calls": 335,
+        "tonnes": 9845501,
+        "daysObserved": 28,
+        "partial": false
+      },
+      {
+        "month": "2026-03",
+        "calls": 396,
+        "tonnes": 11526269,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2026-04",
+        "calls": 338,
+        "tonnes": 9556421,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2026-05",
+        "calls": 410,
+        "tonnes": 12230994,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2026-06",
+        "calls": 401,
+        "tonnes": 12110132,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2026-07",
+        "calls": 386,
+        "tonnes": 11724943,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2026-08",
+        "calls": 385,
+        "tonnes": 12182970,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2026-09",
+        "calls": 363,
+        "tonnes": 11007742,
+        "daysObserved": 30,
+        "partial": false
+      },
+      {
+        "month": "2026-10",
+        "calls": 389,
+        "tonnes": 11888555,
+        "daysObserved": 31,
+        "partial": false
+      },
+      {
+        "month": "2026-11",
+        "calls": 327,
+        "tonnes": 10906191,
+        "daysObserved": 27,
+        "partial": true
+      }
+    ],
+    "portWatchCoverage": {
+      "months": 95,
+      "firstMonth": "2019-01",
+      "latestDate": "2026-11-27",
+      "lastCompleteMonth": "2026-10"
+    }
+  },
+  "metadata": [
+    {
+      "key": "industrialJobs",
+      "label": "Emplois industriels permanents",
+      "definition": "Effectifs permanents des établissements de l’industrie recensés dans le CEE.",
+      "interpretation": "Mesure la taille de l’emploi industriel enregistré, pas la production, la productivité ni l’emploi informel.",
+      "source": "HCP, CEE TTA 2023–2024, tableau emploi par province et secteur",
+      "date": "2023–2024",
+      "method": "Valeur publiée",
+      "status": "Observation officielle",
+      "reliability": "Élevée pour le champ couvert par le CEE"
+    },
+    {
+      "key": "industryLq",
+      "label": "Quotient de localisation industriel",
+      "definition": "(emplois industriels provinciaux / emplois CEE provinciaux) ÷ (emplois industriels TTA / emplois CEE TTA).",
+      "interpretation": "> 1 signifie que l’industrie pèse plus dans l’emploi CEE provincial que dans le profil CEE régional.",
+      "source": "HCP CEE 2023–2024, mêmes univers sectoriels",
+      "date": "2023–2024",
+      "method": "Calcul dérivé; référence = TTA",
+      "status": "Calcul dérivé",
+      "reliability": "Élevée pour la comparaison régionale; ne vaut pas comparaison nationale"
+    },
+    {
+      "key": "sectorMixHhi",
+      "label": "Concentration du mix sectoriel (HHI)",
+      "definition": "Somme des carrés des parts d’emploi des quatre secteurs CEE : industrie, construction, commerce, services.",
+      "interpretation": "Valeur plus élevée = emploi CEE réparti sur moins de secteurs; périmètre limité aux quatre secteurs du tableau.",
+      "source": "HCP CEE 2023–2024",
+      "date": "2023–2024",
+      "method": "Calcul dérivé, HHI non normalisé",
+      "status": "Calcul dérivé",
+      "reliability": "Élevée pour ce périmètre"
+    },
+    {
+      "key": "sectorDiversityEntropy",
+      "label": "Diversification sectorielle",
+      "definition": "Entropie de Shannon normalisée des parts d’emploi des quatre secteurs CEE, entre 0 et 1.",
+      "interpretation": "Proche de 1 = parts plus équilibrées; ne mesure pas la diversité des activités à l’intérieur de chaque secteur.",
+      "source": "HCP CEE 2023–2024",
+      "date": "2023–2024",
+      "method": "Calcul dérivé, normalisé par ln(4)",
+      "status": "Calcul dérivé",
+      "reliability": "Élevée pour ce périmètre"
+    },
+    {
+      "key": "portWatchMonthly",
+      "label": "Escales PortWatch",
+      "definition": "Somme mensuelle des mouvements de navires estimés par AIS pour Tanger Med.",
+      "interpretation": "Signal de connectivité maritime; les mouvements ne sont pas des tonnes produites dans la région.",
+      "source": "IMF PortWatch, AIS estimate, port1265",
+      "date": "2026-11-27",
+      "method": "Agrégation mensuelle des observations quotidiennes; dernier mois signalé incomplet",
+      "status": "Estimation statistique AIS",
+      "reliability": "Moyenne; couverture et classification AIS dépendantes de la source"
+    },
+    {
+      "key": "anpPort",
+      "label": "Trafic portuaire ANP",
+      "definition": "Tonnage Tanger Med et parts publiées du trafic portuaire national.",
+      "interpretation": "La part globale inclut le transbordement et ne constitue pas une part de valeur ajoutée TTA.",
+      "source": "ANP, fin juin 2026",
+      "date": "S1 2026",
+      "method": "Valeurs publiées",
+      "status": "Observation officielle",
+      "reliability": "Élevée pour les volumes portuaires"
+    }
+  ]
+}

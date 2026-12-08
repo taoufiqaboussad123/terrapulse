@@ -1,0 +1,6409 @@
+{
+  "method": "gravity_commute_experiment_v1",
+  "generatedAt": "2026-12-08",
+  "observed": {
+    "rgphEmployedResidents": 1084739,
+    "ceePermanentJobs": 501547,
+    "ceeIndustrialJobs": 236124,
+    "modeSharesPct": {
+      "À pied": 42.6,
+      "Moto / vélo": 3.4,
+      "Voiture privée": 10.3,
+      "Bus": 5.5,
+      "Taxi": 9.4,
+      "Transport employeur": 18.3,
+      "Train": 0.1,
+      "Tram": 0.0,
+      "Transport informel": 2.2,
+      "Animaux": 1.3,
+      "Autre": 0.5,
+      "Sans déplacement": 6.4
+    },
+    "cnerRoadSections": 41,
+    "cnerTmjaMean": 5165.0,
+    "cnerTmjaMax": 31001.0,
+    "osmFuelStations": 200,
+    "roadAccidents2024": 11534,
+    "roadDeaths2024": 323,
+    "no2Latest": {
+      "date": "2026-12-06",
+      "value": 2.04015159397386e-05
+    },
+    "viirsLatest": {
+      "date": "2026-11-28",
+      "value": 1.5184240028682352
+    },
+    "unemploymentPct": 6.8,
+    "unemploymentPeriod": "T3 2026",
+    "fuelCpiLatest": "2026-08",
+    "fuelCpiSeries": [
+      {
+        "city": "Tétouan",
+        "month": "2026-08",
+        "value": 160.4
+      },
+      {
+        "city": "Tanger",
+        "month": "2026-08",
+        "value": 155.2
+      },
+      {
+        "city": "Al Hoceima",
+        "month": "2026-08",
+        "value": 151.4
+      }
+    ],
+    "portTonnesS1": 83867563.0,
+    "portGrowthPct": 6.7,
+    "dieselRetailSnapshot": {
+      "date": "2026-12-01",
+      "min": 15.2,
+      "max": 15.5,
+      "source": "Sadiqi Station"
+    },
+    "googleTrendsOffer": {
+      "week": "2026-12-06",
+      "index": 25.0,
+      "legacyRegion": "Tanger-Tétouan",
+      "zeroShare": 0.3473282442748092,
+      "observations": 262
+    },
+    "cnerWeekdayProfile": {
+      "lundi": 23638,
+      "mardi": 23341,
+      "mercredi": 23340,
+      "jeudi": 23863,
+      "vendredi": 23256,
+      "samedi": 23929,
+      "dimanche": 24017
+    },
+    "portWatchLatest": {
+      "date": "2026-11-27",
+      "calls": 8,
+      "tonnes": 431825,
+      "source": "IMF PortWatch / AIS"
+    },
+    "modeledWorkerKmOneWay": 17573840,
+    "modeledAvgDistanceKm": 35.0,
+    "modeledCarCommuters": 51659,
+    "modeledCarVehicleKmDay": 2784778,
+    "modeledCarLitresDay": 194934
+  },
+  "communes": [
+    {
+      "name": "Tanger",
+      "code": "01.511.01.0",
+      "province": "Tanger-Assilah",
+      "lat": 35.75781,
+      "lon": -5.82681,
+      "areaKm2": 149.092,
+      "employedResidents": 414399,
+      "residentWorkerDensityPerKm2": 2779.48,
+      "worldPopWeight": 193031.7,
+      "modeSharesPct": {
+        "À pied": 25.6,
+        "Moto / vélo": 2.5,
+        "Voiture privée": 12.8,
+        "Bus": 7.7,
+        "Taxi": 11.8,
+        "Transport employeur": 34.3,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.8,
+        "Animaux": 0.1,
+        "Autre": 0.4,
+        "Sans déplacement": 3.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Assilah",
+      "code": "01.511.01.01",
+      "province": "Tanger-Assilah",
+      "lat": 35.46432,
+      "lon": -6.02619,
+      "areaKm2": 33.152,
+      "employedResidents": 9134,
+      "residentWorkerDensityPerKm2": 275.52,
+      "worldPopWeight": 3599.5,
+      "modeSharesPct": {
+        "À pied": 58.7,
+        "Moto / vélo": 7.1,
+        "Voiture privée": 9.8,
+        "Bus": 5.2,
+        "Taxi": 4.7,
+        "Transport employeur": 5.2,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.2,
+        "Animaux": 0.2,
+        "Autre": 0.6,
+        "Sans déplacement": 7.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Gueznaia",
+      "code": "01.511.01.09",
+      "province": "Tanger-Assilah",
+      "lat": 35.69977,
+      "lon": -5.90883,
+      "areaKm2": 70.123,
+      "employedResidents": 29055,
+      "residentWorkerDensityPerKm2": 414.35,
+      "worldPopWeight": 43192.2,
+      "modeSharesPct": {
+        "À pied": 18.6,
+        "Moto / vélo": 3.4,
+        "Voiture privée": 12.0,
+        "Bus": 11.1,
+        "Taxi": 7.0,
+        "Transport employeur": 41.4,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.5,
+        "Animaux": 0.1,
+        "Autre": 0.8,
+        "Sans déplacement": 4.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Hjar Ennhal",
+      "code": "01.511.05.19",
+      "province": "Tanger-Assilah",
+      "lat": 35.65831,
+      "lon": -5.89879,
+      "areaKm2": 103.081,
+      "employedResidents": 6584,
+      "residentWorkerDensityPerKm2": 63.87,
+      "worldPopWeight": 15963.8,
+      "modeSharesPct": {
+        "À pied": 23.1,
+        "Moto / vélo": 6.8,
+        "Voiture privée": 5.4,
+        "Bus": 11.6,
+        "Taxi": 3.5,
+        "Transport employeur": 33.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 7.9,
+        "Animaux": 0.2,
+        "Autre": 1.1,
+        "Sans déplacement": 6.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Dar Chaoui",
+      "code": "01.511.05.07",
+      "province": "Tanger-Assilah",
+      "lat": 35.55706,
+      "lon": -5.74182,
+      "areaKm2": 95.876,
+      "employedResidents": 1020,
+      "residentWorkerDensityPerKm2": 10.64,
+      "worldPopWeight": 6454.8,
+      "modeSharesPct": {
+        "À pied": 35.8,
+        "Moto / vélo": 2.1,
+        "Voiture privée": 3.7,
+        "Bus": 13.2,
+        "Taxi": 1.5,
+        "Transport employeur": 7.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 12.7,
+        "Animaux": 0.4,
+        "Autre": 0.0,
+        "Sans déplacement": 22.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Al Manzla",
+      "code": "01.511.05.01",
+      "province": "Tanger-Assilah",
+      "lat": 35.54421,
+      "lon": -5.84675,
+      "areaKm2": 90.109,
+      "employedResidents": 674,
+      "residentWorkerDensityPerKm2": 7.48,
+      "worldPopWeight": 4058.3,
+      "modeSharesPct": {
+        "À pied": 56.8,
+        "Moto / vélo": 2.7,
+        "Voiture privée": 2.8,
+        "Bus": 8.5,
+        "Taxi": 1.5,
+        "Transport employeur": 10.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.6,
+        "Animaux": 1.3,
+        "Autre": 0.4,
+        "Sans déplacement": 11.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Laaouama",
+      "code": "01.511.05.17",
+      "province": "Tanger-Assilah",
+      "lat": 35.70002,
+      "lon": -5.79627,
+      "areaKm2": 61.089,
+      "employedResidents": 4954,
+      "residentWorkerDensityPerKm2": 81.09,
+      "worldPopWeight": 17899.8,
+      "modeSharesPct": {
+        "À pied": 25.4,
+        "Moto / vélo": 7.0,
+        "Voiture privée": 9.0,
+        "Bus": 10.7,
+        "Taxi": 21.7,
+        "Transport employeur": 19.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.3,
+        "Animaux": 0.2,
+        "Autre": 0.4,
+        "Sans déplacement": 5.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sebt Azzinate",
+      "code": "01.511.05.05",
+      "province": "Tanger-Assilah",
+      "lat": 35.64422,
+      "lon": -5.76142,
+      "areaKm2": 61.762,
+      "employedResidents": 1626,
+      "residentWorkerDensityPerKm2": 26.33,
+      "worldPopWeight": 15256.7,
+      "modeSharesPct": {
+        "À pied": 45.9,
+        "Moto / vélo": 5.9,
+        "Voiture privée": 6.2,
+        "Bus": 16.1,
+        "Taxi": 1.4,
+        "Transport employeur": 11.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 6.9,
+        "Animaux": 0.2,
+        "Autre": 0.7,
+        "Sans déplacement": 4.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Aquouass Briech",
+      "code": "01.511.03.03",
+      "province": "Tanger-Assilah",
+      "lat": 35.54462,
+      "lon": -5.96777,
+      "areaKm2": 66.762,
+      "employedResidents": 1093,
+      "residentWorkerDensityPerKm2": 16.37,
+      "worldPopWeight": 6335.8,
+      "modeSharesPct": {
+        "À pied": 31.0,
+        "Moto / vélo": 6.3,
+        "Voiture privée": 8.5,
+        "Bus": 16.0,
+        "Taxi": 11.3,
+        "Transport employeur": 8.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.3,
+        "Animaux": 0.6,
+        "Autre": 0.5,
+        "Sans déplacement": 15.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Had Al Gharbia",
+      "code": "01.511.03.15",
+      "province": "Tanger-Assilah",
+      "lat": 35.48442,
+      "lon": -5.94,
+      "areaKm2": 132.142,
+      "employedResidents": 4657,
+      "residentWorkerDensityPerKm2": 35.24,
+      "worldPopWeight": 18487.0,
+      "modeSharesPct": {
+        "À pied": 30.8,
+        "Moto / vélo": 2.4,
+        "Voiture privée": 3.9,
+        "Bus": 5.4,
+        "Taxi": 2.5,
+        "Transport employeur": 11.7,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 3.5,
+        "Animaux": 2.2,
+        "Autre": 0.6,
+        "Sans déplacement": 36.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sahel Chamali",
+      "code": "01.511.03.11",
+      "province": "Tanger-Assilah",
+      "lat": 35.38328,
+      "lon": -6.03324,
+      "areaKm2": 84.408,
+      "employedResidents": 1719,
+      "residentWorkerDensityPerKm2": 20.37,
+      "worldPopWeight": 7798.3,
+      "modeSharesPct": {
+        "À pied": 55.8,
+        "Moto / vélo": 3.4,
+        "Voiture privée": 2.0,
+        "Bus": 0.9,
+        "Taxi": 9.1,
+        "Transport employeur": 3.7,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 14.5,
+        "Animaux": 3.7,
+        "Autre": 0.1,
+        "Sans déplacement": 6.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sidi Lyamani",
+      "code": "01.511.03.13",
+      "province": "Tanger-Assilah",
+      "lat": 35.35385,
+      "lon": -5.9756,
+      "areaKm2": 76.653,
+      "employedResidents": 3408,
+      "residentWorkerDensityPerKm2": 44.46,
+      "worldPopWeight": 14833.4,
+      "modeSharesPct": {
+        "À pied": 47.2,
+        "Moto / vélo": 2.3,
+        "Voiture privée": 4.9,
+        "Bus": 6.0,
+        "Taxi": 2.1,
+        "Transport employeur": 5.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 11.4,
+        "Animaux": 4.0,
+        "Autre": 0.4,
+        "Sans déplacement": 15.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "M'diq",
+      "code": "01.573.01.05",
+      "province": "M’diq-Fnideq",
+      "lat": 35.69712,
+      "lon": -5.32974,
+      "areaKm2": 65.91,
+      "employedResidents": 15765,
+      "residentWorkerDensityPerKm2": 239.19,
+      "worldPopWeight": 9224.2,
+      "modeSharesPct": {
+        "À pied": 55.9,
+        "Moto / vélo": 5.4,
+        "Voiture privée": 7.9,
+        "Bus": 3.7,
+        "Taxi": 14.4,
+        "Transport employeur": 6.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.1,
+        "Animaux": 0.1,
+        "Autre": 0.3,
+        "Sans déplacement": 5.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Fnideq",
+      "code": "01.573.01.01",
+      "province": "M’diq-Fnideq",
+      "lat": 35.83769,
+      "lon": -5.3608,
+      "areaKm2": 31.426,
+      "employedResidents": 16061,
+      "residentWorkerDensityPerKm2": 511.07,
+      "worldPopWeight": 111744.5,
+      "modeSharesPct": {
+        "À pied": 69.9,
+        "Moto / vélo": 3.9,
+        "Voiture privée": 6.7,
+        "Bus": 1.7,
+        "Taxi": 8.1,
+        "Transport employeur": 5.7,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.2,
+        "Animaux": 0.0,
+        "Autre": 0.1,
+        "Sans déplacement": 3.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Martil",
+      "code": "01.573.01.03",
+      "province": "M’diq-Fnideq",
+      "lat": 35.62143,
+      "lon": -5.29547,
+      "areaKm2": 21.92,
+      "employedResidents": 24864,
+      "residentWorkerDensityPerKm2": 1134.3,
+      "worldPopWeight": 7803.4,
+      "modeSharesPct": {
+        "À pied": 45.0,
+        "Moto / vélo": 7.6,
+        "Voiture privée": 15.7,
+        "Bus": 2.7,
+        "Taxi": 13.2,
+        "Transport employeur": 9.2,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.4,
+        "Animaux": 0.1,
+        "Autre": 0.4,
+        "Sans déplacement": 5.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Allyene",
+      "code": "01.573.01.07",
+      "province": "M’diq-Fnideq",
+      "lat": 35.75801,
+      "lon": -5.40753,
+      "areaKm2": 93.851,
+      "employedResidents": 1455,
+      "residentWorkerDensityPerKm2": 15.5,
+      "worldPopWeight": 10208.9,
+      "modeSharesPct": {
+        "À pied": 41.6,
+        "Moto / vélo": 22.9,
+        "Voiture privée": 6.9,
+        "Bus": 0.7,
+        "Taxi": 7.5,
+        "Transport employeur": 2.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 11.8,
+        "Animaux": 0.1,
+        "Autre": 0.5,
+        "Sans déplacement": 5.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Belyounech",
+      "code": "01.573.01.09",
+      "province": "M’diq-Fnideq",
+      "lat": 35.88177,
+      "lon": -5.38759,
+      "areaKm2": 30.843,
+      "employedResidents": 775,
+      "residentWorkerDensityPerKm2": 25.13,
+      "worldPopWeight": 12249.2,
+      "modeSharesPct": {
+        "À pied": 59.7,
+        "Moto / vélo": 9.9,
+        "Voiture privée": 4.5,
+        "Bus": 0.5,
+        "Taxi": 13.0,
+        "Transport employeur": 0.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.3,
+        "Animaux": 0.1,
+        "Autre": 0.0,
+        "Sans déplacement": 11.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tétouan",
+      "code": "01.571.01.11",
+      "province": "Tétouan",
+      "lat": 35.57305,
+      "lon": -5.3655,
+      "areaKm2": 69.243,
+      "employedResidents": 108883,
+      "residentWorkerDensityPerKm2": 1572.48,
+      "worldPopWeight": 46857.5,
+      "modeSharesPct": {
+        "À pied": 43.0,
+        "Moto / vélo": 2.1,
+        "Voiture privée": 15.4,
+        "Bus": 9.3,
+        "Taxi": 14.4,
+        "Transport employeur": 9.2,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.7,
+        "Animaux": 0.0,
+        "Autre": 0.4,
+        "Sans déplacement": 5.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Oued Laou",
+      "code": "01.571.01.07",
+      "province": "Tétouan",
+      "lat": 35.44828,
+      "lon": -5.10595,
+      "areaKm2": 29.559,
+      "employedResidents": 2373,
+      "residentWorkerDensityPerKm2": 80.28,
+      "worldPopWeight": 21621.1,
+      "modeSharesPct": {
+        "À pied": 50.8,
+        "Moto / vélo": 13.8,
+        "Voiture privée": 10.9,
+        "Bus": 3.1,
+        "Taxi": 4.2,
+        "Transport employeur": 1.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.7,
+        "Animaux": 0.5,
+        "Autre": 0.7,
+        "Sans déplacement": 13.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ain Lahsan",
+      "code": "01.571.03.01",
+      "province": "Tétouan",
+      "lat": 35.56463,
+      "lon": -5.57046,
+      "areaKm2": 81.81,
+      "employedResidents": 1888,
+      "residentWorkerDensityPerKm2": 23.08,
+      "worldPopWeight": 17219.4,
+      "modeSharesPct": {
+        "À pied": 36.4,
+        "Moto / vélo": 1.8,
+        "Voiture privée": 2.3,
+        "Bus": 3.9,
+        "Taxi": 9.5,
+        "Transport employeur": 2.3,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 10.1,
+        "Animaux": 0.4,
+        "Autre": 0.3,
+        "Sans déplacement": 33.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Souk Kdim",
+      "code": "01.571.03.19",
+      "province": "Tétouan",
+      "lat": 35.59797,
+      "lon": -5.50573,
+      "areaKm2": 72.268,
+      "employedResidents": 2176,
+      "residentWorkerDensityPerKm2": 30.11,
+      "worldPopWeight": 7601.0,
+      "modeSharesPct": {
+        "À pied": 47.2,
+        "Moto / vélo": 4.1,
+        "Voiture privée": 2.9,
+        "Bus": 10.3,
+        "Taxi": 14.6,
+        "Transport employeur": 4.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.2,
+        "Animaux": 0.4,
+        "Autre": 0.6,
+        "Sans déplacement": 15.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Jbel Lahbib",
+      "code": "01.571.03.09",
+      "province": "Tétouan",
+      "lat": 35.46549,
+      "lon": -5.79227,
+      "areaKm2": 62.58,
+      "employedResidents": 1296,
+      "residentWorkerDensityPerKm2": 20.71,
+      "worldPopWeight": 5678.7,
+      "modeSharesPct": {
+        "À pied": 69.5,
+        "Moto / vélo": 1.1,
+        "Voiture privée": 7.3,
+        "Bus": 1.5,
+        "Taxi": 0.5,
+        "Transport employeur": 7.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 7.1,
+        "Animaux": 0.0,
+        "Autre": 0.1,
+        "Sans déplacement": 4.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Harchen",
+      "code": "01.571.03.07",
+      "province": "Tétouan",
+      "lat": 35.51195,
+      "lon": -5.67563,
+      "areaKm2": 181.616,
+      "employedResidents": 1660,
+      "residentWorkerDensityPerKm2": 9.14,
+      "worldPopWeight": 24659.9,
+      "modeSharesPct": {
+        "À pied": 64.1,
+        "Moto / vélo": 0.4,
+        "Voiture privée": 2.3,
+        "Bus": 1.2,
+        "Taxi": 8.0,
+        "Transport employeur": 6.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.0,
+        "Animaux": 0.5,
+        "Autre": 0.4,
+        "Sans déplacement": 15.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Al Kharroub",
+      "code": "01.571.03.03",
+      "province": "Tétouan",
+      "lat": 35.39647,
+      "lon": -5.69748,
+      "areaKm2": 65.861,
+      "employedResidents": 570,
+      "residentWorkerDensityPerKm2": 8.65,
+      "worldPopWeight": 3781.8,
+      "modeSharesPct": {
+        "À pied": 87.0,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 1.8,
+        "Bus": 3.5,
+        "Taxi": 1.2,
+        "Transport employeur": 1.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.2,
+        "Animaux": 0.5,
+        "Autre": 0.0,
+        "Sans déplacement": 0.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Mallalienne",
+      "code": "01.571.03.15",
+      "province": "Tétouan",
+      "lat": 35.63269,
+      "lon": -5.34806,
+      "areaKm2": 64.593,
+      "employedResidents": 2941,
+      "residentWorkerDensityPerKm2": 45.53,
+      "worldPopWeight": 7788.7,
+      "modeSharesPct": {
+        "À pied": 38.8,
+        "Moto / vélo": 15.2,
+        "Voiture privée": 9.0,
+        "Bus": 8.7,
+        "Taxi": 4.7,
+        "Transport employeur": 3.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.3,
+        "Animaux": 0.4,
+        "Autre": 0.6,
+        "Sans déplacement": 13.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Saddina",
+      "code": "01.571.03.17",
+      "province": "Tétouan",
+      "lat": 35.61625,
+      "lon": -5.45787,
+      "areaKm2": 81.393,
+      "employedResidents": 1797,
+      "residentWorkerDensityPerKm2": 22.08,
+      "worldPopWeight": 3261.3,
+      "modeSharesPct": {
+        "À pied": 51.4,
+        "Moto / vélo": 3.7,
+        "Voiture privée": 3.1,
+        "Bus": 11.5,
+        "Taxi": 5.1,
+        "Transport employeur": 10.1,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 4.8,
+        "Animaux": 0.2,
+        "Autre": 0.4,
+        "Sans déplacement": 9.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sahtryine",
+      "code": "01.571.03.21",
+      "province": "Tétouan",
+      "lat": 35.50207,
+      "lon": -5.47109,
+      "areaKm2": 105.762,
+      "employedResidents": 2596,
+      "residentWorkerDensityPerKm2": 24.55,
+      "worldPopWeight": 12564.8,
+      "modeSharesPct": {
+        "À pied": 67.0,
+        "Moto / vélo": 1.1,
+        "Voiture privée": 1.9,
+        "Bus": 7.1,
+        "Taxi": 4.2,
+        "Transport employeur": 2.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.6,
+        "Animaux": 9.3,
+        "Autre": 0.2,
+        "Sans déplacement": 2.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Idder",
+      "code": "01.571.03.11",
+      "province": "Tétouan",
+      "lat": 35.42318,
+      "lon": -5.53742,
+      "areaKm2": 70.357,
+      "employedResidents": 1796,
+      "residentWorkerDensityPerKm2": 25.53,
+      "worldPopWeight": 7398.8,
+      "modeSharesPct": {
+        "À pied": 68.0,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 0.4,
+        "Bus": 0.0,
+        "Taxi": 2.4,
+        "Transport employeur": 0.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.3,
+        "Animaux": 1.3,
+        "Autre": 0.1,
+        "Sans déplacement": 24.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bghaghza",
+      "code": "01.571.03.05",
+      "province": "Tétouan",
+      "lat": 35.455,
+      "lon": -5.61842,
+      "areaKm2": 86.391,
+      "employedResidents": 2122,
+      "residentWorkerDensityPerKm2": 24.56,
+      "worldPopWeight": 17141.5,
+      "modeSharesPct": {
+        "À pied": 56.9,
+        "Moto / vélo": 0.2,
+        "Voiture privée": 1.8,
+        "Bus": 0.2,
+        "Taxi": 2.6,
+        "Transport employeur": 2.6,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.1,
+        "Animaux": 10.1,
+        "Autre": 0.0,
+        "Sans déplacement": 24.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Leit",
+      "code": "01.571.05.13",
+      "province": "Tétouan",
+      "lat": 35.29437,
+      "lon": -5.42362,
+      "areaKm2": 96.038,
+      "employedResidents": 2545,
+      "residentWorkerDensityPerKm2": 26.5,
+      "worldPopWeight": 8772.9,
+      "modeSharesPct": {
+        "À pied": 93.3,
+        "Moto / vélo": 0.0,
+        "Voiture privée": 0.2,
+        "Bus": 0.7,
+        "Taxi": 0.2,
+        "Transport employeur": 0.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.6,
+        "Animaux": 2.3,
+        "Autre": 0.0,
+        "Sans déplacement": 0.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Al Hamra",
+      "code": "01.571.05.01",
+      "province": "Tétouan",
+      "lat": 35.34072,
+      "lon": -5.35924,
+      "areaKm2": 137.027,
+      "employedResidents": 4928,
+      "residentWorkerDensityPerKm2": 35.96,
+      "worldPopWeight": 16583.7,
+      "modeSharesPct": {
+        "À pied": 75.6,
+        "Moto / vélo": 0.0,
+        "Voiture privée": 1.5,
+        "Bus": 10.4,
+        "Taxi": 1.1,
+        "Transport employeur": 2.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.3,
+        "Animaux": 0.6,
+        "Autre": 0.2,
+        "Sans déplacement": 3.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Al Oued",
+      "code": "01.571.05.05",
+      "province": "Tétouan",
+      "lat": 35.25745,
+      "lon": -5.31382,
+      "areaKm2": 148.475,
+      "employedResidents": 4099,
+      "residentWorkerDensityPerKm2": 27.61,
+      "worldPopWeight": 15215.0,
+      "modeSharesPct": {
+        "À pied": 85.9,
+        "Moto / vélo": 0.3,
+        "Voiture privée": 0.4,
+        "Bus": 1.2,
+        "Taxi": 1.8,
+        "Transport employeur": 1.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.5,
+        "Animaux": 0.3,
+        "Autre": 0.0,
+        "Sans déplacement": 4.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Oulad Ali Mansour",
+      "code": "01.571.05.19",
+      "province": "Tétouan",
+      "lat": 35.37845,
+      "lon": -5.25148,
+      "areaKm2": 86.682,
+      "employedResidents": 2105,
+      "residentWorkerDensityPerKm2": 24.28,
+      "worldPopWeight": 8293.7,
+      "modeSharesPct": {
+        "À pied": 85.7,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 0.3,
+        "Bus": 1.2,
+        "Taxi": 0.7,
+        "Transport employeur": 0.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.1,
+        "Animaux": 0.6,
+        "Autre": 0.0,
+        "Sans déplacement": 9.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Dar Bni Karrich",
+      "code": "01.571.05.17",
+      "province": "Tétouan",
+      "lat": 35.50644,
+      "lon": -5.42547,
+      "areaKm2": 28.502,
+      "employedResidents": 2244,
+      "residentWorkerDensityPerKm2": 78.73,
+      "worldPopWeight": 12484.8,
+      "modeSharesPct": {
+        "À pied": 35.0,
+        "Moto / vélo": 2.7,
+        "Voiture privée": 9.2,
+        "Bus": 18.2,
+        "Taxi": 10.5,
+        "Transport employeur": 6.1,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 9.2,
+        "Animaux": 0.0,
+        "Autre": 0.1,
+        "Sans déplacement": 8.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zinat",
+      "code": "01.571.05.27",
+      "province": "Tétouan",
+      "lat": 35.43704,
+      "lon": -5.40466,
+      "areaKm2": 114.318,
+      "employedResidents": 2529,
+      "residentWorkerDensityPerKm2": 22.12,
+      "worldPopWeight": 11910.3,
+      "modeSharesPct": {
+        "À pied": 55.0,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 3.8,
+        "Bus": 8.4,
+        "Taxi": 0.5,
+        "Transport employeur": 1.0,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 19.5,
+        "Animaux": 4.5,
+        "Autre": 0.0,
+        "Sans déplacement": 6.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Azla",
+      "code": "01.571.05.07",
+      "province": "Tétouan",
+      "lat": 35.56654,
+      "lon": -5.2736,
+      "areaKm2": 65.534,
+      "employedResidents": 5159,
+      "residentWorkerDensityPerKm2": 78.72,
+      "worldPopWeight": 7125.5,
+      "modeSharesPct": {
+        "À pied": 36.0,
+        "Moto / vélo": 12.2,
+        "Voiture privée": 7.7,
+        "Bus": 4.1,
+        "Taxi": 18.7,
+        "Transport employeur": 3.8,
+        "Train": 0.2,
+        "Tram": 0.0,
+        "Transport informel": 5.5,
+        "Animaux": 0.1,
+        "Autre": 0.6,
+        "Sans déplacement": 11.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zaitoune",
+      "code": "01.571.05.23",
+      "province": "Tétouan",
+      "lat": 35.52645,
+      "lon": -5.34852,
+      "areaKm2": 63.457,
+      "employedResidents": 3182,
+      "residentWorkerDensityPerKm2": 50.14,
+      "worldPopWeight": 1845.5,
+      "modeSharesPct": {
+        "À pied": 38.5,
+        "Moto / vélo": 10.1,
+        "Voiture privée": 8.9,
+        "Bus": 20.8,
+        "Taxi": 10.1,
+        "Transport employeur": 5.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.9,
+        "Animaux": 0.3,
+        "Autre": 0.9,
+        "Sans déplacement": 4.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Said",
+      "code": "01.571.05.15",
+      "province": "Tétouan",
+      "lat": 35.4176,
+      "lon": -5.15168,
+      "areaKm2": 70.927,
+      "employedResidents": 3303,
+      "residentWorkerDensityPerKm2": 46.57,
+      "worldPopWeight": 17064.2,
+      "modeSharesPct": {
+        "À pied": 48.3,
+        "Moto / vélo": 2.7,
+        "Voiture privée": 1.4,
+        "Bus": 1.1,
+        "Taxi": 4.7,
+        "Transport employeur": 0.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 12.6,
+        "Animaux": 12.8,
+        "Autre": 0.0,
+        "Sans déplacement": 16.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zaouiat Sidi Kacem",
+      "code": "01.571.05.25",
+      "province": "Tétouan",
+      "lat": 35.49922,
+      "lon": -5.21469,
+      "areaKm2": 138.544,
+      "employedResidents": 2141,
+      "residentWorkerDensityPerKm2": 15.45,
+      "worldPopWeight": 16813.1,
+      "modeSharesPct": {
+        "À pied": 45.8,
+        "Moto / vélo": 1.9,
+        "Voiture privée": 3.7,
+        "Bus": 11.3,
+        "Taxi": 1.7,
+        "Transport employeur": 1.0,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.0,
+        "Animaux": 3.3,
+        "Autre": 0.2,
+        "Sans déplacement": 29.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Malloussa",
+      "code": "01.227.05.09",
+      "province": "Fahs-Anjra",
+      "lat": 35.71333,
+      "lon": -5.6604,
+      "areaKm2": 123.28,
+      "employedResidents": 5753,
+      "residentWorkerDensityPerKm2": 46.67,
+      "worldPopWeight": 17516.6,
+      "modeSharesPct": {
+        "À pied": 46.8,
+        "Moto / vélo": 2.7,
+        "Voiture privée": 5.5,
+        "Bus": 6.9,
+        "Taxi": 3.4,
+        "Transport employeur": 19.4,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 3.8,
+        "Animaux": 0.0,
+        "Autre": 0.3,
+        "Sans déplacement": 11.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Al Bahraoyine",
+      "code": "01.227.05.01",
+      "province": "Fahs-Anjra",
+      "lat": 35.75872,
+      "lon": -5.73288,
+      "areaKm2": 49.837,
+      "employedResidents": 3884,
+      "residentWorkerDensityPerKm2": 77.93,
+      "worldPopWeight": 12529.9,
+      "modeSharesPct": {
+        "À pied": 33.5,
+        "Moto / vélo": 5.5,
+        "Voiture privée": 10.2,
+        "Bus": 12.8,
+        "Taxi": 7.4,
+        "Transport employeur": 23.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.2,
+        "Animaux": 0.0,
+        "Autre": 1.4,
+        "Sans déplacement": 4.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Ksar Sghir",
+      "code": "01.227.05.05",
+      "province": "Fahs-Anjra",
+      "lat": 35.81772,
+      "lon": -5.6219,
+      "areaKm2": 87.138,
+      "employedResidents": 4121,
+      "residentWorkerDensityPerKm2": 47.29,
+      "worldPopWeight": 19223.3,
+      "modeSharesPct": {
+        "À pied": 42.2,
+        "Moto / vélo": 2.6,
+        "Voiture privée": 10.1,
+        "Bus": 8.0,
+        "Taxi": 10.2,
+        "Transport employeur": 18.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.7,
+        "Animaux": 0.2,
+        "Autre": 0.6,
+        "Sans déplacement": 3.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Jouamaa",
+      "code": "01.227.03.11",
+      "province": "Fahs-Anjra",
+      "lat": 35.65033,
+      "lon": -5.67147,
+      "areaKm2": 104.845,
+      "employedResidents": 3031,
+      "residentWorkerDensityPerKm2": 28.91,
+      "worldPopWeight": 13791.2,
+      "modeSharesPct": {
+        "À pied": 34.3,
+        "Moto / vélo": 5.4,
+        "Voiture privée": 6.7,
+        "Bus": 5.1,
+        "Taxi": 8.9,
+        "Transport employeur": 14.2,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.4,
+        "Animaux": 0.2,
+        "Autre": 0.4,
+        "Sans déplacement": 24.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Anjra",
+      "code": "01.227.03.05",
+      "province": "Fahs-Anjra",
+      "lat": 35.68561,
+      "lon": -5.52689,
+      "areaKm2": 98.146,
+      "employedResidents": 4432,
+      "residentWorkerDensityPerKm2": 45.16,
+      "worldPopWeight": 18703.3,
+      "modeSharesPct": {
+        "À pied": 14.1,
+        "Moto / vélo": 3.9,
+        "Voiture privée": 8.1,
+        "Bus": 5.4,
+        "Taxi": 4.0,
+        "Transport employeur": 5.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 28.2,
+        "Animaux": 0.1,
+        "Autre": 0.3,
+        "Sans déplacement": 30.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Taghramt",
+      "code": "01.227.03.21",
+      "province": "Fahs-Anjra",
+      "lat": 35.82681,
+      "lon": -5.45819,
+      "areaKm2": 130.772,
+      "employedResidents": 2718,
+      "residentWorkerDensityPerKm2": 20.78,
+      "worldPopWeight": 13653.6,
+      "modeSharesPct": {
+        "À pied": 36.9,
+        "Moto / vélo": 12.3,
+        "Voiture privée": 5.1,
+        "Bus": 0.6,
+        "Taxi": 8.4,
+        "Transport employeur": 4.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 13.2,
+        "Animaux": 0.0,
+        "Autre": 0.2,
+        "Sans déplacement": 18.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Ksar El Majaz",
+      "code": "01.227.03.13",
+      "province": "Fahs-Anjra",
+      "lat": 35.85483,
+      "lon": -5.51564,
+      "areaKm2": 85.739,
+      "employedResidents": 3431,
+      "residentWorkerDensityPerKm2": 40.02,
+      "worldPopWeight": 14133.0,
+      "modeSharesPct": {
+        "À pied": 38.7,
+        "Moto / vélo": 9.0,
+        "Voiture privée": 9.3,
+        "Bus": 2.1,
+        "Taxi": 7.7,
+        "Transport employeur": 16.0,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 11.2,
+        "Animaux": 0.0,
+        "Autre": 0.3,
+        "Sans déplacement": 5.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Ksar El Kebir",
+      "code": "01.331.01.01",
+      "province": "Larache",
+      "lat": 35.00539,
+      "lon": -5.90891,
+      "areaKm2": 19.559,
+      "employedResidents": 27970,
+      "residentWorkerDensityPerKm2": 1430.02,
+      "worldPopWeight": 34606.6,
+      "modeSharesPct": {
+        "À pied": 52.5,
+        "Moto / vélo": 14.9,
+        "Voiture privée": 9.5,
+        "Bus": 2.4,
+        "Taxi": 7.1,
+        "Transport employeur": 6.7,
+        "Train": 0.7,
+        "Tram": 0.0,
+        "Transport informel": 1.0,
+        "Animaux": 0.1,
+        "Autre": 0.5,
+        "Sans déplacement": 4.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Larache",
+      "code": "01.331.01.03",
+      "province": "Larache",
+      "lat": 35.17949,
+      "lon": -6.14328,
+      "areaKm2": 72.631,
+      "employedResidents": 36674,
+      "residentWorkerDensityPerKm2": 504.93,
+      "worldPopWeight": 19954.2,
+      "modeSharesPct": {
+        "À pied": 45.3,
+        "Moto / vélo": 5.7,
+        "Voiture privée": 11.9,
+        "Bus": 3.0,
+        "Taxi": 10.3,
+        "Transport employeur": 17.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.3,
+        "Animaux": 0.1,
+        "Autre": 0.7,
+        "Sans déplacement": 5.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Laouamra",
+      "code": "01.331.07.05",
+      "province": "Larache",
+      "lat": 35.06435,
+      "lon": -6.12555,
+      "areaKm2": 203.873,
+      "employedResidents": 12473,
+      "residentWorkerDensityPerKm2": 61.18,
+      "worldPopWeight": 22567.7,
+      "modeSharesPct": {
+        "À pied": 58.2,
+        "Moto / vélo": 7.1,
+        "Voiture privée": 6.2,
+        "Bus": 1.1,
+        "Taxi": 2.3,
+        "Transport employeur": 12.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.4,
+        "Animaux": 2.0,
+        "Autre": 0.3,
+        "Sans déplacement": 5.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zouada",
+      "code": "01.331.07.17",
+      "province": "Larache",
+      "lat": 35.027,
+      "lon": -6.02954,
+      "areaKm2": 128.931,
+      "employedResidents": 6278,
+      "residentWorkerDensityPerKm2": 48.69,
+      "worldPopWeight": 38988.1,
+      "modeSharesPct": {
+        "À pied": 39.2,
+        "Moto / vélo": 9.6,
+        "Voiture privée": 3.3,
+        "Bus": 0.3,
+        "Taxi": 5.5,
+        "Transport employeur": 27.1,
+        "Train": 0.2,
+        "Tram": 0.0,
+        "Transport informel": 2.4,
+        "Animaux": 0.8,
+        "Autre": 1.1,
+        "Sans déplacement": 10.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Ksar Bjir",
+      "code": "01.331.07.03",
+      "province": "Larache",
+      "lat": 34.97398,
+      "lon": -5.90121,
+      "areaKm2": 86.593,
+      "employedResidents": 4151,
+      "residentWorkerDensityPerKm2": 47.94,
+      "worldPopWeight": 16318.0,
+      "modeSharesPct": {
+        "À pied": 34.8,
+        "Moto / vélo": 25.2,
+        "Voiture privée": 3.9,
+        "Bus": 1.1,
+        "Taxi": 10.2,
+        "Transport employeur": 9.6,
+        "Train": 0.3,
+        "Tram": 0.0,
+        "Transport informel": 1.1,
+        "Animaux": 6.9,
+        "Autre": 0.7,
+        "Sans déplacement": 6.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Boujedyane",
+      "code": "01.331.07.01",
+      "province": "Larache",
+      "lat": 35.08264,
+      "lon": -5.74751,
+      "areaKm2": 190.88,
+      "employedResidents": 1733,
+      "residentWorkerDensityPerKm2": 9.08,
+      "worldPopWeight": 10980.5,
+      "modeSharesPct": {
+        "À pied": 75.7,
+        "Moto / vélo": 0.8,
+        "Voiture privée": 2.2,
+        "Bus": 0.4,
+        "Taxi": 2.5,
+        "Transport employeur": 3.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.3,
+        "Animaux": 8.2,
+        "Autre": 0.3,
+        "Sans déplacement": 6.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tatoft",
+      "code": "01.331.07.15",
+      "province": "Larache",
+      "lat": 34.98881,
+      "lon": -5.74221,
+      "areaKm2": 144.654,
+      "employedResidents": 1827,
+      "residentWorkerDensityPerKm2": 12.63,
+      "worldPopWeight": 14940.6,
+      "modeSharesPct": {
+        "À pied": 64.4,
+        "Moto / vélo": 2.4,
+        "Voiture privée": 0.6,
+        "Bus": 0.0,
+        "Taxi": 1.6,
+        "Transport employeur": 4.0,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.8,
+        "Animaux": 21.3,
+        "Autre": 0.2,
+        "Sans déplacement": 0.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Souk L'qolla",
+      "code": "01.331.07.11",
+      "province": "Larache",
+      "lat": 35.11206,
+      "lon": -5.58093,
+      "areaKm2": 306.314,
+      "employedResidents": 3681,
+      "residentWorkerDensityPerKm2": 12.02,
+      "worldPopWeight": 16031.9,
+      "modeSharesPct": {
+        "À pied": 78.2,
+        "Moto / vélo": 1.0,
+        "Voiture privée": 1.8,
+        "Bus": 0.9,
+        "Taxi": 0.4,
+        "Transport employeur": 1.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.8,
+        "Animaux": 13.7,
+        "Autre": 0.6,
+        "Sans déplacement": 1.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Arouss",
+      "code": "01.331.09.03",
+      "province": "Larache",
+      "lat": 35.32153,
+      "lon": -5.63226,
+      "areaKm2": 186.298,
+      "employedResidents": 1586,
+      "residentWorkerDensityPerKm2": 8.51,
+      "worldPopWeight": 18675.5,
+      "modeSharesPct": {
+        "À pied": 81.6,
+        "Moto / vélo": 2.0,
+        "Voiture privée": 5.0,
+        "Bus": 1.0,
+        "Taxi": 1.6,
+        "Transport employeur": 2.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.1,
+        "Animaux": 0.3,
+        "Autre": 0.1,
+        "Sans déplacement": 3.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tazroute",
+      "code": "01.331.09.13",
+      "province": "Larache",
+      "lat": 35.30194,
+      "lon": -5.53506,
+      "areaKm2": 157.393,
+      "employedResidents": 794,
+      "residentWorkerDensityPerKm2": 5.04,
+      "worldPopWeight": 20838.6,
+      "modeSharesPct": {
+        "À pied": 74.1,
+        "Moto / vélo": 1.3,
+        "Voiture privée": 2.3,
+        "Bus": 1.8,
+        "Taxi": 1.6,
+        "Transport employeur": 1.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.4,
+        "Animaux": 5.2,
+        "Autre": 0.9,
+        "Sans déplacement": 6.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ayacha",
+      "code": "01.331.09.01",
+      "province": "Larache",
+      "lat": 35.3874,
+      "lon": -5.85796,
+      "areaKm2": 215.141,
+      "employedResidents": 1762,
+      "residentWorkerDensityPerKm2": 8.19,
+      "worldPopWeight": 12174.0,
+      "modeSharesPct": {
+        "À pied": 57.5,
+        "Moto / vélo": 1.4,
+        "Voiture privée": 1.8,
+        "Bus": 2.9,
+        "Taxi": 1.6,
+        "Transport employeur": 2.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.3,
+        "Animaux": 2.6,
+        "Autre": 0.9,
+        "Sans déplacement": 27.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Garfett",
+      "code": "01.331.09.05",
+      "province": "Larache",
+      "lat": 35.25278,
+      "lon": -5.82682,
+      "areaKm2": 201.874,
+      "employedResidents": 1987,
+      "residentWorkerDensityPerKm2": 9.84,
+      "worldPopWeight": 17700.1,
+      "modeSharesPct": {
+        "À pied": 69.7,
+        "Moto / vélo": 1.8,
+        "Voiture privée": 3.5,
+        "Bus": 1.0,
+        "Taxi": 3.3,
+        "Transport employeur": 2.0,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.6,
+        "Animaux": 10.6,
+        "Autre": 0.2,
+        "Sans déplacement": 5.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zaaroura",
+      "code": "01.331.09.15",
+      "province": "Larache",
+      "lat": 35.23644,
+      "lon": -5.72351,
+      "areaKm2": 209.507,
+      "employedResidents": 850,
+      "residentWorkerDensityPerKm2": 4.06,
+      "worldPopWeight": 14946.0,
+      "modeSharesPct": {
+        "À pied": 72.4,
+        "Moto / vélo": 0.8,
+        "Voiture privée": 1.5,
+        "Bus": 0.4,
+        "Taxi": 2.4,
+        "Transport employeur": 1.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.9,
+        "Animaux": 17.2,
+        "Autre": 0.6,
+        "Sans déplacement": 2.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sahel",
+      "code": "01.331.11.11",
+      "province": "Larache",
+      "lat": 35.24567,
+      "lon": -6.06274,
+      "areaKm2": 177.124,
+      "employedResidents": 4255,
+      "residentWorkerDensityPerKm2": 24.02,
+      "worldPopWeight": 22102.1,
+      "modeSharesPct": {
+        "À pied": 36.3,
+        "Moto / vélo": 5.6,
+        "Voiture privée": 4.7,
+        "Bus": 6.1,
+        "Taxi": 17.3,
+        "Transport employeur": 20.0,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.9,
+        "Animaux": 0.8,
+        "Autre": 1.1,
+        "Sans déplacement": 6.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Rissana Chamalia",
+      "code": "01.331.11.07",
+      "province": "Larache",
+      "lat": 35.27061,
+      "lon": -5.96695,
+      "areaKm2": 100.978,
+      "employedResidents": 3169,
+      "residentWorkerDensityPerKm2": 31.38,
+      "worldPopWeight": 18807.0,
+      "modeSharesPct": {
+        "À pied": 44.2,
+        "Moto / vélo": 1.0,
+        "Voiture privée": 6.9,
+        "Bus": 0.7,
+        "Taxi": 5.2,
+        "Transport employeur": 5.8,
+        "Train": 0.3,
+        "Tram": 0.0,
+        "Transport informel": 14.3,
+        "Animaux": 5.2,
+        "Autre": 8.2,
+        "Sans déplacement": 8.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Rissana Janoubia",
+      "code": "01.331.11.09",
+      "province": "Larache",
+      "lat": 35.17088,
+      "lon": -5.98255,
+      "areaKm2": 103.81,
+      "employedResidents": 4127,
+      "residentWorkerDensityPerKm2": 39.76,
+      "worldPopWeight": 26722.4,
+      "modeSharesPct": {
+        "À pied": 50.8,
+        "Moto / vélo": 4.3,
+        "Voiture privée": 1.5,
+        "Bus": 3.9,
+        "Taxi": 8.2,
+        "Transport employeur": 14.6,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 4.2,
+        "Animaux": 2.3,
+        "Autre": 0.4,
+        "Sans déplacement": 9.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Oulad Ouchih",
+      "code": "01.331.11.03",
+      "province": "Larache",
+      "lat": 35.05764,
+      "lon": -5.94883,
+      "areaKm2": 58.294,
+      "employedResidents": 3106,
+      "residentWorkerDensityPerKm2": 53.28,
+      "worldPopWeight": 9812.5,
+      "modeSharesPct": {
+        "À pied": 52.5,
+        "Moto / vélo": 9.4,
+        "Voiture privée": 0.7,
+        "Bus": 1.9,
+        "Taxi": 12.4,
+        "Transport employeur": 10.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.2,
+        "Animaux": 3.8,
+        "Autre": 0.6,
+        "Sans déplacement": 3.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Souaken",
+      "code": "01.331.11.12",
+      "province": "Larache",
+      "lat": 35.11071,
+      "lon": -5.94081,
+      "areaKm2": 74.158,
+      "employedResidents": 3013,
+      "residentWorkerDensityPerKm2": 40.63,
+      "worldPopWeight": 20875.2,
+      "modeSharesPct": {
+        "À pied": 40.1,
+        "Moto / vélo": 2.5,
+        "Voiture privée": 3.8,
+        "Bus": 1.5,
+        "Taxi": 6.4,
+        "Transport employeur": 13.2,
+        "Train": 0.4,
+        "Tram": 0.0,
+        "Transport informel": 10.2,
+        "Animaux": 7.8,
+        "Autre": 0.3,
+        "Sans déplacement": 13.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Souk Tolba",
+      "code": "01.331.11.13",
+      "province": "Larache",
+      "lat": 35.07056,
+      "lon": -5.85867,
+      "areaKm2": 92.975,
+      "employedResidents": 3154,
+      "residentWorkerDensityPerKm2": 33.92,
+      "worldPopWeight": 10967.5,
+      "modeSharesPct": {
+        "À pied": 63.6,
+        "Moto / vélo": 3.3,
+        "Voiture privée": 3.3,
+        "Bus": 2.6,
+        "Taxi": 6.4,
+        "Transport employeur": 6.0,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 8.4,
+        "Animaux": 2.3,
+        "Autre": 0.4,
+        "Sans déplacement": 3.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Al Hoceima",
+      "code": "01.051.01.01",
+      "province": "Al Hoceima",
+      "lat": 35.24046,
+      "lon": -3.93721,
+      "areaKm2": 15.531,
+      "employedResidents": 13647,
+      "residentWorkerDensityPerKm2": 878.67,
+      "worldPopWeight": 35494.5,
+      "modeSharesPct": {
+        "À pied": 47.2,
+        "Moto / vélo": 2.9,
+        "Voiture privée": 22.9,
+        "Bus": 0.7,
+        "Taxi": 15.9,
+        "Transport employeur": 4.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.2,
+        "Animaux": 0.0,
+        "Autre": 0.5,
+        "Sans déplacement": 5.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Bouayach",
+      "code": "01.051.01.03",
+      "province": "Al Hoceima",
+      "lat": 35.10524,
+      "lon": -3.84465,
+      "areaKm2": 21.56,
+      "employedResidents": 3978,
+      "residentWorkerDensityPerKm2": 184.51,
+      "worldPopWeight": 15872.7,
+      "modeSharesPct": {
+        "À pied": 55.4,
+        "Moto / vélo": 9.0,
+        "Voiture privée": 20.1,
+        "Bus": 0.1,
+        "Taxi": 6.6,
+        "Transport employeur": 2.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.8,
+        "Animaux": 0.2,
+        "Autre": 1.5,
+        "Sans déplacement": 3.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Imzouren",
+      "code": "01.051.01.05",
+      "province": "Al Hoceima",
+      "lat": 35.14305,
+      "lon": -3.84959,
+      "areaKm2": 15.06,
+      "employedResidents": 7398,
+      "residentWorkerDensityPerKm2": 491.24,
+      "worldPopWeight": 9897.0,
+      "modeSharesPct": {
+        "À pied": 48.3,
+        "Moto / vélo": 10.4,
+        "Voiture privée": 22.1,
+        "Bus": 0.7,
+        "Taxi": 8.9,
+        "Transport employeur": 3.1,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.1,
+        "Animaux": 0.0,
+        "Autre": 0.3,
+        "Sans déplacement": 5.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Targuist",
+      "code": "01.051.01.07",
+      "province": "Al Hoceima",
+      "lat": 34.93911,
+      "lon": -4.3198,
+      "areaKm2": 5.688,
+      "employedResidents": 3410,
+      "residentWorkerDensityPerKm2": 599.48,
+      "worldPopWeight": 13053.4,
+      "modeSharesPct": {
+        "À pied": 60.1,
+        "Moto / vélo": 1.1,
+        "Voiture privée": 14.0,
+        "Bus": 1.9,
+        "Taxi": 2.4,
+        "Transport employeur": 1.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 11.0,
+        "Animaux": 0.0,
+        "Autre": 0.5,
+        "Sans déplacement": 7.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ajdir",
+      "code": "01.051.01.09",
+      "province": "Al Hoceima",
+      "lat": 35.1996,
+      "lon": -3.90972,
+      "areaKm2": 15.264,
+      "employedResidents": 1382,
+      "residentWorkerDensityPerKm2": 90.54,
+      "worldPopWeight": 12597.2,
+      "modeSharesPct": {
+        "À pied": 23.4,
+        "Moto / vélo": 6.3,
+        "Voiture privée": 27.4,
+        "Bus": 2.2,
+        "Taxi": 23.2,
+        "Transport employeur": 6.9,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.4,
+        "Animaux": 0.0,
+        "Autre": 1.6,
+        "Sans déplacement": 8.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Boufrah",
+      "code": "01.051.03.01",
+      "province": "Al Hoceima",
+      "lat": 35.08017,
+      "lon": -4.31361,
+      "areaKm2": 153.843,
+      "employedResidents": 1282,
+      "residentWorkerDensityPerKm2": 8.33,
+      "worldPopWeight": 39351.9,
+      "modeSharesPct": {
+        "À pied": 45.6,
+        "Moto / vélo": 6.9,
+        "Voiture privée": 7.6,
+        "Bus": 6.3,
+        "Taxi": 7.3,
+        "Transport employeur": 5.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 8.3,
+        "Animaux": 2.0,
+        "Autre": 0.3,
+        "Sans déplacement": 9.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Senada",
+      "code": "01.051.03.07",
+      "province": "Al Hoceima",
+      "lat": 35.07229,
+      "lon": -4.19078,
+      "areaKm2": 153.525,
+      "employedResidents": 1519,
+      "residentWorkerDensityPerKm2": 9.89,
+      "worldPopWeight": 9100.5,
+      "modeSharesPct": {
+        "À pied": 74.4,
+        "Moto / vélo": 1.8,
+        "Voiture privée": 2.8,
+        "Bus": 0.0,
+        "Taxi": 2.8,
+        "Transport employeur": 1.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.6,
+        "Animaux": 5.1,
+        "Autre": 0.3,
+        "Sans déplacement": 8.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Gmil Maksouline",
+      "code": "01.051.03.05",
+      "province": "Al Hoceima",
+      "lat": 35.01497,
+      "lon": -4.44971,
+      "areaKm2": 111.513,
+      "employedResidents": 1469,
+      "residentWorkerDensityPerKm2": 13.17,
+      "worldPopWeight": 9645.6,
+      "modeSharesPct": {
+        "À pied": 58.0,
+        "Moto / vélo": 0.3,
+        "Voiture privée": 1.8,
+        "Bus": 0.3,
+        "Taxi": 0.3,
+        "Transport employeur": 1.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 15.4,
+        "Animaux": 2.3,
+        "Autre": 0.5,
+        "Sans déplacement": 19.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Gmil",
+      "code": "01.051.03.03",
+      "province": "Al Hoceima",
+      "lat": 35.05318,
+      "lon": -4.39369,
+      "areaKm2": 140.108,
+      "employedResidents": 1530,
+      "residentWorkerDensityPerKm2": 10.92,
+      "worldPopWeight": 12548.8,
+      "modeSharesPct": {
+        "À pied": 61.5,
+        "Moto / vélo": 0.9,
+        "Voiture privée": 2.9,
+        "Bus": 0.7,
+        "Taxi": 0.8,
+        "Transport employeur": 0.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.7,
+        "Animaux": 7.5,
+        "Autre": 0.8,
+        "Sans déplacement": 21.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Chakrane",
+      "code": "01.051.13.11",
+      "province": "Al Hoceima",
+      "lat": 34.93909,
+      "lon": -3.98371,
+      "areaKm2": 173.176,
+      "employedResidents": 503,
+      "residentWorkerDensityPerKm2": 2.9,
+      "worldPopWeight": 12758.6,
+      "modeSharesPct": {
+        "À pied": 54.1,
+        "Moto / vélo": 0.6,
+        "Voiture privée": 3.2,
+        "Bus": 0.2,
+        "Taxi": 1.0,
+        "Transport employeur": 0.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.6,
+        "Animaux": 34.2,
+        "Autre": 0.2,
+        "Sans déplacement": 0.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Arbaa Taourirt",
+      "code": "01.051.13.05",
+      "province": "Al Hoceima",
+      "lat": 34.94001,
+      "lon": -3.8466,
+      "areaKm2": 118.571,
+      "employedResidents": 721,
+      "residentWorkerDensityPerKm2": 6.08,
+      "worldPopWeight": 10100.6,
+      "modeSharesPct": {
+        "À pied": 66.9,
+        "Moto / vélo": 2.5,
+        "Voiture privée": 4.4,
+        "Bus": 0.3,
+        "Taxi": 4.7,
+        "Transport employeur": 3.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.5,
+        "Animaux": 9.4,
+        "Autre": 0.0,
+        "Sans déplacement": 6.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tifarouine",
+      "code": "01.051.13.23",
+      "province": "Al Hoceima",
+      "lat": 35.04457,
+      "lon": -3.90533,
+      "areaKm2": 66.695,
+      "employedResidents": 185,
+      "residentWorkerDensityPerKm2": 2.77,
+      "worldPopWeight": 8531.9,
+      "modeSharesPct": {
+        "À pied": 16.8,
+        "Moto / vélo": 9.7,
+        "Voiture privée": 3.2,
+        "Bus": 0.0,
+        "Taxi": 8.1,
+        "Transport employeur": 0.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 37.3,
+        "Animaux": 2.7,
+        "Autre": 0.0,
+        "Sans déplacement": 21.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Nekkour",
+      "code": "01.051.13.19",
+      "province": "Al Hoceima",
+      "lat": 35.03294,
+      "lon": -3.83858,
+      "areaKm2": 90.648,
+      "employedResidents": 1098,
+      "residentWorkerDensityPerKm2": 12.11,
+      "worldPopWeight": 17094.8,
+      "modeSharesPct": {
+        "À pied": 53.6,
+        "Moto / vélo": 2.7,
+        "Voiture privée": 8.3,
+        "Bus": 1.0,
+        "Taxi": 22.5,
+        "Transport employeur": 1.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.0,
+        "Animaux": 0.5,
+        "Autre": 0.9,
+        "Sans déplacement": 4.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ait Youssef Ou Ali",
+      "code": "01.051.13.03",
+      "province": "Al Hoceima",
+      "lat": 35.17418,
+      "lon": -3.86611,
+      "areaKm2": 62.268,
+      "employedResidents": 2844,
+      "residentWorkerDensityPerKm2": 45.67,
+      "worldPopWeight": 19636.7,
+      "modeSharesPct": {
+        "À pied": 41.8,
+        "Moto / vélo": 17.5,
+        "Voiture privée": 13.3,
+        "Bus": 1.9,
+        "Taxi": 11.6,
+        "Transport employeur": 4.7,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 2.6,
+        "Animaux": 0.2,
+        "Autre": 0.3,
+        "Sans déplacement": 6.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Louta",
+      "code": "01.051.13.17",
+      "province": "Al Hoceima",
+      "lat": 35.11174,
+      "lon": -3.89982,
+      "areaKm2": 30.875,
+      "employedResidents": 663,
+      "residentWorkerDensityPerKm2": 21.47,
+      "worldPopWeight": 14552.1,
+      "modeSharesPct": {
+        "À pied": 14.5,
+        "Moto / vélo": 7.5,
+        "Voiture privée": 16.9,
+        "Bus": 0.0,
+        "Taxi": 53.2,
+        "Transport employeur": 2.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.6,
+        "Animaux": 0.2,
+        "Autre": 0.0,
+        "Sans déplacement": 4.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Imrabten",
+      "code": "01.051.13.13",
+      "province": "Al Hoceima",
+      "lat": 35.06003,
+      "lon": -3.96551,
+      "areaKm2": 99.676,
+      "employedResidents": 782,
+      "residentWorkerDensityPerKm2": 7.85,
+      "worldPopWeight": 25677.3,
+      "modeSharesPct": {
+        "À pied": 35.4,
+        "Moto / vélo": 7.0,
+        "Voiture privée": 8.8,
+        "Bus": 1.5,
+        "Taxi": 24.4,
+        "Transport employeur": 4.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.9,
+        "Animaux": 0.5,
+        "Autre": 3.7,
+        "Sans déplacement": 9.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zaouiat Sidi Abdelkader",
+      "code": "01.051.11.25",
+      "province": "Al Hoceima",
+      "lat": 34.9141,
+      "lon": -4.12609,
+      "areaKm2": 130.155,
+      "employedResidents": 736,
+      "residentWorkerDensityPerKm2": 5.65,
+      "worldPopWeight": 20396.1,
+      "modeSharesPct": {
+        "À pied": 32.7,
+        "Moto / vélo": 2.7,
+        "Voiture privée": 4.2,
+        "Bus": 4.2,
+        "Taxi": 0.8,
+        "Transport employeur": 1.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 7.3,
+        "Animaux": 35.9,
+        "Autre": 0.1,
+        "Sans déplacement": 10.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Hadifa",
+      "code": "01.051.11.09",
+      "province": "Al Hoceima",
+      "lat": 35.00126,
+      "lon": -4.1674,
+      "areaKm2": 75.558,
+      "employedResidents": 898,
+      "residentWorkerDensityPerKm2": 11.88,
+      "worldPopWeight": 16546.5,
+      "modeSharesPct": {
+        "À pied": 70.6,
+        "Moto / vélo": 2.2,
+        "Voiture privée": 6.2,
+        "Bus": 2.0,
+        "Taxi": 3.8,
+        "Transport employeur": 1.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 6.2,
+        "Animaux": 0.2,
+        "Autre": 0.3,
+        "Sans déplacement": 7.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Abdellah",
+      "code": "01.051.11.07",
+      "province": "Al Hoceima",
+      "lat": 35.05998,
+      "lon": -4.0645,
+      "areaKm2": 132.521,
+      "employedResidents": 471,
+      "residentWorkerDensityPerKm2": 3.55,
+      "worldPopWeight": 11108.9,
+      "modeSharesPct": {
+        "À pied": 45.2,
+        "Moto / vélo": 3.4,
+        "Voiture privée": 7.6,
+        "Bus": 1.3,
+        "Taxi": 27.4,
+        "Transport employeur": 3.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.3,
+        "Animaux": 0.4,
+        "Autre": 0.0,
+        "Sans déplacement": 8.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Izemmouren",
+      "code": "01.051.11.15",
+      "province": "Al Hoceima",
+      "lat": 35.20339,
+      "lon": -3.99116,
+      "areaKm2": 78.056,
+      "employedResidents": 1269,
+      "residentWorkerDensityPerKm2": 16.26,
+      "worldPopWeight": 28598.7,
+      "modeSharesPct": {
+        "À pied": 27.9,
+        "Moto / vélo": 7.2,
+        "Voiture privée": 16.5,
+        "Bus": 0.5,
+        "Taxi": 32.9,
+        "Transport employeur": 3.7,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.4,
+        "Animaux": 0.0,
+        "Autre": 0.1,
+        "Sans déplacement": 9.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ait Kamra",
+      "code": "01.051.11.01",
+      "province": "Al Hoceima",
+      "lat": 35.14144,
+      "lon": -3.99793,
+      "areaKm2": 86.231,
+      "employedResidents": 1201,
+      "residentWorkerDensityPerKm2": 13.93,
+      "worldPopWeight": 41100.7,
+      "modeSharesPct": {
+        "À pied": 36.0,
+        "Moto / vélo": 5.1,
+        "Voiture privée": 9.2,
+        "Bus": 0.3,
+        "Taxi": 12.9,
+        "Transport employeur": 3.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 10.3,
+        "Animaux": 0.2,
+        "Autre": 1.4,
+        "Sans déplacement": 21.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Rouadi",
+      "code": "01.051.11.21",
+      "province": "Al Hoceima",
+      "lat": 35.14712,
+      "lon": -4.12133,
+      "areaKm2": 184.229,
+      "employedResidents": 1049,
+      "residentWorkerDensityPerKm2": 5.69,
+      "worldPopWeight": 6068.6,
+      "modeSharesPct": {
+        "À pied": 43.4,
+        "Moto / vélo": 4.7,
+        "Voiture privée": 8.2,
+        "Bus": 0.9,
+        "Taxi": 21.0,
+        "Transport employeur": 4.4,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 2.3,
+        "Animaux": 0.2,
+        "Autre": 1.0,
+        "Sans déplacement": 13.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sidi Bouzineb",
+      "code": "01.051.07.21",
+      "province": "Al Hoceima",
+      "lat": 34.82673,
+      "lon": -4.09177,
+      "areaKm2": 96.291,
+      "employedResidents": 904,
+      "residentWorkerDensityPerKm2": 9.39,
+      "worldPopWeight": 6085.0,
+      "modeSharesPct": {
+        "À pied": 67.1,
+        "Moto / vélo": 0.7,
+        "Voiture privée": 1.9,
+        "Bus": 0.1,
+        "Taxi": 0.1,
+        "Transport employeur": 1.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.7,
+        "Animaux": 8.7,
+        "Autre": 0.0,
+        "Sans déplacement": 19.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Ammart",
+      "code": "01.051.07.05",
+      "province": "Al Hoceima",
+      "lat": 34.81076,
+      "lon": -4.18289,
+      "areaKm2": 137.571,
+      "employedResidents": 1208,
+      "residentWorkerDensityPerKm2": 8.78,
+      "worldPopWeight": 9670.2,
+      "modeSharesPct": {
+        "À pied": 62.0,
+        "Moto / vélo": 1.8,
+        "Voiture privée": 4.1,
+        "Bus": 0.8,
+        "Taxi": 0.9,
+        "Transport employeur": 4.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.5,
+        "Animaux": 2.5,
+        "Autre": 0.2,
+        "Sans déplacement": 20.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sidi Boutmim",
+      "code": "01.051.07.19",
+      "province": "Al Hoceima",
+      "lat": 34.93641,
+      "lon": -4.274,
+      "areaKm2": 122.724,
+      "employedResidents": 1604,
+      "residentWorkerDensityPerKm2": 13.07,
+      "worldPopWeight": 14937.0,
+      "modeSharesPct": {
+        "À pied": 64.7,
+        "Moto / vélo": 1.0,
+        "Voiture privée": 8.9,
+        "Bus": 1.4,
+        "Taxi": 2.6,
+        "Transport employeur": 0.6,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 11.4,
+        "Animaux": 1.3,
+        "Autre": 0.4,
+        "Sans déplacement": 7.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zarkt",
+      "code": "01.051.07.27",
+      "province": "Al Hoceima",
+      "lat": 34.91386,
+      "lon": -4.33063,
+      "areaKm2": 104.198,
+      "employedResidents": 806,
+      "residentWorkerDensityPerKm2": 7.74,
+      "worldPopWeight": 8476.4,
+      "modeSharesPct": {
+        "À pied": 28.3,
+        "Moto / vélo": 0.6,
+        "Voiture privée": 7.1,
+        "Bus": 1.1,
+        "Taxi": 0.6,
+        "Transport employeur": 1.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 15.3,
+        "Animaux": 0.2,
+        "Autre": 2.6,
+        "Sans déplacement": 42.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Bchir",
+      "code": "01.051.07.07",
+      "province": "Al Hoceima",
+      "lat": 34.78245,
+      "lon": -4.333,
+      "areaKm2": 117.331,
+      "employedResidents": 1721,
+      "residentWorkerDensityPerKm2": 14.67,
+      "worldPopWeight": 9890.0,
+      "modeSharesPct": {
+        "À pied": 90.4,
+        "Moto / vélo": 0.3,
+        "Voiture privée": 0.6,
+        "Bus": 0.0,
+        "Taxi": 0.0,
+        "Transport employeur": 0.8,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.8,
+        "Animaux": 5.2,
+        "Autre": 0.0,
+        "Sans déplacement": 1.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Bounsar",
+      "code": "01.051.07.11",
+      "province": "Al Hoceima",
+      "lat": 34.85966,
+      "lon": -4.43352,
+      "areaKm2": 134.39,
+      "employedResidents": 1483,
+      "residentWorkerDensityPerKm2": 11.04,
+      "worldPopWeight": 13316.3,
+      "modeSharesPct": {
+        "À pied": 92.2,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 1.4,
+        "Bus": 0.1,
+        "Taxi": 0.8,
+        "Transport employeur": 0.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.9,
+        "Animaux": 0.3,
+        "Autre": 0.1,
+        "Sans déplacement": 3.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Ahmed Imoukzan",
+      "code": "01.051.07.03",
+      "province": "Al Hoceima",
+      "lat": 34.7635,
+      "lon": -4.43554,
+      "areaKm2": 83.334,
+      "employedResidents": 2139,
+      "residentWorkerDensityPerKm2": 25.67,
+      "worldPopWeight": 12386.6,
+      "modeSharesPct": {
+        "À pied": 96.7,
+        "Moto / vélo": 0.4,
+        "Voiture privée": 0.4,
+        "Bus": 0.2,
+        "Taxi": 0.1,
+        "Transport employeur": 0.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.3,
+        "Animaux": 0.5,
+        "Autre": 0.0,
+        "Sans déplacement": 0.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tamsaout",
+      "code": "01.051.09.25",
+      "province": "Al Hoceima",
+      "lat": 34.82222,
+      "lon": -4.75921,
+      "areaKm2": 72.579,
+      "employedResidents": 2225,
+      "residentWorkerDensityPerKm2": 30.66,
+      "worldPopWeight": 20666.0,
+      "modeSharesPct": {
+        "À pied": 64.4,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 1.9,
+        "Bus": 0.2,
+        "Taxi": 3.4,
+        "Transport employeur": 1.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.5,
+        "Animaux": 0.4,
+        "Autre": 0.0,
+        "Sans déplacement": 27.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Ketama",
+      "code": "01.051.09.15",
+      "province": "Al Hoceima",
+      "lat": 34.87354,
+      "lon": -4.68103,
+      "areaKm2": 113.954,
+      "employedResidents": 3232,
+      "residentWorkerDensityPerKm2": 28.36,
+      "worldPopWeight": 24786.3,
+      "modeSharesPct": {
+        "À pied": 84.4,
+        "Moto / vélo": 0.3,
+        "Voiture privée": 1.6,
+        "Bus": 0.9,
+        "Taxi": 1.6,
+        "Transport employeur": 0.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.4,
+        "Animaux": 3.5,
+        "Autre": 0.2,
+        "Sans déplacement": 5.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Moulay Ahmed Cherif",
+      "code": "01.051.09.17",
+      "province": "Al Hoceima",
+      "lat": 34.94659,
+      "lon": -4.46581,
+      "areaKm2": 91.714,
+      "employedResidents": 966,
+      "residentWorkerDensityPerKm2": 10.53,
+      "worldPopWeight": 16534.0,
+      "modeSharesPct": {
+        "À pied": 81.8,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 4.6,
+        "Bus": 0.4,
+        "Taxi": 2.3,
+        "Transport employeur": 1.1,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.3,
+        "Animaux": 0.0,
+        "Autre": 1.6,
+        "Sans déplacement": 7.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Issaguen",
+      "code": "01.051.09.13",
+      "province": "Al Hoceima",
+      "lat": 34.91303,
+      "lon": -4.5655,
+      "areaKm2": 135.062,
+      "employedResidents": 4139,
+      "residentWorkerDensityPerKm2": 30.65,
+      "worldPopWeight": 29025.2,
+      "modeSharesPct": {
+        "À pied": 81.7,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 6.0,
+        "Bus": 1.3,
+        "Taxi": 3.5,
+        "Transport employeur": 1.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.3,
+        "Animaux": 0.0,
+        "Autre": 0.2,
+        "Sans déplacement": 3.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Bouchibet",
+      "code": "01.051.09.09",
+      "province": "Al Hoceima",
+      "lat": 34.71888,
+      "lon": -4.49279,
+      "areaKm2": 91.378,
+      "employedResidents": 1912,
+      "residentWorkerDensityPerKm2": 20.92,
+      "worldPopWeight": 11701.2,
+      "modeSharesPct": {
+        "À pied": 90.3,
+        "Moto / vélo": 0.4,
+        "Voiture privée": 2.2,
+        "Bus": 0.2,
+        "Taxi": 0.4,
+        "Transport employeur": 0.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.4,
+        "Animaux": 1.3,
+        "Autre": 0.2,
+        "Sans déplacement": 2.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Taghzout",
+      "code": "01.051.09.23",
+      "province": "Al Hoceima",
+      "lat": 34.76668,
+      "lon": -4.53607,
+      "areaKm2": 52.695,
+      "employedResidents": 163,
+      "residentWorkerDensityPerKm2": 3.09,
+      "worldPopWeight": 5743.8,
+      "modeSharesPct": {
+        "À pied": 77.9,
+        "Moto / vélo": 1.2,
+        "Voiture privée": 4.3,
+        "Bus": 0.6,
+        "Taxi": 1.2,
+        "Transport employeur": 1.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.8,
+        "Animaux": 3.1,
+        "Autre": 1.8,
+        "Sans déplacement": 6.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Abdelghaya Souahel",
+      "code": "01.051.09.01",
+      "province": "Al Hoceima",
+      "lat": 34.77389,
+      "lon": -4.66515,
+      "areaKm2": 226.493,
+      "employedResidents": 6695,
+      "residentWorkerDensityPerKm2": 29.56,
+      "worldPopWeight": 44052.8,
+      "modeSharesPct": {
+        "À pied": 76.6,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 2.6,
+        "Bus": 0.8,
+        "Taxi": 1.0,
+        "Transport employeur": 0.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.2,
+        "Animaux": 3.7,
+        "Autre": 0.2,
+        "Sans déplacement": 13.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Chefchaouen",
+      "code": "01.151.01.01",
+      "province": "Chefchaouen",
+      "lat": 35.16787,
+      "lon": -5.27337,
+      "areaKm2": 16.362,
+      "employedResidents": 12949,
+      "residentWorkerDensityPerKm2": 791.41,
+      "worldPopWeight": 16548.6,
+      "modeSharesPct": {
+        "À pied": 64.6,
+        "Moto / vélo": 2.1,
+        "Voiture privée": 13.0,
+        "Bus": 0.9,
+        "Taxi": 10.9,
+        "Transport employeur": 2.6,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.2,
+        "Animaux": 0.0,
+        "Autre": 0.2,
+        "Sans déplacement": 4.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bab Berred",
+      "code": "01.151.03.03",
+      "province": "Chefchaouen",
+      "lat": 34.99205,
+      "lon": -4.92899,
+      "areaKm2": 172.591,
+      "employedResidents": 6062,
+      "residentWorkerDensityPerKm2": 35.12,
+      "worldPopWeight": 40507.1,
+      "modeSharesPct": {
+        "À pied": 87.5,
+        "Moto / vélo": 0.2,
+        "Voiture privée": 1.9,
+        "Bus": 0.3,
+        "Taxi": 1.4,
+        "Transport employeur": 1.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.6,
+        "Animaux": 0.3,
+        "Autre": 0.0,
+        "Sans déplacement": 4.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Iounane",
+      "code": "01.151.03.13",
+      "province": "Chefchaouen",
+      "lat": 35.03721,
+      "lon": -4.81625,
+      "areaKm2": 146.576,
+      "employedResidents": 5472,
+      "residentWorkerDensityPerKm2": 37.33,
+      "worldPopWeight": 21356.7,
+      "modeSharesPct": {
+        "À pied": 65.9,
+        "Moto / vélo": 0.0,
+        "Voiture privée": 1.3,
+        "Bus": 0.4,
+        "Taxi": 2.3,
+        "Transport employeur": 1.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.8,
+        "Animaux": 1.8,
+        "Autre": 0.2,
+        "Sans déplacement": 25.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tamorot",
+      "code": "01.151.03.23",
+      "province": "Chefchaouen",
+      "lat": 34.90552,
+      "lon": -4.8067,
+      "areaKm2": 223.174,
+      "employedResidents": 6456,
+      "residentWorkerDensityPerKm2": 28.93,
+      "worldPopWeight": 40027.8,
+      "modeSharesPct": {
+        "À pied": 77.5,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 0.8,
+        "Bus": 1.2,
+        "Taxi": 0.6,
+        "Transport employeur": 0.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.7,
+        "Animaux": 0.6,
+        "Autre": 0.2,
+        "Sans déplacement": 17.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Amtar",
+      "code": "01.151.09.01",
+      "province": "Chefchaouen",
+      "lat": 35.20017,
+      "lon": -4.77171,
+      "areaKm2": 102.936,
+      "employedResidents": 2398,
+      "residentWorkerDensityPerKm2": 23.3,
+      "worldPopWeight": 15814.6,
+      "modeSharesPct": {
+        "À pied": 68.9,
+        "Moto / vélo": 0.4,
+        "Voiture privée": 2.1,
+        "Bus": 1.1,
+        "Taxi": 1.5,
+        "Transport employeur": 1.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 10.9,
+        "Animaux": 7.0,
+        "Autre": 0.1,
+        "Sans déplacement": 6.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "M'tioua",
+      "code": "01.151.09.17",
+      "province": "Chefchaouen",
+      "lat": 35.15967,
+      "lon": -4.59934,
+      "areaKm2": 169.044,
+      "employedResidents": 2200,
+      "residentWorkerDensityPerKm2": 13.01,
+      "worldPopWeight": 17478.7,
+      "modeSharesPct": {
+        "À pied": 80.7,
+        "Moto / vélo": 0.8,
+        "Voiture privée": 4.5,
+        "Bus": 1.1,
+        "Taxi": 1.7,
+        "Transport employeur": 1.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.9,
+        "Animaux": 3.5,
+        "Autre": 0.2,
+        "Sans déplacement": 2.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ouaouzgane",
+      "code": "01.151.09.19",
+      "province": "Chefchaouen",
+      "lat": 35.02131,
+      "lon": -4.57158,
+      "areaKm2": 206.368,
+      "employedResidents": 3739,
+      "residentWorkerDensityPerKm2": 18.12,
+      "worldPopWeight": 22081.7,
+      "modeSharesPct": {
+        "À pied": 81.1,
+        "Moto / vélo": 0.0,
+        "Voiture privée": 2.3,
+        "Bus": 2.1,
+        "Taxi": 0.1,
+        "Transport employeur": 1.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.0,
+        "Animaux": 1.1,
+        "Autre": 0.0,
+        "Sans déplacement": 9.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Rzine",
+      "code": "01.151.09.09",
+      "province": "Chefchaouen",
+      "lat": 35.03265,
+      "lon": -4.69745,
+      "areaKm2": 152.161,
+      "employedResidents": 4358,
+      "residentWorkerDensityPerKm2": 28.64,
+      "worldPopWeight": 31515.9,
+      "modeSharesPct": {
+        "À pied": 79.1,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 3.5,
+        "Bus": 0.0,
+        "Taxi": 2.7,
+        "Transport employeur": 0.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.9,
+        "Animaux": 1.7,
+        "Autre": 0.4,
+        "Sans déplacement": 7.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Smih",
+      "code": "01.151.09.11",
+      "province": "Chefchaouen",
+      "lat": 35.13096,
+      "lon": -4.74521,
+      "areaKm2": 128.334,
+      "employedResidents": 3630,
+      "residentWorkerDensityPerKm2": 28.29,
+      "worldPopWeight": 25179.7,
+      "modeSharesPct": {
+        "À pied": 81.5,
+        "Moto / vélo": 0.6,
+        "Voiture privée": 0.4,
+        "Bus": 0.7,
+        "Taxi": 1.6,
+        "Transport employeur": 0.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.2,
+        "Animaux": 6.2,
+        "Autre": 0.6,
+        "Sans déplacement": 3.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Ahmed Cherqia",
+      "code": "01.151.06.05",
+      "province": "Chefchaouen",
+      "lat": 34.84593,
+      "lon": -5.07498,
+      "areaKm2": 71.135,
+      "employedResidents": 2819,
+      "residentWorkerDensityPerKm2": 39.63,
+      "worldPopWeight": 34306.6,
+      "modeSharesPct": {
+        "À pied": 65.3,
+        "Moto / vélo": 0.7,
+        "Voiture privée": 5.9,
+        "Bus": 0.2,
+        "Taxi": 0.9,
+        "Transport employeur": 1.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 9.2,
+        "Animaux": 9.7,
+        "Autre": 0.0,
+        "Sans déplacement": 6.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Ahmed Gharbia",
+      "code": "01.151.06.07",
+      "province": "Chefchaouen",
+      "lat": 34.81043,
+      "lon": -5.1337,
+      "areaKm2": 64.007,
+      "employedResidents": 2773,
+      "residentWorkerDensityPerKm2": 43.32,
+      "worldPopWeight": 18521.3,
+      "modeSharesPct": {
+        "À pied": 63.3,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 1.9,
+        "Bus": 1.5,
+        "Taxi": 1.0,
+        "Transport employeur": 0.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.1,
+        "Animaux": 21.4,
+        "Autre": 0.5,
+        "Sans déplacement": 4.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Oued Malha",
+      "code": "01.151.06.21",
+      "province": "Chefchaouen",
+      "lat": 34.91278,
+      "lon": -5.0193,
+      "areaKm2": 115.578,
+      "employedResidents": 3503,
+      "residentWorkerDensityPerKm2": 30.31,
+      "worldPopWeight": 20981.6,
+      "modeSharesPct": {
+        "À pied": 61.2,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 2.1,
+        "Bus": 0.0,
+        "Taxi": 0.3,
+        "Transport employeur": 1.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.4,
+        "Animaux": 25.4,
+        "Autre": 0.1,
+        "Sans déplacement": 5.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Mansoura",
+      "code": "01.151.06.15",
+      "province": "Chefchaouen",
+      "lat": 34.84127,
+      "lon": -4.96765,
+      "areaKm2": 107.113,
+      "employedResidents": 4259,
+      "residentWorkerDensityPerKm2": 39.76,
+      "worldPopWeight": 24173.0,
+      "modeSharesPct": {
+        "À pied": 71.4,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 0.5,
+        "Bus": 0.2,
+        "Taxi": 0.7,
+        "Transport employeur": 1.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.2,
+        "Animaux": 19.5,
+        "Autre": 0.2,
+        "Sans déplacement": 4.0
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bab Taza",
+      "code": "01.151.05.01",
+      "province": "Chefchaouen",
+      "lat": 35.08112,
+      "lon": -5.22038,
+      "areaKm2": 295.45,
+      "employedResidents": 7864,
+      "residentWorkerDensityPerKm2": 26.62,
+      "worldPopWeight": 27060.8,
+      "modeSharesPct": {
+        "À pied": 82.8,
+        "Moto / vélo": 0.4,
+        "Voiture privée": 3.6,
+        "Bus": 0.4,
+        "Taxi": 2.2,
+        "Transport employeur": 1.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.3,
+        "Animaux": 0.8,
+        "Autre": 0.1,
+        "Sans déplacement": 3.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Salah",
+      "code": "01.151.05.07",
+      "province": "Chefchaouen",
+      "lat": 34.99661,
+      "lon": -5.0503,
+      "areaKm2": 84.075,
+      "employedResidents": 2475,
+      "residentWorkerDensityPerKm2": 29.44,
+      "worldPopWeight": 22317.7,
+      "modeSharesPct": {
+        "À pied": 89.6,
+        "Moto / vélo": 0.2,
+        "Voiture privée": 1.3,
+        "Bus": 0.1,
+        "Taxi": 0.3,
+        "Transport employeur": 0.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 0.7,
+        "Animaux": 0.2,
+        "Autre": 0.1,
+        "Sans déplacement": 7.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Darkoul",
+      "code": "01.151.05.03",
+      "province": "Chefchaouen",
+      "lat": 35.05144,
+      "lon": -5.09129,
+      "areaKm2": 72.132,
+      "employedResidents": 3682,
+      "residentWorkerDensityPerKm2": 51.05,
+      "worldPopWeight": 29813.5,
+      "modeSharesPct": {
+        "À pied": 81.3,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 1.7,
+        "Bus": 1.5,
+        "Taxi": 1.2,
+        "Transport employeur": 0.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.7,
+        "Animaux": 5.1,
+        "Autre": 0.0,
+        "Sans déplacement": 3.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Faghloum",
+      "code": "01.151.05.05",
+      "province": "Chefchaouen",
+      "lat": 34.90292,
+      "lon": -5.1475,
+      "areaKm2": 92.647,
+      "employedResidents": 1726,
+      "residentWorkerDensityPerKm2": 18.63,
+      "worldPopWeight": 37203.7,
+      "modeSharesPct": {
+        "À pied": 83.1,
+        "Moto / vélo": 0.3,
+        "Voiture privée": 1.9,
+        "Bus": 0.6,
+        "Taxi": 0.2,
+        "Transport employeur": 0.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.2,
+        "Animaux": 3.8,
+        "Autre": 0.1,
+        "Sans déplacement": 8.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Fifi",
+      "code": "01.151.05.11",
+      "province": "Chefchaouen",
+      "lat": 34.95094,
+      "lon": -5.2206,
+      "areaKm2": 104.123,
+      "employedResidents": 1701,
+      "residentWorkerDensityPerKm2": 16.34,
+      "worldPopWeight": 22319.0,
+      "modeSharesPct": {
+        "À pied": 72.5,
+        "Moto / vélo": 0.4,
+        "Voiture privée": 2.5,
+        "Bus": 0.8,
+        "Taxi": 0.8,
+        "Transport employeur": 2.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.7,
+        "Animaux": 17.1,
+        "Autre": 0.1,
+        "Sans déplacement": 1.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Derdara",
+      "code": "01.151.05.09",
+      "province": "Chefchaouen",
+      "lat": 35.12217,
+      "lon": -5.34206,
+      "areaKm2": 214.305,
+      "employedResidents": 3625,
+      "residentWorkerDensityPerKm2": 16.92,
+      "worldPopWeight": 30787.7,
+      "modeSharesPct": {
+        "À pied": 84.7,
+        "Moto / vélo": 1.0,
+        "Voiture privée": 2.0,
+        "Bus": 0.4,
+        "Taxi": 3.7,
+        "Transport employeur": 0.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.3,
+        "Animaux": 0.4,
+        "Autre": 0.1,
+        "Sans déplacement": 5.1
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tanaqoub",
+      "code": "01.151.05.15",
+      "province": "Chefchaouen",
+      "lat": 35.1268,
+      "lon": -5.4667,
+      "areaKm2": 167.069,
+      "employedResidents": 1915,
+      "residentWorkerDensityPerKm2": 11.46,
+      "worldPopWeight": 22580.9,
+      "modeSharesPct": {
+        "À pied": 63.2,
+        "Moto / vélo": 1.0,
+        "Voiture privée": 2.3,
+        "Bus": 0.2,
+        "Taxi": 2.4,
+        "Transport employeur": 1.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.0,
+        "Animaux": 6.6,
+        "Autre": 0.1,
+        "Sans déplacement": 20.3
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Laghdir",
+      "code": "01.151.05.13",
+      "province": "Chefchaouen",
+      "lat": 35.04374,
+      "lon": -5.38336,
+      "areaKm2": 110.848,
+      "employedResidents": 1806,
+      "residentWorkerDensityPerKm2": 16.29,
+      "worldPopWeight": 18665.9,
+      "modeSharesPct": {
+        "À pied": 77.1,
+        "Moto / vélo": 0.7,
+        "Voiture privée": 3.9,
+        "Bus": 1.1,
+        "Taxi": 1.9,
+        "Transport employeur": 1.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.3,
+        "Animaux": 6.6,
+        "Autre": 0.0,
+        "Sans déplacement": 2.2
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Selmane",
+      "code": "01.151.11.05",
+      "province": "Chefchaouen",
+      "lat": 35.1216,
+      "lon": -4.99964,
+      "areaKm2": 205.884,
+      "employedResidents": 5302,
+      "residentWorkerDensityPerKm2": 25.75,
+      "worldPopWeight": 34855.2,
+      "modeSharesPct": {
+        "À pied": 70.4,
+        "Moto / vélo": 0.1,
+        "Voiture privée": 0.8,
+        "Bus": 1.0,
+        "Taxi": 0.8,
+        "Transport employeur": 0.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.7,
+        "Animaux": 4.9,
+        "Autre": 0.3,
+        "Sans déplacement": 17.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Mansour",
+      "code": "01.151.11.03",
+      "province": "Chefchaouen",
+      "lat": 35.12673,
+      "lon": -4.91336,
+      "areaKm2": 159.626,
+      "employedResidents": 4067,
+      "residentWorkerDensityPerKm2": 25.48,
+      "worldPopWeight": 29444.3,
+      "modeSharesPct": {
+        "À pied": 49.3,
+        "Moto / vélo": 0.0,
+        "Voiture privée": 0.3,
+        "Bus": 0.1,
+        "Taxi": 0.1,
+        "Transport employeur": 0.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 17.0,
+        "Animaux": 11.5,
+        "Autre": 0.3,
+        "Sans déplacement": 20.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Bouzra",
+      "code": "01.151.07.01",
+      "province": "Chefchaouen",
+      "lat": 35.28997,
+      "lon": -4.92203,
+      "areaKm2": 152.607,
+      "employedResidents": 4402,
+      "residentWorkerDensityPerKm2": 28.85,
+      "worldPopWeight": 14830.2,
+      "modeSharesPct": {
+        "À pied": 67.8,
+        "Moto / vélo": 2.0,
+        "Voiture privée": 1.9,
+        "Bus": 1.9,
+        "Taxi": 8.9,
+        "Transport employeur": 0.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.7,
+        "Animaux": 0.5,
+        "Autre": 0.0,
+        "Sans déplacement": 12.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Steha",
+      "code": "01.151.07.07",
+      "province": "Chefchaouen",
+      "lat": 35.32738,
+      "lon": -4.97633,
+      "areaKm2": 89.831,
+      "employedResidents": 2498,
+      "residentWorkerDensityPerKm2": 27.81,
+      "worldPopWeight": 17967.7,
+      "modeSharesPct": {
+        "À pied": 41.0,
+        "Moto / vélo": 4.2,
+        "Voiture privée": 4.6,
+        "Bus": 0.5,
+        "Taxi": 3.1,
+        "Transport employeur": 1.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.9,
+        "Animaux": 0.4,
+        "Autre": 0.2,
+        "Sans déplacement": 39.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tizgane",
+      "code": "01.151.07.13",
+      "province": "Chefchaouen",
+      "lat": 35.39741,
+      "lon": -5.05845,
+      "areaKm2": 81.743,
+      "employedResidents": 2815,
+      "residentWorkerDensityPerKm2": 34.44,
+      "worldPopWeight": 17924.3,
+      "modeSharesPct": {
+        "À pied": 51.1,
+        "Moto / vélo": 7.0,
+        "Voiture privée": 3.4,
+        "Bus": 1.4,
+        "Taxi": 11.3,
+        "Transport employeur": 0.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 5.2,
+        "Animaux": 0.4,
+        "Autre": 0.2,
+        "Sans déplacement": 19.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Tassift",
+      "code": "01.151.07.11",
+      "province": "Chefchaouen",
+      "lat": 35.37576,
+      "lon": -5.13104,
+      "areaKm2": 207.719,
+      "employedResidents": 1618,
+      "residentWorkerDensityPerKm2": 7.79,
+      "worldPopWeight": 26939.7,
+      "modeSharesPct": {
+        "À pied": 80.6,
+        "Moto / vélo": 3.9,
+        "Voiture privée": 1.2,
+        "Bus": 0.8,
+        "Taxi": 1.4,
+        "Transport employeur": 1.1,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.6,
+        "Animaux": 1.1,
+        "Autre": 0.4,
+        "Sans déplacement": 7.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Talambote",
+      "code": "01.151.07.09",
+      "province": "Chefchaouen",
+      "lat": 35.17922,
+      "lon": -5.17491,
+      "areaKm2": 162.084,
+      "employedResidents": 2617,
+      "residentWorkerDensityPerKm2": 16.15,
+      "worldPopWeight": 31951.3,
+      "modeSharesPct": {
+        "À pied": 61.6,
+        "Moto / vélo": 0.6,
+        "Voiture privée": 0.8,
+        "Bus": 0.5,
+        "Taxi": 0.5,
+        "Transport employeur": 0.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.6,
+        "Animaux": 1.3,
+        "Autre": 0.0,
+        "Sans déplacement": 31.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ouezzane",
+      "code": "01.405.01.09",
+      "province": "Ouezzane",
+      "lat": 34.79831,
+      "lon": -5.57521,
+      "areaKm2": 19.181,
+      "employedResidents": 13235,
+      "residentWorkerDensityPerKm2": 689.99,
+      "worldPopWeight": 20172.0,
+      "modeSharesPct": {
+        "À pied": 64.7,
+        "Moto / vélo": 1.7,
+        "Voiture privée": 12.3,
+        "Bus": 1.7,
+        "Taxi": 8.6,
+        "Transport employeur": 4.2,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.2,
+        "Animaux": 0.2,
+        "Autre": 0.9,
+        "Sans déplacement": 4.6
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Mzefroune",
+      "code": "01.405.07.07",
+      "province": "Ouezzane",
+      "lat": 34.84092,
+      "lon": -5.73683,
+      "areaKm2": 95.065,
+      "employedResidents": 1230,
+      "residentWorkerDensityPerKm2": 12.94,
+      "worldPopWeight": 21190.5,
+      "modeSharesPct": {
+        "À pied": 57.4,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 1.6,
+        "Bus": 4.7,
+        "Taxi": 4.5,
+        "Transport employeur": 6.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.1,
+        "Animaux": 15.7,
+        "Autre": 0.5,
+        "Sans déplacement": 4.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Masmouda",
+      "code": "01.405.07.05",
+      "province": "Ouezzane",
+      "lat": 34.7729,
+      "lon": -5.69368,
+      "areaKm2": 143.537,
+      "employedResidents": 2628,
+      "residentWorkerDensityPerKm2": 18.31,
+      "worldPopWeight": 15899.2,
+      "modeSharesPct": {
+        "À pied": 41.0,
+        "Moto / vélo": 1.8,
+        "Voiture privée": 2.5,
+        "Bus": 5.7,
+        "Taxi": 6.3,
+        "Transport employeur": 5.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 6.5,
+        "Animaux": 13.4,
+        "Autre": 0.0,
+        "Sans déplacement": 16.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sidi Redouane",
+      "code": "01.405.07.15",
+      "province": "Ouezzane",
+      "lat": 34.68181,
+      "lon": -5.43816,
+      "areaKm2": 115.773,
+      "employedResidents": 3279,
+      "residentWorkerDensityPerKm2": 28.32,
+      "worldPopWeight": 28390.3,
+      "modeSharesPct": {
+        "À pied": 63.3,
+        "Moto / vélo": 1.2,
+        "Voiture privée": 6.5,
+        "Bus": 0.5,
+        "Taxi": 4.7,
+        "Transport employeur": 1.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 6.0,
+        "Animaux": 4.1,
+        "Autre": 0.5,
+        "Sans déplacement": 11.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Bni Quolla",
+      "code": "01.405.07.01",
+      "province": "Ouezzane",
+      "lat": 34.75622,
+      "lon": -5.52281,
+      "areaKm2": 185.458,
+      "employedResidents": 2075,
+      "residentWorkerDensityPerKm2": 11.19,
+      "worldPopWeight": 20373.6,
+      "modeSharesPct": {
+        "À pied": 36.8,
+        "Moto / vélo": 2.6,
+        "Voiture privée": 3.2,
+        "Bus": 4.0,
+        "Taxi": 7.6,
+        "Transport employeur": 3.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 24.5,
+        "Animaux": 12.1,
+        "Autre": 1.5,
+        "Sans déplacement": 4.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Teroual",
+      "code": "01.405.13.17",
+      "province": "Ouezzane",
+      "lat": 34.68773,
+      "lon": -5.25489,
+      "areaKm2": 61.458,
+      "employedResidents": 1106,
+      "residentWorkerDensityPerKm2": 18.0,
+      "worldPopWeight": 15360.2,
+      "modeSharesPct": {
+        "À pied": 59.4,
+        "Moto / vélo": 3.3,
+        "Voiture privée": 11.5,
+        "Bus": 2.3,
+        "Taxi": 8.0,
+        "Transport employeur": 1.9,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.4,
+        "Animaux": 0.8,
+        "Autre": 0.0,
+        "Sans déplacement": 8.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zghira",
+      "code": "01.405.13.19",
+      "province": "Ouezzane",
+      "lat": 34.6394,
+      "lon": -5.21474,
+      "areaKm2": 57.396,
+      "employedResidents": 1199,
+      "residentWorkerDensityPerKm2": 20.89,
+      "worldPopWeight": 24317.0,
+      "modeSharesPct": {
+        "À pied": 37.6,
+        "Moto / vélo": 4.6,
+        "Voiture privée": 8.3,
+        "Bus": 2.1,
+        "Taxi": 2.4,
+        "Transport employeur": 4.0,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 11.9,
+        "Animaux": 2.2,
+        "Autre": 3.0,
+        "Sans déplacement": 23.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ouannana",
+      "code": "01.405.13.09",
+      "province": "Ouezzane",
+      "lat": 34.66863,
+      "lon": -5.35408,
+      "areaKm2": 74.188,
+      "employedResidents": 2318,
+      "residentWorkerDensityPerKm2": 31.24,
+      "worldPopWeight": 14778.2,
+      "modeSharesPct": {
+        "À pied": 61.1,
+        "Moto / vélo": 1.3,
+        "Voiture privée": 1.9,
+        "Bus": 3.3,
+        "Taxi": 4.0,
+        "Transport employeur": 1.8,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.9,
+        "Animaux": 9.4,
+        "Autre": 0.5,
+        "Sans déplacement": 12.9
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Lamjaara",
+      "code": "01.405.13.03",
+      "province": "Ouezzane",
+      "lat": 34.61233,
+      "lon": -5.26646,
+      "areaKm2": 94.154,
+      "employedResidents": 3136,
+      "residentWorkerDensityPerKm2": 33.31,
+      "worldPopWeight": 30095.2,
+      "modeSharesPct": {
+        "À pied": 56.3,
+        "Moto / vélo": 2.5,
+        "Voiture privée": 9.1,
+        "Bus": 0.4,
+        "Taxi": 5.5,
+        "Transport employeur": 2.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 13.4,
+        "Animaux": 0.5,
+        "Autre": 1.4,
+        "Sans déplacement": 8.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sidi Ahmed Cherif",
+      "code": "01.405.13.11",
+      "province": "Ouezzane",
+      "lat": 34.55481,
+      "lon": -5.29621,
+      "areaKm2": 68.862,
+      "employedResidents": 1256,
+      "residentWorkerDensityPerKm2": 18.24,
+      "worldPopWeight": 51968.1,
+      "modeSharesPct": {
+        "À pied": 52.6,
+        "Moto / vélo": 2.3,
+        "Voiture privée": 6.4,
+        "Bus": 0.9,
+        "Taxi": 3.6,
+        "Transport employeur": 3.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 14.2,
+        "Animaux": 4.5,
+        "Autre": 5.3,
+        "Sans déplacement": 6.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Sidi Bousber",
+      "code": "01.405.13.13",
+      "province": "Ouezzane",
+      "lat": 34.57078,
+      "lon": -5.36519,
+      "areaKm2": 64.259,
+      "employedResidents": 1126,
+      "residentWorkerDensityPerKm2": 17.52,
+      "worldPopWeight": 14819.5,
+      "modeSharesPct": {
+        "À pied": 59.7,
+        "Moto / vélo": 1.1,
+        "Voiture privée": 3.6,
+        "Bus": 1.6,
+        "Taxi": 8.4,
+        "Transport employeur": 5.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.9,
+        "Animaux": 6.1,
+        "Autre": 0.8,
+        "Sans déplacement": 11.8
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Brikcha",
+      "code": "01.405.09.05",
+      "province": "Ouezzane",
+      "lat": 34.93881,
+      "lon": -5.58225,
+      "areaKm2": 142.705,
+      "employedResidents": 1615,
+      "residentWorkerDensityPerKm2": 11.32,
+      "worldPopWeight": 14673.3,
+      "modeSharesPct": {
+        "À pied": 76.7,
+        "Moto / vélo": 0.5,
+        "Voiture privée": 3.3,
+        "Bus": 0.3,
+        "Taxi": 2.6,
+        "Transport employeur": 1.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.0,
+        "Animaux": 6.8,
+        "Autre": 0.0,
+        "Sans déplacement": 6.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Asjen",
+      "code": "01.405.09.03",
+      "province": "Ouezzane",
+      "lat": 34.87894,
+      "lon": -5.63854,
+      "areaKm2": 172.404,
+      "employedResidents": 2406,
+      "residentWorkerDensityPerKm2": 13.96,
+      "worldPopWeight": 13807.1,
+      "modeSharesPct": {
+        "À pied": 53.1,
+        "Moto / vélo": 1.5,
+        "Voiture privée": 2.8,
+        "Bus": 0.5,
+        "Taxi": 2.6,
+        "Transport employeur": 4.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.9,
+        "Animaux": 29.5,
+        "Autre": 0.2,
+        "Sans déplacement": 3.5
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Moqrissat",
+      "code": "01.405.09.09",
+      "province": "Ouezzane",
+      "lat": 34.91214,
+      "lon": -5.31887,
+      "areaKm2": 220.575,
+      "employedResidents": 2092,
+      "residentWorkerDensityPerKm2": 9.48,
+      "worldPopWeight": 14626.9,
+      "modeSharesPct": {
+        "À pied": 73.2,
+        "Moto / vélo": 0.9,
+        "Voiture privée": 3.1,
+        "Bus": 0.4,
+        "Taxi": 0.6,
+        "Transport employeur": 1.5,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.2,
+        "Animaux": 4.4,
+        "Autre": 0.0,
+        "Sans déplacement": 12.7
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Commune d'Ain Beida",
+      "code": "01.405.09.01",
+      "province": "Ouezzane",
+      "lat": 34.96932,
+      "lon": -5.47391,
+      "areaKm2": 220.848,
+      "employedResidents": 2568,
+      "residentWorkerDensityPerKm2": 11.63,
+      "worldPopWeight": 23085.6,
+      "modeSharesPct": {
+        "À pied": 65.0,
+        "Moto / vélo": 0.6,
+        "Voiture privée": 3.8,
+        "Bus": 0.2,
+        "Taxi": 4.0,
+        "Transport employeur": 3.3,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 1.8,
+        "Animaux": 12.0,
+        "Autre": 0.9,
+        "Sans déplacement": 8.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Kalaat Bouqorra",
+      "code": "01.405.11.07",
+      "province": "Ouezzane",
+      "lat": 34.76915,
+      "lon": -5.21661,
+      "areaKm2": 108.628,
+      "employedResidents": 2633,
+      "residentWorkerDensityPerKm2": 24.24,
+      "worldPopWeight": 28850.4,
+      "modeSharesPct": {
+        "À pied": 78.5,
+        "Moto / vélo": 1.0,
+        "Voiture privée": 3.2,
+        "Bus": 0.4,
+        "Taxi": 1.2,
+        "Transport employeur": 0.2,
+        "Train": 0.2,
+        "Tram": 0.0,
+        "Transport informel": 1.2,
+        "Animaux": 8.2,
+        "Autre": 0.5,
+        "Sans déplacement": 5.4
+      },
+      "spatialCluster": null
+    },
+    {
+      "name": "Zoumi",
+      "code": "01.405.11.11",
+      "province": "Ouezzane",
+      "lat": 34.79762,
+      "lon": -5.35433,
+      "areaKm2": 292.874,
+      "employedResidents": 5337,
+      "residentWorkerDensityPerKm2": 18.22,
+      "worldPopWeight": 50791.5,
+      "modeSharesPct": {
+        "À pied": 70.6,
+        "Moto / vélo": 0.7,
+        "Voiture privée": 3.0,
+        "Bus": 0.1,
+        "Taxi": 0.8,
+        "Transport employeur": 1.6,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.4,
+        "Animaux": 9.8,
+        "Autre": 1.6,
+        "Sans déplacement": 8.4
+      },
+      "spatialCluster": null
+    }
+  ],
+  "originByProvince": [
+    {
+      "province": "Al Hoceima",
+      "employedResidents": 77232,
+      "modeSharesPct": {
+        "À pied": 59.9,
+        "Moto / vélo": 3.7,
+        "Voiture privée": 11.4,
+        "Bus": 0.9,
+        "Taxi": 8.1,
+        "Transport employeur": 2.4,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 2.7,
+        "Animaux": 1.9,
+        "Autre": 0.5,
+        "Sans déplacement": 8.5
+      }
+    },
+    {
+      "province": "Chefchaouen",
+      "employedResidents": 108731,
+      "modeSharesPct": {
+        "À pied": 71.8,
+        "Moto / vélo": 0.9,
+        "Voiture privée": 3.4,
+        "Bus": 0.7,
+        "Taxi": 3.1,
+        "Transport employeur": 1.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 3.8,
+        "Animaux": 4.6,
+        "Autre": 0.2,
+        "Sans déplacement": 10.4
+      }
+    },
+    {
+      "province": "Fahs-Anjra",
+      "employedResidents": 27370,
+      "modeSharesPct": {
+        "À pied": 35.5,
+        "Moto / vélo": 5.3,
+        "Voiture privée": 7.9,
+        "Bus": 6.2,
+        "Taxi": 6.7,
+        "Transport employeur": 15.2,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 8.9,
+        "Animaux": 0.1,
+        "Autre": 0.5,
+        "Sans déplacement": 13.7
+      }
+    },
+    {
+      "province": "Larache",
+      "employedResidents": 122590,
+      "modeSharesPct": {
+        "À pied": 51.1,
+        "Moto / vélo": 8.1,
+        "Voiture privée": 7.5,
+        "Bus": 2.2,
+        "Taxi": 7.4,
+        "Transport employeur": 12.0,
+        "Train": 0.2,
+        "Tram": 0.0,
+        "Transport informel": 2.4,
+        "Animaux": 2.3,
+        "Autre": 0.8,
+        "Sans déplacement": 5.9
+      }
+    },
+    {
+      "province": "M’diq-Fnideq",
+      "employedResidents": 58920,
+      "modeSharesPct": {
+        "À pied": 54.8,
+        "Moto / vélo": 6.4,
+        "Voiture privée": 10.8,
+        "Bus": 2.6,
+        "Taxi": 12.0,
+        "Transport employeur": 7.1,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 0.8,
+        "Animaux": 0.1,
+        "Autre": 0.3,
+        "Sans déplacement": 5.0
+      }
+    },
+    {
+      "province": "Ouezzane",
+      "employedResidents": 49239,
+      "modeSharesPct": {
+        "À pied": 61.7,
+        "Moto / vélo": 1.5,
+        "Voiture privée": 6.5,
+        "Bus": 1.5,
+        "Taxi": 5.1,
+        "Transport employeur": 3.1,
+        "Train": 0.0,
+        "Tram": 0.0,
+        "Transport informel": 4.9,
+        "Animaux": 6.7,
+        "Autre": 0.9,
+        "Sans déplacement": 8.1
+      }
+    },
+    {
+      "province": "Tanger-Assilah",
+      "employedResidents": 478323,
+      "modeSharesPct": {
+        "À pied": 26.2,
+        "Moto / vélo": 2.8,
+        "Voiture privée": 12.3,
+        "Bus": 7.9,
+        "Taxi": 11.1,
+        "Transport employeur": 33.3,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 1.1,
+        "Animaux": 0.2,
+        "Autre": 0.4,
+        "Sans déplacement": 4.5
+      }
+    },
+    {
+      "province": "Tétouan",
+      "employedResidents": 162333,
+      "modeSharesPct": {
+        "À pied": 47.9,
+        "Moto / vélo": 2.8,
+        "Voiture privée": 11.6,
+        "Bus": 8.4,
+        "Taxi": 11.5,
+        "Transport employeur": 7.1,
+        "Train": 0.1,
+        "Tram": 0.0,
+        "Transport informel": 2.2,
+        "Animaux": 0.8,
+        "Autre": 0.4,
+        "Sans déplacement": 7.3
+      }
+    }
+  ],
+  "workplaces": [
+    {
+      "province": "Al Hoceima",
+      "lat": 35.245,
+      "lon": -3.936,
+      "permanentJobs": 16908,
+      "industrialJobs": 2235,
+      "establishments": 840
+    },
+    {
+      "province": "Chefchaouen",
+      "lat": 35.168,
+      "lon": -5.263,
+      "permanentJobs": 11109,
+      "industrialJobs": 1295,
+      "establishments": 486
+    },
+    {
+      "province": "Fahs-Anjra",
+      "lat": 35.77,
+      "lon": -5.55,
+      "permanentJobs": 41507,
+      "industrialJobs": 35330,
+      "establishments": 305
+    },
+    {
+      "province": "Larache",
+      "lat": 35.193,
+      "lon": -6.156,
+      "permanentJobs": 49908,
+      "industrialJobs": 15795,
+      "establishments": 1732
+    },
+    {
+      "province": "M’diq-Fnideq",
+      "lat": 35.849,
+      "lon": -5.357,
+      "permanentJobs": 19881,
+      "industrialJobs": 2366,
+      "establishments": 1166
+    },
+    {
+      "province": "Ouezzane",
+      "lat": 34.797,
+      "lon": -5.578,
+      "permanentJobs": 8383,
+      "industrialJobs": 1595,
+      "establishments": 964
+    },
+    {
+      "province": "Tanger-Assilah",
+      "lat": 35.777,
+      "lon": -5.803,
+      "permanentJobs": 301551,
+      "industrialJobs": 163407,
+      "establishments": 8619
+    },
+    {
+      "province": "Tétouan",
+      "lat": 35.571,
+      "lon": -5.369,
+      "permanentJobs": 52300,
+      "industrialJobs": 14101,
+      "establishments": 2506
+    }
+  ],
+  "gravityMatrix": [
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "Al Hoceima",
+      "workers": 13404
+    },
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "Chefchaouen",
+      "workers": 857
+    },
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 3283
+    },
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "Larache",
+      "workers": 2613
+    },
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 1678
+    },
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "Ouezzane",
+      "workers": 520
+    },
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 11357
+    },
+    {
+      "originProvince": "Al Hoceima",
+      "destinationProvince": "Tétouan",
+      "workers": 1998
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "Al Hoceima",
+      "workers": 1894
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "Chefchaouen",
+      "workers": 6723
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 6329
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "Larache",
+      "workers": 5153
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 3047
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "Ouezzane",
+      "workers": 1289
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 21062
+    },
+    {
+      "originProvince": "Chefchaouen",
+      "destinationProvince": "Tétouan",
+      "workers": 4777
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "Al Hoceima",
+      "workers": 28
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "Chefchaouen",
+      "workers": 37
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 3632
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "Larache",
+      "workers": 234
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 794
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "Ouezzane",
+      "workers": 18
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 7444
+    },
+    {
+      "originProvince": "Fahs-Anjra",
+      "destinationProvince": "Tétouan",
+      "workers": 468
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "Al Hoceima",
+      "workers": 372
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "Chefchaouen",
+      "workers": 777
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 3653
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "Larache",
+      "workers": 31231
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 1389
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "Ouezzane",
+      "workers": 977
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 16245
+    },
+    {
+      "originProvince": "Larache",
+      "destinationProvince": "Tétouan",
+      "workers": 2036
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "Al Hoceima",
+      "workers": 139
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "Chefchaouen",
+      "workers": 203
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 5220
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "Larache",
+      "workers": 751
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 6207
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "Ouezzane",
+      "workers": 77
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 8546
+    },
+    {
+      "originProvince": "M’diq-Fnideq",
+      "destinationProvince": "Tétouan",
+      "workers": 6099
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "Al Hoceima",
+      "workers": 453
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "Chefchaouen",
+      "workers": 922
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 2204
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "Larache",
+      "workers": 3394
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 960
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "Ouezzane",
+      "workers": 5014
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 8436
+    },
+    {
+      "originProvince": "Ouezzane",
+      "destinationProvince": "Tétouan",
+      "workers": 1384
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "Al Hoceima",
+      "workers": 190
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "Chefchaouen",
+      "workers": 265
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 7392
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "Larache",
+      "workers": 3708
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 1802
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "Ouezzane",
+      "workers": 166
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 205849
+    },
+    {
+      "originProvince": "Tanger-Assilah",
+      "destinationProvince": "Tétouan",
+      "workers": 1789
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "Al Hoceima",
+      "workers": 427
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "Chefchaouen",
+      "workers": 1325
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "Fahs-Anjra",
+      "workers": 9796
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "Larache",
+      "workers": 2823
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "M’diq-Fnideq",
+      "workers": 4005
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "Ouezzane",
+      "workers": 321
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "Tanger-Assilah",
+      "workers": 22612
+    },
+    {
+      "originProvince": "Tétouan",
+      "destinationProvince": "Tétouan",
+      "workers": 33749
+    }
+  ],
+  "gravityFlows": [
+    {
+      "origin": "Tanger",
+      "destination": "Tanger-Assilah",
+      "workers": 182714,
+      "from": [
+        35.75781,
+        -5.82681
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "origin": "Tétouan",
+      "destination": "Tétouan",
+      "workers": 27704,
+      "from": [
+        35.57305,
+        -5.3655
+      ],
+      "to": [
+        35.571,
+        -5.369
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "origin": "Larache",
+      "destination": "Larache",
+      "workers": 14576,
+      "from": [
+        35.17949,
+        -6.14328
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "origin": "Tétouan",
+      "destination": "Tanger-Assilah",
+      "workers": 12208,
+      "from": [
+        35.57305,
+        -5.3655
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 45.6
+    },
+    {
+      "origin": "Gueznaia",
+      "destination": "Tanger-Assilah",
+      "workers": 11793,
+      "from": [
+        35.69977,
+        -5.90883
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 12.8
+    },
+    {
+      "origin": "Tétouan",
+      "destination": "Fahs-Anjra",
+      "workers": 5947,
+      "from": [
+        35.57305,
+        -5.3655
+      ],
+      "to": [
+        35.77,
+        -5.55
+      ],
+      "distanceKm": 27.5
+    },
+    {
+      "origin": "Commune d'Al Hoceima",
+      "destination": "Al Hoceima",
+      "workers": 5203,
+      "from": [
+        35.24046,
+        -3.93721
+      ],
+      "to": [
+        35.245,
+        -3.936
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "origin": "Tanger",
+      "destination": "Fahs-Anjra",
+      "workers": 5128,
+      "from": [
+        35.75781,
+        -5.82681
+      ],
+      "to": [
+        35.77,
+        -5.55
+      ],
+      "distanceKm": 25.0
+    },
+    {
+      "origin": "Ksar El Kebir",
+      "destination": "Tanger-Assilah",
+      "workers": 5039,
+      "from": [
+        35.00539,
+        -5.90891
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 86.3
+    },
+    {
+      "origin": "Ksar El Kebir",
+      "destination": "Larache",
+      "workers": 4836,
+      "from": [
+        35.00539,
+        -5.90891
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 30.7
+    },
+    {
+      "origin": "Martil",
+      "destination": "Tétouan",
+      "workers": 4330,
+      "from": [
+        35.62143,
+        -5.29547
+      ],
+      "to": [
+        35.571,
+        -5.369
+      ],
+      "distanceKm": 8.7
+    },
+    {
+      "origin": "Fnideq",
+      "destination": "M’diq-Fnideq",
+      "workers": 3730,
+      "from": [
+        35.83769,
+        -5.3608
+      ],
+      "to": [
+        35.849,
+        -5.357
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "origin": "Martil",
+      "destination": "Tanger-Assilah",
+      "workers": 3654,
+      "from": [
+        35.62143,
+        -5.29547
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 49.0
+    },
+    {
+      "origin": "Laouamra",
+      "destination": "Larache",
+      "workers": 3624,
+      "from": [
+        35.06435,
+        -6.12555
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 14.6
+    },
+    {
+      "origin": "Commune d'Ouezzane",
+      "destination": "Ouezzane",
+      "workers": 2792,
+      "from": [
+        34.79831,
+        -5.57521
+      ],
+      "to": [
+        34.797,
+        -5.578
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "origin": "M'diq",
+      "destination": "Tanger-Assilah",
+      "workers": 2695,
+      "from": [
+        35.69712,
+        -5.32974
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 43.6
+    },
+    {
+      "origin": "Commune d'Assilah",
+      "destination": "Tanger-Assilah",
+      "workers": 2591,
+      "from": [
+        35.46432,
+        -6.02619
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 40.2
+    },
+    {
+      "origin": "Hjar Ennhal",
+      "destination": "Tanger-Assilah",
+      "workers": 2565,
+      "from": [
+        35.65831,
+        -5.89879
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 15.8
+    },
+    {
+      "origin": "Chefchaouen",
+      "destination": "Chefchaouen",
+      "workers": 2480,
+      "from": [
+        35.16787,
+        -5.27337
+      ],
+      "to": [
+        35.168,
+        -5.263
+      ],
+      "distanceKm": 5.0
+    },
+    {
+      "origin": "Tétouan",
+      "destination": "M’diq-Fnideq",
+      "workers": 2471,
+      "from": [
+        35.57305,
+        -5.3655
+      ],
+      "to": [
+        35.849,
+        -5.357
+      ],
+      "distanceKm": 30.7
+    },
+    {
+      "origin": "Laaouama",
+      "destination": "Tanger-Assilah",
+      "workers": 2064,
+      "from": [
+        35.70002,
+        -5.79627
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 8.6
+    },
+    {
+      "origin": "Commune d'Imzouren",
+      "destination": "Al Hoceima",
+      "workers": 1934,
+      "from": [
+        35.14305,
+        -3.84959
+      ],
+      "to": [
+        35.245,
+        -3.936
+      ],
+      "distanceKm": 13.8
+    },
+    {
+      "origin": "Martil",
+      "destination": "Fahs-Anjra",
+      "workers": 1889,
+      "from": [
+        35.62143,
+        -5.29547
+      ],
+      "to": [
+        35.77,
+        -5.55
+      ],
+      "distanceKm": 28.3
+    },
+    {
+      "origin": "Fnideq",
+      "destination": "Tanger-Assilah",
+      "workers": 1869,
+      "from": [
+        35.83769,
+        -5.3608
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 40.4
+    },
+    {
+      "origin": "Malloussa",
+      "destination": "Tanger-Assilah",
+      "workers": 1831,
+      "from": [
+        35.71333,
+        -5.6604
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 14.7
+    },
+    {
+      "origin": "M'diq",
+      "destination": "Fahs-Anjra",
+      "workers": 1732,
+      "from": [
+        35.69712,
+        -5.32974
+      ],
+      "to": [
+        35.77,
+        -5.55
+      ],
+      "distanceKm": 21.5
+    },
+    {
+      "origin": "Chefchaouen",
+      "destination": "Tanger-Assilah",
+      "workers": 1721,
+      "from": [
+        35.16787,
+        -5.27337
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 83.0
+    },
+    {
+      "origin": "Larache",
+      "destination": "Tanger-Assilah",
+      "workers": 1639,
+      "from": [
+        35.17949,
+        -6.14328
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 73.2
+    },
+    {
+      "origin": "Commune d'Al Bahraoyine",
+      "destination": "Tanger-Assilah",
+      "workers": 1622,
+      "from": [
+        35.75872,
+        -5.73288
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 6.6
+    },
+    {
+      "origin": "Commune d'Ouezzane",
+      "destination": "Tanger-Assilah",
+      "workers": 1576,
+      "from": [
+        34.79831,
+        -5.57521
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 110.8
+    },
+    {
+      "origin": "Zouada",
+      "destination": "Larache",
+      "workers": 1437,
+      "from": [
+        35.027,
+        -6.02954
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 21.7
+    },
+    {
+      "origin": "Commune d'Abdelghaya Souahel",
+      "destination": "Tanger-Assilah",
+      "workers": 1426,
+      "from": [
+        34.77389,
+        -4.66515
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 152.0
+    },
+    {
+      "origin": "Laouamra",
+      "destination": "Tanger-Assilah",
+      "workers": 1425,
+      "from": [
+        35.06435,
+        -6.12555
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 84.5
+    },
+    {
+      "origin": "Had Al Gharbia",
+      "destination": "Tanger-Assilah",
+      "workers": 1418,
+      "from": [
+        35.48442,
+        -5.94
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 34.8
+    },
+    {
+      "origin": "M'diq",
+      "destination": "Tétouan",
+      "workers": 1375,
+      "from": [
+        35.69712,
+        -5.32974
+      ],
+      "to": [
+        35.571,
+        -5.369
+      ],
+      "distanceKm": 14.5
+    },
+    {
+      "origin": "Tamorot",
+      "destination": "Tanger-Assilah",
+      "workers": 1367,
+      "from": [
+        34.90552,
+        -4.8067
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 132.5
+    },
+    {
+      "origin": "Bab Taza",
+      "destination": "Tanger-Assilah",
+      "workers": 1358,
+      "from": [
+        35.08112,
+        -5.22038
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 93.7
+    },
+    {
+      "origin": "Fnideq",
+      "destination": "Fahs-Anjra",
+      "workers": 1311,
+      "from": [
+        35.83769,
+        -5.3608
+      ],
+      "to": [
+        35.77,
+        -5.55
+      ],
+      "distanceKm": 18.6
+    },
+    {
+      "origin": "Sahel",
+      "destination": "Larache",
+      "workers": 1296,
+      "from": [
+        35.24567,
+        -6.06274
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 10.3
+    },
+    {
+      "origin": "Tétouan",
+      "destination": "Larache",
+      "workers": 1285,
+      "from": [
+        35.57305,
+        -5.3655
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 83.2
+    },
+    {
+      "origin": "Bab Berred",
+      "destination": "Tanger-Assilah",
+      "workers": 1266,
+      "from": [
+        34.99205,
+        -4.92899
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 117.9
+    },
+    {
+      "origin": "Tanger",
+      "destination": "Larache",
+      "workers": 1241,
+      "from": [
+        35.75781,
+        -5.82681
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 69.5
+    },
+    {
+      "origin": "Tanger",
+      "destination": "M’diq-Fnideq",
+      "workers": 1167,
+      "from": [
+        35.75781,
+        -5.82681
+      ],
+      "to": [
+        35.849,
+        -5.357
+      ],
+      "distanceKm": 43.6
+    },
+    {
+      "origin": "Ksar El Kebir",
+      "destination": "Fahs-Anjra",
+      "workers": 1157,
+      "from": [
+        35.00539,
+        -5.90891
+      ],
+      "to": [
+        35.77,
+        -5.55
+      ],
+      "distanceKm": 91.0
+    },
+    {
+      "origin": "Commune d'Iounane",
+      "destination": "Tanger-Assilah",
+      "workers": 1153,
+      "from": [
+        35.03721,
+        -4.81625
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 121.5
+    },
+    {
+      "origin": "M'diq",
+      "destination": "M’diq-Fnideq",
+      "workers": 1136,
+      "from": [
+        35.69712,
+        -5.32974
+      ],
+      "to": [
+        35.849,
+        -5.357
+      ],
+      "distanceKm": 17.1
+    },
+    {
+      "origin": "Bni Selmane",
+      "destination": "Tanger-Assilah",
+      "workers": 1077,
+      "from": [
+        35.1216,
+        -4.99964
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 103.0
+    },
+    {
+      "origin": "Ksar Sghir",
+      "destination": "Tanger-Assilah",
+      "workers": 1064,
+      "from": [
+        35.81772,
+        -5.6219
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 16.9
+    },
+    {
+      "origin": "Tanger",
+      "destination": "Tétouan",
+      "workers": 1041,
+      "from": [
+        35.75781,
+        -5.82681
+      ],
+      "to": [
+        35.571,
+        -5.369
+      ],
+      "distanceKm": 46.3
+    },
+    {
+      "origin": "Zoumi",
+      "destination": "Tanger-Assilah",
+      "workers": 1034,
+      "from": [
+        34.79762,
+        -5.35433
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 116.3
+    },
+    {
+      "origin": "Martil",
+      "destination": "M’diq-Fnideq",
+      "workers": 1025,
+      "from": [
+        35.62143,
+        -5.29547
+      ],
+      "to": [
+        35.849,
+        -5.357
+      ],
+      "distanceKm": 25.9
+    },
+    {
+      "origin": "Rissana Janoubia",
+      "destination": "Larache",
+      "workers": 1023,
+      "from": [
+        35.17088,
+        -5.98255
+      ],
+      "to": [
+        35.193,
+        -6.156
+      ],
+      "distanceKm": 16.0
+    },
+    {
+      "origin": "Commune d'Al Hamra",
+      "destination": "Tanger-Assilah",
+      "workers": 1017,
+      "from": [
+        35.34072,
+        -5.35924
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 63.0
+    },
+    {
+      "origin": "Commune d'Azla",
+      "destination": "Tétouan",
+      "workers": 990,
+      "from": [
+        35.56654,
+        -5.2736
+      ],
+      "to": [
+        35.571,
+        -5.369
+      ],
+      "distanceKm": 8.6
+    },
+    {
+      "origin": "Jouamaa",
+      "destination": "Tanger-Assilah",
+      "workers": 977,
+      "from": [
+        35.65033,
+        -5.67147
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 18.4
+    },
+    {
+      "origin": "Zouada",
+      "destination": "Tanger-Assilah",
+      "workers": 948,
+      "from": [
+        35.027,
+        -6.02954
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 85.9
+    },
+    {
+      "origin": "Bni Bouzra",
+      "destination": "Tanger-Assilah",
+      "workers": 922,
+      "from": [
+        35.28997,
+        -4.92203
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 96.4
+    },
+    {
+      "origin": "Bni Rzine",
+      "destination": "Tanger-Assilah",
+      "workers": 919,
+      "from": [
+        35.03265,
+        -4.69745
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 130.0
+    },
+    {
+      "origin": "Mansoura",
+      "destination": "Tanger-Assilah",
+      "workers": 897,
+      "from": [
+        34.84127,
+        -4.96765
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 128.7
+    },
+    {
+      "origin": "Bni Bouayach",
+      "destination": "Al Hoceima",
+      "workers": 895,
+      "from": [
+        35.10524,
+        -3.84465
+      ],
+      "to": [
+        35.245,
+        -3.936
+      ],
+      "distanceKm": 17.6
+    },
+    {
+      "origin": "Commune d'Ait Youssef Ou Ali",
+      "destination": "Al Hoceima",
+      "workers": 868,
+      "from": [
+        35.17418,
+        -3.86611
+      ],
+      "to": [
+        35.245,
+        -3.936
+      ],
+      "distanceKm": 10.1
+    },
+    {
+      "origin": "Commune d'Issaguen",
+      "destination": "Tanger-Assilah",
+      "workers": 868,
+      "from": [
+        34.91303,
+        -4.5655
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 147.7
+    },
+    {
+      "origin": "Commune d'Anjra",
+      "destination": "Tanger-Assilah",
+      "workers": 857,
+      "from": [
+        35.68561,
+        -5.52689
+      ],
+      "to": [
+        35.777,
+        -5.803
+      ],
+      "distanceKm": 26.9
+    },
+    {
+      "origin": "Bab Taza",
+      "destination": "Chefchaouen",
+      "workers": 856,
+      "from": [
+        35.08112,
+        -5.22038
+      ],
+      "to": [
+        35.168,
+        -5.263
+      ],
+      "distanceKm": 10.4
+    },
+    {
+      "origin": "Commune d'Anjra",
+      "destination": "Fahs-Anjra",
+      "workers": 849,
+      "from": [
+        35.68561,
+        -5.52689
+      ],
+      "to": [
+        35.77,
+        -5.55
+      ],
+      "distanceKm": 9.6
+    }
+  ],
+  "fuelStations": [
+    {
+      "lat": 35.5657404,
+      "lon": -5.4126972,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 34.7980575,
+      "lon": -5.586254,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 34.7977633,
+      "lon": -5.5743044,
+      "name": "Esso"
+    },
+    {
+      "lat": 34.7972452,
+      "lon": -5.5606883,
+      "name": "Petrom بتروم"
+    },
+    {
+      "lat": 34.7975258,
+      "lon": -5.5667277,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5654575,
+      "lon": -5.3529444,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.7310373,
+      "lon": -5.8762814,
+      "name": "شل"
+    },
+    {
+      "lat": 35.7755634,
+      "lon": -5.8136999,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7774221,
+      "lon": -5.8053007,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7680196,
+      "lon": -5.8594063,
+      "name": "Afriquia"
+    },
+    {
+      "lat": 35.7624972,
+      "lon": -5.818019,
+      "name": "Petrom بتروم"
+    },
+    {
+      "lat": 35.7774274,
+      "lon": -5.8053056,
+      "name": "Shell"
+    },
+    {
+      "lat": 35.5667256,
+      "lon": -5.3676694,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5655514,
+      "lon": -5.4001529,
+      "name": "Shell"
+    },
+    {
+      "lat": 35.5645078,
+      "lon": -5.3789939,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.5644833,
+      "lon": -5.419817,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7713313,
+      "lon": -5.8029456,
+      "name": "OiLibya"
+    },
+    {
+      "lat": 35.5780056,
+      "lon": -5.6313046,
+      "name": "Total"
+    },
+    {
+      "lat": 35.6554507,
+      "lon": -5.6905347,
+      "name": "Total"
+    },
+    {
+      "lat": 35.5684588,
+      "lon": -5.3802645,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.568447,
+      "lon": -5.3789469,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.7354413,
+      "lon": -5.801371,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5369109,
+      "lon": -5.4243364,
+      "name": "Afriquia"
+    },
+    {
+      "lat": 35.5542692,
+      "lon": -5.416536,
+      "name": "Petrofib"
+    },
+    {
+      "lat": 35.6127065,
+      "lon": -5.3332097,
+      "name": "محطة وقود بتروم"
+    },
+    {
+      "lat": 35.6298062,
+      "lon": -5.3258068,
+      "name": "OiLibya"
+    },
+    {
+      "lat": 35.6820997,
+      "lon": -5.3205108,
+      "name": "شل"
+    },
+    {
+      "lat": 35.5718034,
+      "lon": -5.3594358,
+      "name": "Petrom بتروم"
+    },
+    {
+      "lat": 35.7826295,
+      "lon": -5.8184135,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.7390537,
+      "lon": -5.8519007,
+      "name": "Total"
+    },
+    {
+      "lat": 35.7429957,
+      "lon": -5.866682,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.7390977,
+      "lon": -5.8710736,
+      "name": "Winxo"
+    },
+    {
+      "lat": 35.7610209,
+      "lon": -5.8411183,
+      "name": "Station Afriquia"
+    },
+    {
+      "lat": 35.7282824,
+      "lon": -5.8852626,
+      "name": "Station Afriquia"
+    },
+    {
+      "lat": 35.6275492,
+      "lon": -5.2812306,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.7696347,
+      "lon": -5.8043933,
+      "name": "Shell"
+    },
+    {
+      "lat": 35.6980097,
+      "lon": -5.9167131,
+      "name": "Petromin Oils"
+    },
+    {
+      "lat": 35.7017525,
+      "lon": -5.9131779,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.6554561,
+      "lon": -5.690494,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5638715,
+      "lon": -5.4259631,
+      "name": "Petrom بتروم"
+    },
+    {
+      "lat": 35.5601359,
+      "lon": -5.4442575,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5587221,
+      "lon": -5.4475014,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.548408,
+      "lon": -5.5535473,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.5779664,
+      "lon": -5.6312876,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.769186,
+      "lon": -5.803982,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.4701267,
+      "lon": -6.0040208,
+      "name": "AFRIQUIA"
+    },
+    {
+      "lat": 35.1116475,
+      "lon": -5.2870118,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.0068879,
+      "lon": -5.8906569,
+      "name": "Ziz"
+    },
+    {
+      "lat": 34.9714446,
+      "lon": -4.7369638,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.536943,
+      "lon": -5.4243656,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.029377,
+      "lon": -5.4054963,
+      "name": "ZIZ"
+    },
+    {
+      "lat": 34.8936629,
+      "lon": -5.5343145,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 34.8088431,
+      "lon": -5.5652354,
+      "name": "Petrom بتروم"
+    },
+    {
+      "lat": 34.7975195,
+      "lon": -5.5663878,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.6877936,
+      "lon": -5.6789216,
+      "name": "Shell Mellousa شل"
+    },
+    {
+      "lat": 35.6902938,
+      "lon": -5.6778196,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5602961,
+      "lon": -5.3689932,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.5837326,
+      "lon": -5.33248,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5831293,
+      "lon": -5.3319123,
+      "name": "Petrom بتروم"
+    },
+    {
+      "lat": 35.3168323,
+      "lon": -5.3556123,
+      "name": "ZIZ"
+    },
+    {
+      "lat": 35.1563924,
+      "lon": -5.2632329,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 34.8191896,
+      "lon": -5.5498981,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.7066248,
+      "lon": -5.8131229,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6793954,
+      "lon": -5.7007673,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.4701017,
+      "lon": -6.0039899,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1700216,
+      "lon": -6.144611,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1562164,
+      "lon": -6.1426794,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1409606,
+      "lon": -6.1425142,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1190925,
+      "lon": -6.1361114,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.4871043,
+      "lon": -6.0226118,
+      "name": "Station Service Ola Energy"
+    },
+    {
+      "lat": 35.4957209,
+      "lon": -6.0159149,
+      "name": "Station Service Afriquia"
+    },
+    {
+      "lat": 35.5012584,
+      "lon": -5.4355228,
+      "name": "Afriquia"
+    },
+    {
+      "lat": 35.5502646,
+      "lon": -5.4202916,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1116167,
+      "lon": -5.2869626,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7223824,
+      "lon": -5.73739,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.714752,
+      "lon": -5.7340943,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0332814,
+      "lon": -6.0651021,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6899008,
+      "lon": -5.8391965,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1687347,
+      "lon": -6.1219385,
+      "name": "Station Afriquia"
+    },
+    {
+      "lat": 35.7162474,
+      "lon": -5.9046634,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.6979325,
+      "lon": -5.916768,
+      "name": "Petromin Oils"
+    },
+    {
+      "lat": 35.7097367,
+      "lon": -5.9068623,
+      "name": "Winxo"
+    },
+    {
+      "lat": 35.7814465,
+      "lon": -5.819185,
+      "name": "Winxo"
+    },
+    {
+      "lat": 35.1406174,
+      "lon": -5.2996385,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5723909,
+      "lon": -5.383775,
+      "name": "Winxo"
+    },
+    {
+      "lat": 35.5666965,
+      "lon": -5.3676986,
+      "name": "Total"
+    },
+    {
+      "lat": 35.8432148,
+      "lon": -5.5527781,
+      "name": "Ziz"
+    },
+    {
+      "lat": 35.0597259,
+      "lon": -5.1934078,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7361577,
+      "lon": -5.3425175,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.8333998,
+      "lon": -5.3551299,
+      "name": "Afriquia"
+    },
+    {
+      "lat": 35.5684947,
+      "lon": -5.3729731,
+      "name": "Oilibya"
+    },
+    {
+      "lat": 35.8438055,
+      "lon": -5.3541362,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1705869,
+      "lon": -6.1223227,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.4679601,
+      "lon": -6.0038816,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.4178631,
+      "lon": -5.0717719,
+      "name": "TotalEnergies KAA ASRASS"
+    },
+    {
+      "lat": 35.6579997,
+      "lon": -5.3187485,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.6041871,
+      "lon": -5.3349598,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.5707794,
+      "lon": -5.3861146,
+      "name": "Oilibya"
+    },
+    {
+      "lat": 35.5684711,
+      "lon": -5.3801815,
+      "name": "Station-service"
+    },
+    {
+      "lat": 34.7903141,
+      "lon": -5.6099351,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0015885,
+      "lon": -5.9089818,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 34.9594859,
+      "lon": -5.9190511,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5542428,
+      "lon": -5.4165387,
+      "name": "Petrofib"
+    },
+    {
+      "lat": 35.1901628,
+      "lon": -6.1490781,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1895626,
+      "lon": -6.1482217,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7810894,
+      "lon": -5.8166045,
+      "name": "Oilibya"
+    },
+    {
+      "lat": 35.7812731,
+      "lon": -5.8170278,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.7722916,
+      "lon": -5.8139572,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.7814441,
+      "lon": -5.8191826,
+      "name": "Winxo"
+    },
+    {
+      "lat": 35.7668913,
+      "lon": -5.8139166,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.7529861,
+      "lon": -5.7904146,
+      "name": "Afriquia"
+    },
+    {
+      "lat": 35.7263697,
+      "lon": -5.7468558,
+      "name": "Somepi"
+    },
+    {
+      "lat": 35.5483985,
+      "lon": -5.5535189,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5657102,
+      "lon": -5.381917,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.5655443,
+      "lon": -5.4001451,
+      "name": "Shell"
+    },
+    {
+      "lat": 35.1696627,
+      "lon": -5.2684679,
+      "name": "Station Total"
+    },
+    {
+      "lat": 35.1699216,
+      "lon": -5.2686715,
+      "name": "Ola energy"
+    },
+    {
+      "lat": 35.1561992,
+      "lon": -6.1428448,
+      "name": "Station Afriquia"
+    },
+    {
+      "lat": 35.5638881,
+      "lon": -5.4259912,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6928215,
+      "lon": -5.82409,
+      "name": "Afriquia Sidi Hssain"
+    },
+    {
+      "lat": 34.9715223,
+      "lon": -4.7369636,
+      "name": "Afriqia"
+    },
+    {
+      "lat": 35.2434999,
+      "lon": -4.7985322,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5744596,
+      "lon": -5.2693095,
+      "name": "Station WINXO MOUAHIDINE"
+    },
+    {
+      "lat": 35.3395314,
+      "lon": -4.9636248,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.569584,
+      "lon": -5.3303893,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.56751,
+      "lon": -5.3363652,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0173936,
+      "lon": -5.9727774,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0050278,
+      "lon": -5.9198436,
+      "name": "Station Afriquia"
+    },
+    {
+      "lat": 35.0069124,
+      "lon": -5.9280865,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6149654,
+      "lon": -5.279145,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.4532886,
+      "lon": -6.0341985,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7297917,
+      "lon": -5.8776266,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5703232,
+      "lon": -5.3872435,
+      "name": "Winxo"
+    },
+    {
+      "lat": 35.3913525,
+      "lon": -5.8777114,
+      "name": "ونكسو"
+    },
+    {
+      "lat": 35.3899299,
+      "lon": -5.8932986,
+      "name": "Station ZIZ محطة زيز"
+    },
+    {
+      "lat": 35.725098,
+      "lon": -5.8939425,
+      "name": "Shell"
+    },
+    {
+      "lat": 35.6276762,
+      "lon": -5.2812608,
+      "name": "afriquia افريقيا"
+    },
+    {
+      "lat": 35.0012987,
+      "lon": -5.9063587,
+      "name": "TotalEnergies"
+    },
+    {
+      "lat": 35.0069559,
+      "lon": -5.928133,
+      "name": "Station Ziz"
+    },
+    {
+      "lat": 34.9933608,
+      "lon": -5.9029262,
+      "name": "Shell شل"
+    },
+    {
+      "lat": 35.0010705,
+      "lon": -5.9053589,
+      "name": "Winxo"
+    },
+    {
+      "lat": 35.677318,
+      "lon": -5.706701,
+      "name": "shell"
+    },
+    {
+      "lat": 35.1700295,
+      "lon": -6.1446394,
+      "name": "Afriquia Service Station"
+    },
+    {
+      "lat": 35.1489,
+      "lon": -6.1417508,
+      "name": "Station Service Afriquia"
+    },
+    {
+      "lat": 35.4168682,
+      "lon": -5.1083586,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0523079,
+      "lon": -5.2080986,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7754968,
+      "lon": -5.8137068,
+      "name": "Petrom بتروم"
+    },
+    {
+      "lat": 35.7677952,
+      "lon": -5.8143921,
+      "name": "Winxo"
+    },
+    {
+      "lat": 34.9971173,
+      "lon": -4.8794661,
+      "name": "Station service winxo."
+    },
+    {
+      "lat": 35.4293562,
+      "lon": -5.1171101,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0660744,
+      "lon": -5.0888413,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0579715,
+      "lon": -5.2008709,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1099392,
+      "lon": -5.2858432,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6622733,
+      "lon": -5.5034478,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7267106,
+      "lon": -5.7555938,
+      "name": "Station Afriquia Tanger"
+    },
+    {
+      "lat": 35.7237941,
+      "lon": -5.8931303,
+      "name": "Rocade des Deux mers"
+    },
+    {
+      "lat": 35.4870642,
+      "lon": -6.0224586,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5705545,
+      "lon": -5.259312,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1409538,
+      "lon": -6.1424951,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.8701602,
+      "lon": -5.3650439,
+      "name": "Afriquia"
+    },
+    {
+      "lat": 35.5592503,
+      "lon": -5.4470699,
+      "name": "Shell"
+    },
+    {
+      "lat": 35.0549955,
+      "lon": -5.9109235,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.2296823,
+      "lon": -5.9806296,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5105762,
+      "lon": -5.9650028,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6650019,
+      "lon": -5.8857996,
+      "name": "Station Zehirou"
+    },
+    {
+      "lat": 35.8115475,
+      "lon": -5.7379834,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.827104,
+      "lon": -5.6750261,
+      "name": "Afriqua"
+    },
+    {
+      "lat": 35.6976021,
+      "lon": -5.7288883,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6828981,
+      "lon": -5.7164375,
+      "name": "Petrofib"
+    },
+    {
+      "lat": 35.340839,
+      "lon": -5.969241,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.6338319,
+      "lon": -5.6814593,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.8661118,
+      "lon": -5.3566572,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.8627302,
+      "lon": -5.3554196,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.5502551,
+      "lon": -5.4205486,
+      "name": "TotalEnergies SHAMS"
+    },
+    {
+      "lat": 35.6862479,
+      "lon": -5.8220619,
+      "name": "Station-service"
+    },
+    {
+      "lat": 34.7471457,
+      "lon": -5.5391448,
+      "name": "Am Petro"
+    },
+    {
+      "lat": 34.7864258,
+      "lon": -5.5511761,
+      "name": "Shell"
+    },
+    {
+      "lat": 34.8651227,
+      "lon": -5.5370631,
+      "name": "Winxo"
+    },
+    {
+      "lat": 34.95998,
+      "lon": -5.5379834,
+      "name": "Okay energy"
+    },
+    {
+      "lat": 34.9879346,
+      "lon": -5.5261733,
+      "name": "Am Petro"
+    },
+    {
+      "lat": 35.1170242,
+      "lon": -5.2891781,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1695614,
+      "lon": -5.268464,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.037669,
+      "lon": -5.7821634,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0177245,
+      "lon": -5.9091889,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.0362385,
+      "lon": -5.7728777,
+      "name": "Cepsa"
+    },
+    {
+      "lat": 35.7287805,
+      "lon": -5.8808483,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.8020146,
+      "lon": -5.7434033,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.4637439,
+      "lon": -6.0307887,
+      "name": "شل"
+    },
+    {
+      "lat": 35.187805,
+      "lon": -6.148012,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.1920886,
+      "lon": -6.1439742,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.068628,
+      "lon": -6.0899777,
+      "name": "Station-service"
+    },
+    {
+      "lat": 34.7977547,
+      "lon": -5.5742795,
+      "name": "Station-service"
+    },
+    {
+      "lat": 34.7962131,
+      "lon": -5.3494439,
+      "name": "Station-service"
+    },
+    {
+      "lat": 34.8216039,
+      "lon": -5.1051228,
+      "name": "Station-service"
+    },
+    {
+      "lat": 34.8547998,
+      "lon": -5.0687477,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7357315,
+      "lon": -5.8630058,
+      "name": "Petrom"
+    },
+    {
+      "lat": 35.0834672,
+      "lon": -5.2323531,
+      "name": "CEPSA"
+    },
+    {
+      "lat": 35.7652164,
+      "lon": -5.7840969,
+      "name": "Afriquia أفريقيا"
+    },
+    {
+      "lat": 35.8387302,
+      "lon": -5.5747858,
+      "name": "Station-service"
+    },
+    {
+      "lat": 35.7478342,
+      "lon": -5.8424657,
+      "name": "Afriquia افريقيا"
+    }
+  ],
+  "industrialSites": [
+    {
+      "id": "tanger-med",
+      "name": "Port Tanger Med",
+      "type": "port",
+      "province": "Fahs-Anjra",
+      "lat": 35.9,
+      "lon": -5.4833,
+      "coordinateNote": "repère portuaire arrondi; ANP",
+      "stat": "83,9 Mt · S1 2026",
+      "substat": "+6,7 % sur un an"
+    },
+    {
+      "id": "tfz",
+      "name": "Tanger Free Zone",
+      "type": "industry",
+      "province": "Tanger-Assilah",
+      "lat": 35.7178,
+      "lon": -5.91574,
+      "coordinateNote": "centroïde indicatif OSM",
+      "stat": "Automobile · textile · aéronautique",
+      "substat": "Zone industrielle"
+    },
+    {
+      "id": "tac",
+      "name": "Tanger Automotive City",
+      "type": "industry",
+      "province": "Fahs-Anjra",
+      "lat": 35.65497,
+      "lon": -5.65801,
+      "coordinateNote": "centroïde indicatif OSM",
+      "stat": "Filière automobile",
+      "substat": "Zone industrielle"
+    },
+    {
+      "id": "tetouan-park",
+      "name": "Tétouan Park",
+      "type": "industry",
+      "province": "Tétouan",
+      "lat": 35.5691,
+      "lon": -5.48281,
+      "coordinateNote": "centroïde indicatif OSM",
+      "stat": "Industrie et logistique",
+      "substat": "Parc industriel"
+    }
+  ],
+  "spatialDiagnostics": {
+    "status": "computed",
+    "measure": "log(1 + active employed residents per km²)",
+    "weights": "Queen contiguity on commune polygons, row-standardized",
+    "communesWithNeighbors": 146,
+    "permutations": 999,
+    "seed": 20261208,
+    "globalMoranI": 0.3189,
+    "globalPUpperTail": 0.001,
+    "localTest": "conditional randomization, two-sided p; Benjamini–Hochberg FDR 5%",
+    "significantLocalClusters": 0,
+    "interpretationLimit": "Clusters describe residents who are employed, not workplace locations or industrial jobs. Exploratory ecological statistic; it does not identify causes."
+  },
+  "model": {
+    "originUniverse": "RGPH 2024 actifs occupés résidents; recalé proportionnellement au total des emplois permanents CEE 2023-2024.",
+    "allocation": "Modèle gravitaire distance^-1,35 × emplois CEE, équilibré par ajustement itératif aux marges communales et provinciales.",
+    "worldPop": "WorldPop 2025 à 100 m fournit les poids résidentiels et centroïdes pondérés dans chaque commune; le nombre d'actifs vient du RGPH.",
+    "limits": "Les trajets individuels, GPS navettes, horaires d'équipe et ventes de carburant ne sont pas observés. CNER est annuel et les stations OSM sont des points sans fréquentation.",
+    "communeMatchCount": 146,
+    "rgphSourceTotal": 1084739,
+    "matchedWorkerTotal": 1084738,
+    "fuelScenario": "Aller-retour journalier, 7 L/100 km et 1,3 personne/voiture; scénario construit à partir des parts modales RGPH et distances en ligne droite du modèle.",
+    "gravityDefinition": "Matrice communale équilibrée sur marges RGPH/CEE; distance entre centroïdes WorldPop et chef-lieux provinciaux, attractivité proportionnelle aux emplois CEE.",
+    "distanceDefinition": "Distance géodésique en ligne droite; aucun réseau routier ni temps de trajet observé."
+  }
+}

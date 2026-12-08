@@ -1,0 +1,426 @@
+{
+  "origin": "2026-10",
+  "baseYear": 2017,
+  "sources": [
+    {
+      "label": "HCP · BDS I4166",
+      "url": null
+    },
+    {
+      "label": "HCP · Bulletin 2026-06",
+      "url": "https://www.hcp.ma/file/249156/#page=4"
+    },
+    {
+      "label": "HCP · Bulletin 2026-08",
+      "url": "https://www.hcp.ma/region-marrakech/attachment/2925611/#page=6"
+    },
+    {
+      "label": "HCP · Bulletin 2026-10",
+      "url": "https://www.hcp.ma/region-marrakech/attachment/2934393/#page=2"
+    }
+  ],
+  "cities": [
+    {
+      "name": "Tanger",
+      "monthlyChange": 0.6,
+      "observed": [
+        {
+          "month": "2024-11",
+          "value": 118.1
+        },
+        {
+          "month": "2024-12",
+          "value": 118.0
+        },
+        {
+          "month": "2025-01",
+          "value": 118.9
+        },
+        {
+          "month": "2025-02",
+          "value": 119.4
+        },
+        {
+          "month": "2025-03",
+          "value": 119.1
+        },
+        {
+          "month": "2025-04",
+          "value": 119.7
+        },
+        {
+          "month": "2025-05",
+          "value": 118.4
+        },
+        {
+          "month": "2025-06",
+          "value": 119.0
+        },
+        {
+          "month": "2025-07",
+          "value": 119.1
+        },
+        {
+          "month": "2025-08",
+          "value": 120.4
+        },
+        {
+          "month": "2025-09",
+          "value": 120.1
+        },
+        {
+          "month": "2025-10",
+          "value": 119.3
+        },
+        {
+          "month": "2025-11",
+          "value": 118.8
+        },
+        {
+          "month": "2025-12",
+          "value": 118.5
+        },
+        {
+          "month": "2026-01",
+          "value": 118.3
+        },
+        {
+          "month": "2026-02",
+          "value": 120.0
+        },
+        {
+          "month": "2026-03",
+          "value": 121.6
+        },
+        {
+          "month": "2026-04",
+          "value": 121.8
+        },
+        {
+          "month": "2026-05",
+          "value": 120.3
+        },
+        {
+          "month": "2026-06",
+          "value": 120.2
+        },
+        {
+          "month": "2026-07",
+          "value": 118.9
+        },
+        {
+          "month": "2026-08",
+          "value": 120.0
+        },
+        {
+          "month": "2026-09",
+          "value": 120.7
+        },
+        {
+          "month": "2026-10",
+          "value": 121.4
+        }
+      ],
+      "forecast": [
+        {
+          "month": "2026-11",
+          "value": 121.4
+        },
+        {
+          "month": "2026-12",
+          "value": 121.4
+        },
+        {
+          "month": "2027-01",
+          "value": 121.4
+        }
+      ],
+      "selectedModel": "naive",
+      "scores": [
+        {
+          "model": "naive",
+          "mae": 1.0083
+        },
+        {
+          "model": "seasonal",
+          "mae": 1.0222
+        },
+        {
+          "model": "ridge",
+          "mae": 1.11
+        }
+      ],
+      "backtestStart": "2024-08",
+      "backtestEnd": "2026-07",
+      "backtestOrigins": 24
+    },
+    {
+      "name": "Tétouan",
+      "monthlyChange": 0.4,
+      "observed": [
+        {
+          "month": "2024-11",
+          "value": 119.1
+        },
+        {
+          "month": "2024-12",
+          "value": 118.9
+        },
+        {
+          "month": "2025-01",
+          "value": 120.2
+        },
+        {
+          "month": "2025-02",
+          "value": 120.5
+        },
+        {
+          "month": "2025-03",
+          "value": 120.0
+        },
+        {
+          "month": "2025-04",
+          "value": 120.1
+        },
+        {
+          "month": "2025-05",
+          "value": 119.9
+        },
+        {
+          "month": "2025-06",
+          "value": 120.3
+        },
+        {
+          "month": "2025-07",
+          "value": 120.6
+        },
+        {
+          "month": "2025-08",
+          "value": 121.4
+        },
+        {
+          "month": "2025-09",
+          "value": 121.3
+        },
+        {
+          "month": "2025-10",
+          "value": 120.2
+        },
+        {
+          "month": "2025-11",
+          "value": 119.8
+        },
+        {
+          "month": "2025-12",
+          "value": 119.6
+        },
+        {
+          "month": "2026-01",
+          "value": 120.0
+        },
+        {
+          "month": "2026-02",
+          "value": 121.4
+        },
+        {
+          "month": "2026-03",
+          "value": 122.6
+        },
+        {
+          "month": "2026-04",
+          "value": 123.7
+        },
+        {
+          "month": "2026-05",
+          "value": 122.8
+        },
+        {
+          "month": "2026-06",
+          "value": 121.6
+        },
+        {
+          "month": "2026-07",
+          "value": 120.7
+        },
+        {
+          "month": "2026-08",
+          "value": 122.2
+        },
+        {
+          "month": "2026-09",
+          "value": 122.7
+        },
+        {
+          "month": "2026-10",
+          "value": 123.2
+        }
+      ],
+      "forecast": [
+        {
+          "month": "2026-11",
+          "value": 123.2
+        },
+        {
+          "month": "2026-12",
+          "value": 123.2
+        },
+        {
+          "month": "2027-01",
+          "value": 123.2
+        }
+      ],
+      "selectedModel": "naive",
+      "scores": [
+        {
+          "model": "naive",
+          "mae": 1.0319
+        },
+        {
+          "model": "seasonal",
+          "mae": 1.3944
+        },
+        {
+          "model": "ridge",
+          "mae": 1.1328
+        }
+      ],
+      "backtestStart": "2024-08",
+      "backtestEnd": "2026-07",
+      "backtestOrigins": 24
+    },
+    {
+      "name": "Al Hoceïma",
+      "monthlyChange": -0.3,
+      "observed": [
+        {
+          "month": "2024-11",
+          "value": 122.8
+        },
+        {
+          "month": "2024-12",
+          "value": 122.5
+        },
+        {
+          "month": "2025-01",
+          "value": 123.9
+        },
+        {
+          "month": "2025-02",
+          "value": 124.2
+        },
+        {
+          "month": "2025-03",
+          "value": 125.3
+        },
+        {
+          "month": "2025-04",
+          "value": 125.5
+        },
+        {
+          "month": "2025-05",
+          "value": 125.7
+        },
+        {
+          "month": "2025-06",
+          "value": 125.8
+        },
+        {
+          "month": "2025-07",
+          "value": 126.3
+        },
+        {
+          "month": "2025-08",
+          "value": 129.1
+        },
+        {
+          "month": "2025-09",
+          "value": 126.0
+        },
+        {
+          "month": "2025-10",
+          "value": 124.1
+        },
+        {
+          "month": "2025-11",
+          "value": 122.6
+        },
+        {
+          "month": "2025-12",
+          "value": 122.1
+        },
+        {
+          "month": "2026-01",
+          "value": 123.0
+        },
+        {
+          "month": "2026-02",
+          "value": 123.9
+        },
+        {
+          "month": "2026-03",
+          "value": 127.2
+        },
+        {
+          "month": "2026-04",
+          "value": 128.3
+        },
+        {
+          "month": "2026-05",
+          "value": 126.8
+        },
+        {
+          "month": "2026-06",
+          "value": 125.1
+        },
+        {
+          "month": "2026-07",
+          "value": 124.4
+        },
+        {
+          "month": "2026-08",
+          "value": 126.4
+        },
+        {
+          "month": "2026-09",
+          "value": 126.0
+        },
+        {
+          "month": "2026-10",
+          "value": 125.6
+        }
+      ],
+      "forecast": [
+        {
+          "month": "2026-11",
+          "value": 122.6
+        },
+        {
+          "month": "2026-12",
+          "value": 122.1
+        },
+        {
+          "month": "2027-01",
+          "value": 123.0
+        }
+      ],
+      "selectedModel": "seasonal",
+      "scores": [
+        {
+          "model": "naive",
+          "mae": 1.9944
+        },
+        {
+          "model": "seasonal",
+          "mae": 1.05
+        },
+        {
+          "model": "ridge",
+          "mae": 2.1103
+        }
+      ],
+      "backtestStart": "2024-08",
+      "backtestEnd": "2026-07",
+      "backtestOrigins": 24
+    }
+  ]
+}

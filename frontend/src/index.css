@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #faf8f4;
+  --color-paper-muted: #f2efe8;
+  --color-ink: #1a1917;
+  --color-ink-muted: #5c5952;
+  --color-hairline: #e2ddd2;
+
+  --color-iar: #0f5c5e;
+  --color-iar-light: #e6f1f1;
+  --color-hcp: #b4690e;
+  --color-hcp-light: #fbf2e4;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom hairline scrollbars for dense data tables and map side panel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 113, 108, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 113, 108, 0.45);
+}
+
+/* Leaflet Dark Observatory Theme Overrides */
+.leaflet-container {
+  background: #070c12;
+  font-family: var(--font-sans);
+}
+.leaflet-tooltip.tta-map-tooltip {
+  background: rgba(10, 16, 22, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f2f0ea;
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 11px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+.leaflet-tooltip.tta-map-tooltip::before {
+  border-top-color: rgba(10, 16, 22, 0.94);
+}
+.leaflet-control-attribution {
+  background: rgba(7, 12, 18, 0.72) !important;
+  color: #9aa5b4 !important;
+  font-size: 9.5px !important;
+}
+.leaflet-control-attribution a {
+  color: #5eead4 !important;
+}
+
+
+.water-dashboard select {
+  color-scheme: dark;
+  background-color: #0a1016;
+  color: #f2f0ea;
+}
+
+.water-dashboard select option,
+.water-dashboard select optgroup {
+  background-color: #0d151d;
+  color: #f2f0ea;
+}

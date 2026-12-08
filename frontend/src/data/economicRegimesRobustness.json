@@ -1,0 +1,104 @@
+{
+  "status": "exploratory_specification_sensitivity",
+  "method": "Three feature specifications; K=2/3, four deterministic initializations each; state order by proxy activity score.",
+  "warning": "This is a sensitivity check, not out-of-sample validation; probabilities are conditional model outputs, not GDP/crisis probabilities.",
+  "results": {
+    "port_lights_prices": {
+      "features": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct",
+        "hcp_fuel_cpi_three_city_mean_yoy_pct"
+      ],
+      "months": 70,
+      "first": "2020-01",
+      "last": "2025-12",
+      "selectedStatesByBIC": 3,
+      "bic": {
+        "2": 761.35,
+        "3": 742.66
+      },
+      "minimumExpectedStateMonths": 4.0,
+      "orderedStateExpectedMonths": [
+        43.02,
+        22.98,
+        4.0
+      ],
+      "currentOrderedState": 0,
+      "currentPosterior": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "oneStepProbabilities": [
+        0.9356,
+        0.0432,
+        0.0213
+      ]
+    },
+    "port_lights_no_prices": {
+      "features": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "months": 70,
+      "first": "2020-01",
+      "last": "2025-12",
+      "selectedStatesByBIC": 3,
+      "bic": {
+        "2": 594.59,
+        "3": 575.92
+      },
+      "minimumExpectedStateMonths": 4.0,
+      "orderedStateExpectedMonths": [
+        15.35,
+        50.65,
+        4.0
+      ],
+      "currentOrderedState": 0,
+      "currentPosterior": [
+        0.9963,
+        0.0037,
+        0.0
+      ],
+      "oneStepProbabilities": [
+        0.6557,
+        0.2925,
+        0.0518
+      ]
+    },
+    "calls_lights_prices": {
+      "features": [
+        "portwatch_calls_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct",
+        "hcp_fuel_cpi_three_city_mean_yoy_pct"
+      ],
+      "months": 70,
+      "first": "2020-01",
+      "last": "2025-12",
+      "selectedStatesByBIC": 3,
+      "bic": {
+        "2": 537.5,
+        "3": 526.13
+      },
+      "minimumExpectedStateMonths": 9.94,
+      "orderedStateExpectedMonths": [
+        37.29,
+        22.77,
+        9.94
+      ],
+      "currentOrderedState": 0,
+      "currentPosterior": [
+        0.9949,
+        0.0,
+        0.0051
+      ],
+      "oneStepProbabilities": [
+        0.9224,
+        0.0489,
+        0.0287
+      ]
+    }
+  }
+}

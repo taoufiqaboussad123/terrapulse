@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-08",
+  "status": "small_sample_expanding_one_step_density_backtest",
+  "features": [
+    "portwatch_calls_yoy_log_pct",
+    "portwatch_tonnes_yoy_log_pct",
+    "blackmarble_radiance_yoy_log_pct",
+    "hcp_fuel_cpi_three_city_mean_yoy_pct"
+  ],
+  "sample": {
+    "first": "2020-01",
+    "last": "2025-12",
+    "usableMonths": 70
+  },
+  "method": "Expanding-window one-month-ahead predictive log density; each fit uses only prior observations; HMM training is split at calendar gaps and forecasts are scored only for consecutive months; K=2 and K=3 compared by training BIC; diagonal Gaussian baseline.",
+  "initialTrainingMonths": 30,
+  "forecastMonths": 40,
+  "forecastPeriod": {
+    "first": "2022-09",
+    "last": "2025-12"
+  },
+  "trainingSequenceCountRange": [
+    3,
+    3
+  ],
+  "meanPredictiveLogDensity": {
+    "diagonalGaussianBaseline": -6.703,
+    "HMM_K2": -6.497,
+    "HMM_K3": -5.885
+  },
+  "winsAgainstBaseline": {
+    "HMM_K2": 27,
+    "HMM_K3": 33
+  },
+  "BICSelectedStateCountByOrigin": {
+    "2": 22,
+    "3": 18
+  },
+  "warning": "The test window is still short. Log density evaluates forecasts of emissions, not accuracy of hidden economic states or GDP; scores are not evidence of crisis forecasting skill."
+}

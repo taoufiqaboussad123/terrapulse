@@ -1,0 +1,3703 @@
+{
+  "generatedAt": "2026-12-08",
+  "methodNote": "Acquisition officielle compilée; géographie nationale sauf indicateur explicitement TTA/Tanger Med.",
+  "ippiOctober": [
+    {
+      "period": "2026-10",
+      "branch": "Autres industries extractives",
+      "value": 100.5,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official_provisional",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Autres industries manufacturieres",
+      "value": 217.1,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Autres materiels de transport",
+      "value": 100.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Autres produits mineraux non metalliques",
+      "value": 112.6,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.4,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Bois et articles en bois",
+      "value": 117.8,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Caoutchouc et plastique",
+      "value": 93.5,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Cuir et chaussure",
+      "value": 106.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Eau",
+      "value": 100.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Electricite",
+      "value": 100.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Equipements electriques",
+      "value": 118.9,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.1,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Extraction hydrocarbures",
+      "value": 100.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official_provisional",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Extraction minerais metalliques",
+      "value": 100.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official_provisional",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Fabrication boissons",
+      "value": 114.6,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Fabrication meubles",
+      "value": 107.2,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Fabrication textiles",
+      "value": 115.1,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Imprimerie et enregistrements",
+      "value": 100.4,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Industrie automobile",
+      "value": 107.1,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Industrie chimique",
+      "value": 141.3,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Industrie habillement",
+      "value": 125.5,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 1.5,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Industrie pharmaceutique",
+      "value": 99.1,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Industries alimentaires",
+      "value": 120.9,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.3,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Industries extractives",
+      "value": 100.5,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official_provisional",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Industries manufacturieres hors raffinage",
+      "value": 119.1,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.1,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Machines et equipements n.c.a.",
+      "value": 107.1,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 2.1,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Metallurgie",
+      "value": 119.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": -1.6,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Papier et carton",
+      "value": 111.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Production distribution eau",
+      "value": 100.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Production distribution electricite",
+      "value": 100.0,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Produits a base de tabac",
+      "value": 118.2,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Produits informatiques electroniques optiques",
+      "value": 102.9,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    },
+    {
+      "period": "2026-10",
+      "branch": "Produits metalliques hors machines",
+      "value": 104.9,
+      "unit": "index_2018_100",
+      "monthlyChangePct": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_official",
+      "source": "hcp_ippi_octobre_2026.pdf",
+      "page": "3"
+    }
+  ],
+  "businessSurvey": [
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "hausse",
+      "value_percent": 34.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "stabilite",
+      "value_percent": 43.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "baisse",
+      "value_percent": 23.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "solde",
+      "value_percent": 12.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "demande_globale",
+      "response_category": "hausse",
+      "value_percent": 7.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "demande_globale",
+      "response_category": "stabilite",
+      "value_percent": 73.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "demande_globale",
+      "response_category": "baisse",
+      "value_percent": 20.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "demande_globale",
+      "response_category": "solde",
+      "value_percent": -13.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "prix_vente",
+      "response_category": "hausse",
+      "value_percent": 15.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "prix_vente",
+      "response_category": "stabilite",
+      "value_percent": 78.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "prix_vente",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "prix_vente",
+      "response_category": "solde",
+      "value_percent": 8.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "effectifs_employes",
+      "response_category": "hausse",
+      "value_percent": 9.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "effectifs_employes",
+      "response_category": "stabilite",
+      "value_percent": 80.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "effectifs_employes",
+      "response_category": "baisse",
+      "value_percent": 10.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "effectifs_employes",
+      "response_category": "solde",
+      "value_percent": -1.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "production",
+      "response_category": "hausse",
+      "value_percent": 83.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "production",
+      "response_category": "stabilite",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "production",
+      "response_category": "baisse",
+      "value_percent": 3.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "production",
+      "response_category": "solde",
+      "value_percent": 80.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "prix_vente",
+      "response_category": "hausse",
+      "value_percent": 83.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "prix_vente",
+      "response_category": "stabilite",
+      "value_percent": 16.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "prix_vente",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "prix_vente",
+      "response_category": "solde",
+      "value_percent": 84.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "effectifs_employes",
+      "response_category": "hausse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "effectifs_employes",
+      "response_category": "stabilite",
+      "value_percent": 22.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "effectifs_employes",
+      "response_category": "baisse",
+      "value_percent": 78.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_extractives",
+      "indicator": "effectifs_employes",
+      "response_category": "solde",
+      "value_percent": -78.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "production",
+      "response_category": "hausse",
+      "value_percent": 95.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "production",
+      "response_category": "stabilite",
+      "value_percent": 4.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "production",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "production",
+      "response_category": "solde",
+      "value_percent": 95.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "prix_vente",
+      "response_category": "hausse",
+      "value_percent": 54.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "prix_vente",
+      "response_category": "stabilite",
+      "value_percent": 47.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "prix_vente",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "prix_vente",
+      "response_category": "solde",
+      "value_percent": 54.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "effectifs_employes",
+      "response_category": "hausse",
+      "value_percent": 29.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "effectifs_employes",
+      "response_category": "stabilite",
+      "value_percent": 17.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "effectifs_employes",
+      "response_category": "baisse",
+      "value_percent": 54.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_energetique",
+      "indicator": "effectifs_employes",
+      "response_category": "solde",
+      "value_percent": -25.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "activite_globale",
+      "response_category": "hausse",
+      "value_percent": 37.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "activite_globale",
+      "response_category": "stabilite",
+      "value_percent": 54.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "activite_globale",
+      "response_category": "baisse",
+      "value_percent": 8.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "activite_globale",
+      "response_category": "solde",
+      "value_percent": 29.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "batiment",
+      "response_category": "hausse",
+      "value_percent": 85.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "batiment",
+      "response_category": "stabilite",
+      "value_percent": 13.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "batiment",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "batiment",
+      "response_category": "solde",
+      "value_percent": 82.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "genie_civil",
+      "response_category": "hausse",
+      "value_percent": 12.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "genie_civil",
+      "response_category": "stabilite",
+      "value_percent": 87.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "genie_civil",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "genie_civil",
+      "response_category": "solde",
+      "value_percent": 11.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "travaux_specialises",
+      "response_category": "hausse",
+      "value_percent": 23.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "travaux_specialises",
+      "response_category": "stabilite",
+      "value_percent": 55.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "travaux_specialises",
+      "response_category": "baisse",
+      "value_percent": 21.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "travaux_specialises",
+      "response_category": "solde",
+      "value_percent": 2.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_observed_assessment",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "hausse",
+      "value_percent": 35.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "stabilite",
+      "value_percent": 50.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "baisse",
+      "value_percent": 14.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_manufacturiere",
+      "indicator": "production",
+      "response_category": "solde",
+      "value_percent": 21.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_extractives",
+      "indicator": "production",
+      "response_category": "hausse",
+      "value_percent": 89.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_extractives",
+      "indicator": "production",
+      "response_category": "stabilite",
+      "value_percent": 8.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_extractives",
+      "indicator": "production",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_extractives",
+      "indicator": "production",
+      "response_category": "solde",
+      "value_percent": 86.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_energetique",
+      "indicator": "production",
+      "response_category": "hausse",
+      "value_percent": 30.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_energetique",
+      "indicator": "production",
+      "response_category": "stabilite",
+      "value_percent": 69.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_energetique",
+      "indicator": "production",
+      "response_category": "baisse",
+      "value_percent": 0.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q4",
+      "sector": "production_anticipation_industrie_energetique",
+      "indicator": "production",
+      "response_category": "solde",
+      "value_percent": 30.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_expectation",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-5",
+      "method_note": "HCP enterprise business survey; percentages read/transcribed from published chart or text. Not production volume."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "taux_utilisation_capacites",
+      "response_category": "value",
+      "value_percent": 77.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_estimate",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-4",
+      "method_note": "HCP enterprise business survey; unit=percent. National survey result."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "difficultes_approvisionnement",
+      "response_category": "value",
+      "value_percent": 46.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_estimate",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-4",
+      "method_note": "HCP enterprise business survey; unit=percent_firms. National survey result."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_manufacturiere",
+      "indicator": "tresorerie_difficile",
+      "response_category": "value",
+      "value_percent": 27.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_estimate",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-4",
+      "method_note": "HCP enterprise business survey; unit=percent_firms. National survey result."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "industrie_pharmaceutique",
+      "indicator": "tresorerie_difficile",
+      "response_category": "value",
+      "value_percent": 37.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_estimate",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-4",
+      "method_note": "HCP enterprise business survey; unit=percent_firms_approximately. National survey result."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "taux_utilisation_capacites",
+      "response_category": "value",
+      "value_percent": 75.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_estimate",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-4",
+      "method_note": "HCP enterprise business survey; unit=percent. National survey result."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "difficultes_approvisionnement",
+      "response_category": "value",
+      "value_percent": 20.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_estimate",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-4",
+      "method_note": "HCP enterprise business survey; unit=percent_firms. National survey result."
+    },
+    {
+      "reference_period": "2026-Q3",
+      "sector": "construction",
+      "indicator": "tresorerie_difficile",
+      "response_category": "value",
+      "value_percent": 23.0,
+      "geography": "Maroc",
+      "status": "HCP_enterprise_survey_estimate",
+      "source_file": "hcp_conjoncture_industrie_construction_t4_2026.pdf",
+      "source_page": "3-4",
+      "method_note": "HCP enterprise business survey; unit=percent_firms. National survey result."
+    }
+  ],
+  "nationalMacro": [
+    {
+      "period": "2025-Q3",
+      "indicator": "gdp_yoy_pct",
+      "value": 4.9,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2025-Q4",
+      "indicator": "gdp_yoy_pct",
+      "value": 5.1,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2026-Q1",
+      "indicator": "gdp_yoy_pct",
+      "value": 4.6,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2026-Q2",
+      "indicator": "gdp_yoy_pct",
+      "value": 4.0,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2025-Q3",
+      "indicator": "industrial_production_yoy_pct",
+      "value": 2.2,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2025-Q4",
+      "indicator": "industrial_production_yoy_pct",
+      "value": 4.0,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2026-Q1",
+      "indicator": "industrial_production_yoy_pct",
+      "value": -1.4,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2026-Q2",
+      "indicator": "industrial_production_yoy_pct",
+      "value": -4.5,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2025-Q3",
+      "indicator": "cpi_general_yoy_pct",
+      "value": 0.4,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2025-Q4",
+      "indicator": "cpi_general_yoy_pct",
+      "value": -0.2,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2026-Q1",
+      "indicator": "cpi_general_yoy_pct",
+      "value": -0.1,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2026-Q2",
+      "indicator": "cpi_general_yoy_pct",
+      "value": 1.1,
+      "unit": "percent_yoy",
+      "status": "HCP_reported_national_estimate"
+    },
+    {
+      "period": "2025-Q1",
+      "indicator": "automotive_industry",
+      "value": 158.5,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q2",
+      "indicator": "automotive_industry",
+      "value": 167.0,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q3",
+      "indicator": "automotive_industry",
+      "value": 138.5,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q4",
+      "indicator": "automotive_industry",
+      "value": 190.2,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2026-Q1",
+      "indicator": "automotive_industry",
+      "value": 165.7,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2026-Q2",
+      "indicator": "automotive_industry",
+      "value": 177.0,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q1",
+      "indicator": "textile_manufacturing",
+      "value": 91.0,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q2",
+      "indicator": "textile_manufacturing",
+      "value": 76.3,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q3",
+      "indicator": "textile_manufacturing",
+      "value": 78.4,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q4",
+      "indicator": "textile_manufacturing",
+      "value": 89.2,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2026-Q1",
+      "indicator": "textile_manufacturing",
+      "value": 93.9,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2026-Q2",
+      "indicator": "textile_manufacturing",
+      "value": 83.1,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q1",
+      "indicator": "clothing_industry",
+      "value": 99.2,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q2",
+      "indicator": "clothing_industry",
+      "value": 85.7,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q3",
+      "indicator": "clothing_industry",
+      "value": 89.5,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2025-Q4",
+      "indicator": "clothing_industry",
+      "value": 85.9,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2026-Q1",
+      "indicator": "clothing_industry",
+      "value": 91.2,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    },
+    {
+      "period": "2026-Q2",
+      "indicator": "clothing_industry",
+      "value": 77.1,
+      "unit": "index_2017_100",
+      "status": "HCP_reported_index"
+    }
+  ],
+  "nationalUnemployment": [
+    {
+      "period": "2017-T1",
+      "value": 10.0,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2017-T2",
+      "value": 8.4,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2017-T3",
+      "value": 9.3,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2017-T4",
+      "value": 9.6,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2018-T1",
+      "value": 10.1,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2018-T2",
+      "value": 8.4,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2018-T3",
+      "value": 8.2,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2018-T4",
+      "value": 8.2,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2019-T1",
+      "value": 9.0,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2019-T2",
+      "value": 7.7,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2019-T3",
+      "value": 8.3,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2019-T4",
+      "value": 9.1,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2020-T1",
+      "value": 9.9,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2020-T2",
+      "value": 10.9,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2020-T3",
+      "value": 11.0,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2020-T4",
+      "value": 11.1,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2021-T1",
+      "value": 11.9,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2021-T2",
+      "value": 11.3,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2021-T3",
+      "value": 10.7,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2021-T4",
+      "value": 10.9,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2022-T1",
+      "value": 11.5,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2022-T2",
+      "value": 10.2,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2022-T3",
+      "value": 10.1,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2022-T4",
+      "value": 11.8,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2023-T1",
+      "value": 12.2,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2023-T2",
+      "value": 10.8,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2023-T3",
+      "value": 11.6,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2023-T4",
+      "value": 12.0,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2024-T1",
+      "value": 12.5,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2024-T2",
+      "value": 11.2,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2024-T3",
+      "value": 11.5,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2024-T4",
+      "value": 11.0,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2025-T1",
+      "value": 11.8,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2025-T2",
+      "value": 11.1,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2025-T3",
+      "value": 10.3,
+      "status": "official_hcp_provisional_retro_estimate"
+    },
+    {
+      "period": "2025-T4",
+      "value": 11.5,
+      "status": "official_hcp_provisional_retro_estimate"
+    }
+  ],
+  "cnssTta": [
+    {
+      "employees2021": 408625.0,
+      "employees2022": 439007.0,
+      "employers2021": 28458.0,
+      "employers2022": 30972.0,
+      "payrollPerWorker2021": 39483.63,
+      "payrollPerWorker2022": 40394.03
+    }
+  ],
+  "eurostatRegionalGdpPps": [
+    {
+      "region": "Adriatic Croatia",
+      "year": 2024,
+      "value": 73.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "Algarve, Portugal",
+      "year": 2024,
+      "value": 89.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "Andalusia, Spain",
+      "year": 2024,
+      "value": 69.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "Campania, Italy",
+      "year": 2024,
+      "value": 64.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "Capital Region, Denmark",
+      "year": 2024,
+      "value": 175.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "North, Portugal",
+      "year": 2024,
+      "value": 71.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "South-East, Romania",
+      "year": 2024,
+      "value": 59.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "Valencian Community, Spain",
+      "year": 2024,
+      "value": 77.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    },
+    {
+      "region": "West, Romania",
+      "year": 2024,
+      "value": 78.0,
+      "unit": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10r_2gdp?geo=ES61&geo=ES52&geo=PT11&geo=PT15&geo=PT18&geo=RO22&geo=RO42&geo=DK01&geo=ITF3&geo=HR03&unit=PPS_HAB_EU27_2020&sinceTimePeriod=2008&lang=en"
+    }
+  ],
+  "worldBankLatest": [
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 6373.09418323898
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 1.8900606245861
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 935848.0
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 70.117072547021
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 59.1052317850969
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 1.16938005441414
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 18.7369141237837
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 24.8409035781792
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 62.6610171745273
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 2.92843280014236
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 2.3772870123953
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 6.62182508333333
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 61.345
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 3294817.0
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 11.737
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 5.529
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 15595000.0
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2024,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 1034.94711152936
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 0.701902154839544
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 11789130.0
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 41.9692139163022
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 51.1324428826402
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 10.5468998514808
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 14.931928471929
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 25.245138579595
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 52.3067602231989
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 4.59524349182247
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 3.63054771517801
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 9.35027697089946
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 39.987
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 12631464.0
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 21.882
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 9.0
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 2802000.0
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 5460.03742201087
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 2.33601620316701
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 3541777.0
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 43.6580888492067
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 42.7407881300597
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 1.96014913476984
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 11.2962740902876
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 18.2547743270401
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 66.5504575914073
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 1.86448007464475
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 0.825647953518541
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 0.88496895841236
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 54.576
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 5485246.0
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 20.221
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 6.164
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 4208000.0
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2024,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 2682.05572553654
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 7.18903362292063
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 989795.0
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 35.4843123183415
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 40.7304740245655
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 3.00114031225865
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 11.8243279382139
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 25.3444039931228
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 61.7445457376988
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 0.677829835052762
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 0.844739865314082
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 4.47053333333333
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 48.255
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 8244587.0
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 24.544
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 5.992
+    },
+    {
+      "country": "Romania",
+      "countryCode": "RO",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 5023000.0
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 5336.60696718071
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 2.67326741144651
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 18114517.0
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 36.6374813887545
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 32.8133446186236
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 2.68233093402373
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 10.5965556156173
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 19.5755332062553
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 68.3569115290146
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 2.82495400578509
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 1.77013824549053
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 0.88496895841236
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 51.453
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 24759183.0
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 24.745
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 10.376
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 36410000.0
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2024,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 1570.15792561588
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 5.15100197572676
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 491955.0
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 46.6517326028796
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 54.7944728488274
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 10.2934775669857
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2024,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 14.7948868494485
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 21.9594574988538
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 62.6905689065828
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 2.49311010666248
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 1.89995917167896
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 2.99736666666666
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 38.388
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 4268286.0
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 38.075
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 15.108
+    },
+    {
+      "country": "Tunisia",
+      "countryCode": "TN",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 2012000.0
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 3872.92259548472
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 34.8811700293777
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 13507070.0
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 24.8497719904256
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 25.0849063722672
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 5.20951196750004
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2024,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 16.8424801408013
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 24.0232052689053
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 59.4243639680082
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 3.60462514082589
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 3.17044473186495
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 39.4548130977982
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 49.746
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 36882225.0
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 16.042
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 8.52
+    },
+    {
+      "country": "Turkiye",
+      "countryCode": "TR",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 15971000.0
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2024,
+      "indicatorCode": "EG.USE.ELEC.KH.PC",
+      "indicator": "Electric power consumption (kWh per capita)",
+      "value": 2755.87065139803
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "FP.CPI.TOTL.ZG",
+      "indicator": "Consumer price inflation (%)",
+      "value": 3.30999314219739
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2024,
+      "indicatorCode": "IS.SHP.GOOD.TU",
+      "indicator": "Container port traffic (TEU)",
+      "value": 24423183.0
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NE.EXP.GNFS.ZS",
+      "indicator": "Exports of goods and services (% GDP)",
+      "value": 98.2444078637672
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NE.IMP.GNFS.ZS",
+      "indicator": "Imports of goods and services (% GDP)",
+      "value": 92.0924009535244
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NV.AGR.TOTL.ZS",
+      "indicator": "Agriculture value added (% GDP)",
+      "value": 11.6440301326976
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NV.IND.MANF.ZS",
+      "indicator": "Manufacturing value added (% GDP)",
+      "value": 24.5280159649268
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NV.IND.TOTL.ZS",
+      "indicator": "Industry value added (% GDP)",
+      "value": 37.6491235864782
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NV.SRV.TOTL.ZS",
+      "indicator": "Services value added (% GDP)",
+      "value": 42.7438415027506
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "indicator": "GDP annual growth, constant prices (%)",
+      "value": 8.01882998978245
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "NY.GDP.PCAP.KD.ZG",
+      "indicator": "GDP per capita growth, constant prices (%)",
+      "value": 7.36938819098758
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2024,
+      "indicatorCode": "PA.NUS.FCRF",
+      "indicator": "Official exchange rate (LCU per USD, period average)",
+      "value": 24164.8858333333
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "SL.EMP.TOTL.SP.ZS",
+      "indicator": "Employment to population ratio, total (%)",
+      "value": 71.67
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "SL.TLF.TOTL.IN",
+      "indicator": "Labor force, total",
+      "value": 57041323.0
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.1524.ZS",
+      "indicator": "Youth unemployment, modeled ILO estimate (%)",
+      "value": 6.165
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2025,
+      "indicatorCode": "SL.UEM.TOTL.ZS",
+      "indicator": "Unemployment, modeled ILO estimate (%)",
+      "value": 1.523
+    },
+    {
+      "country": "Viet Nam",
+      "countryCode": "VN",
+      "year": 2020,
+      "indicatorCode": "ST.INT.ARVL",
+      "indicator": "International tourism arrivals",
+      "value": 3837000.0
+    }
+  ],
+  "tangerMedQ3": [
+    {
+      "indicator": "cargo_throughput",
+      "period": "2026-01/09",
+      "value": 127.0,
+      "unit": "million_tonnes",
+      "reportedChangePct": 7.0,
+      "status": "operator_official_report",
+      "notes": "Operator reports 127 Mt handled through end-September; reported +7.0% year-on-year."
+    },
+    {
+      "indicator": "cargo_throughput",
+      "period": "2026-Q3",
+      "value": 43.0,
+      "unit": "million_tonnes",
+      "reportedChangePct": null,
+      "status": "operator_official_report",
+      "notes": "Operator reports 43 Mt during Q3; no Q3 year-on-year rate stated in this table."
+    },
+    {
+      "indicator": "revenue",
+      "period": "2026-Q3",
+      "value": 1193.0,
+      "unit": "million_MAD",
+      "reportedChangePct": 10.9,
+      "status": "operator_official_report",
+      "notes": "Prior-year Q3 revenue 1075 million MAD."
+    },
+    {
+      "indicator": "revenue",
+      "period": "2025-Q3",
+      "value": 1075.0,
+      "unit": "million_MAD",
+      "reportedChangePct": null,
+      "status": "operator_official_report",
+      "notes": "Comparator reported in Q3 2026 statement."
+    },
+    {
+      "indicator": "revenue",
+      "period": "2026-01/09",
+      "value": 3673.0,
+      "unit": "million_MAD",
+      "reportedChangePct": 9.3,
+      "status": "operator_official_report",
+      "notes": "Prior-year cumulative revenue 3359 million MAD."
+    },
+    {
+      "indicator": "revenue",
+      "period": "2025-01/09",
+      "value": 3359.0,
+      "unit": "million_MAD",
+      "reportedChangePct": null,
+      "status": "operator_official_report",
+      "notes": "Comparator reported in Q3 2026 statement."
+    },
+    {
+      "indicator": "financing_debt",
+      "period": "2026-09-30",
+      "value": 9400.0,
+      "unit": "million_MAD",
+      "reportedChangePct": 0.6,
+      "status": "operator_official_report",
+      "notes": "Reported +0.6% vs end-2025; approximate as stated 9.4 billion MAD."
+    },
+    {
+      "indicator": "marhaba_passengers",
+      "period": "marhaba_2026",
+      "value": 1699376.0,
+      "unit": "passengers",
+      "reportedChangePct": null,
+      "status": "operator_official_report",
+      "notes": "Passagers through passenger/ro-ro port during Marhaba 2026; campaign window is not specified in this summary."
+    },
+    {
+      "indicator": "marhaba_vehicles",
+      "period": "marhaba_2026",
+      "value": 451302.0,
+      "unit": "vehicles",
+      "reportedChangePct": null,
+      "status": "operator_official_report",
+      "notes": "Vehicles through passenger/ro-ro port during Marhaba 2026; campaign window is not specified in this summary."
+    },
+    {
+      "indicator": "investment",
+      "period": "2026-01/09",
+      "value": 7100.0,
+      "unit": "million_MAD",
+      "reportedChangePct": null,
+      "status": "operator_official_report",
+      "notes": "Investments at end September 2026; approximate as 7.1 billion MAD, not a quarterly flow."
+    }
+  ],
+  "anpQ3": [
+    {
+      "indicator": "anp_port_traffic",
+      "period": "2025-Q3",
+      "value": 26981449.0,
+      "unit": "tonnes",
+      "reportedChangePct": null,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    },
+    {
+      "indicator": "anp_port_traffic",
+      "period": "2026-Q3",
+      "value": 24960928.0,
+      "unit": "tonnes",
+      "reportedChangePct": -7.5,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    },
+    {
+      "indicator": "anp_port_traffic",
+      "period": "2025-01/09",
+      "value": 78288683.0,
+      "unit": "tonnes",
+      "reportedChangePct": null,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    },
+    {
+      "indicator": "anp_port_traffic",
+      "period": "2026-01/09",
+      "value": 76000875.0,
+      "unit": "tonnes",
+      "reportedChangePct": -2.9,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    },
+    {
+      "indicator": "portnet_new_subscribers",
+      "period": "2025-Q3",
+      "value": 1712.0,
+      "unit": "subscribers",
+      "reportedChangePct": null,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    },
+    {
+      "indicator": "portnet_new_subscribers",
+      "period": "2026-Q3",
+      "value": 1590.0,
+      "unit": "subscribers",
+      "reportedChangePct": -7.1,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    },
+    {
+      "indicator": "portnet_new_subscribers",
+      "period": "2025-01/09",
+      "value": 5786.0,
+      "unit": "subscribers",
+      "reportedChangePct": null,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    },
+    {
+      "indicator": "portnet_new_subscribers",
+      "period": "2026-01/09",
+      "value": 5203.0,
+      "unit": "subscribers",
+      "reportedChangePct": -10.1,
+      "geography": "ANP ports / Groupe ANP, national",
+      "status": "official_ANP_report"
+    }
+  ],
+  "faoFoodPriceMonthly": [
+    {
+      "period": "2025-12",
+      "indicator": "Cereals",
+      "value": 107.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-01",
+      "indicator": "Cereals",
+      "value": 107.5,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-02",
+      "indicator": "Cereals",
+      "value": 108.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-03",
+      "indicator": "Cereals",
+      "value": 110.4,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-04",
+      "indicator": "Cereals",
+      "value": 111.3,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-05",
+      "indicator": "Cereals",
+      "value": 114.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-06",
+      "indicator": "Cereals",
+      "value": 110.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-07",
+      "indicator": "Cereals",
+      "value": 113.8,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-08",
+      "indicator": "Cereals",
+      "value": 116.8,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-09",
+      "indicator": "Cereals",
+      "value": 122.3,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-10",
+      "indicator": "Cereals",
+      "value": 116.8,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-11",
+      "indicator": "Cereals",
+      "value": 113.6,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2025-12",
+      "indicator": "Dairy",
+      "value": 128.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-01",
+      "indicator": "Dairy",
+      "value": 120.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-02",
+      "indicator": "Dairy",
+      "value": 119.4,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-03",
+      "indicator": "Dairy",
+      "value": 121.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-04",
+      "indicator": "Dairy",
+      "value": 119.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-05",
+      "indicator": "Dairy",
+      "value": 119.1,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-06",
+      "indicator": "Dairy",
+      "value": 116.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-07",
+      "indicator": "Dairy",
+      "value": 117.6,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-08",
+      "indicator": "Dairy",
+      "value": 119.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-09",
+      "indicator": "Dairy",
+      "value": 119.4,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-10",
+      "indicator": "Dairy",
+      "value": 118.1,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-11",
+      "indicator": "Dairy",
+      "value": 119.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2025-12",
+      "indicator": "FAO Food Price Index",
+      "value": 124.5,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-01",
+      "indicator": "FAO Food Price Index",
+      "value": 124.1,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-02",
+      "indicator": "FAO Food Price Index",
+      "value": 125.5,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-03",
+      "indicator": "FAO Food Price Index",
+      "value": 128.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-04",
+      "indicator": "FAO Food Price Index",
+      "value": 131.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-05",
+      "indicator": "FAO Food Price Index",
+      "value": 131.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-06",
+      "indicator": "FAO Food Price Index",
+      "value": 130.1,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-07",
+      "indicator": "FAO Food Price Index",
+      "value": 131.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-08",
+      "indicator": "FAO Food Price Index",
+      "value": 133.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-09",
+      "indicator": "FAO Food Price Index",
+      "value": 135.3,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-10",
+      "indicator": "FAO Food Price Index",
+      "value": 133.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-11",
+      "indicator": "FAO Food Price Index",
+      "value": 132.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2025-12",
+      "indicator": "Meat",
+      "value": 124.8,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-01",
+      "indicator": "Meat",
+      "value": 124.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-02",
+      "indicator": "Meat",
+      "value": 126.5,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-03",
+      "indicator": "Meat",
+      "value": 128.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-04",
+      "indicator": "Meat",
+      "value": 130.4,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-05",
+      "indicator": "Meat",
+      "value": 131.3,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-06",
+      "indicator": "Meat",
+      "value": 130.5,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-07",
+      "indicator": "Meat",
+      "value": 129.4,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-08",
+      "indicator": "Meat",
+      "value": 129.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-09",
+      "indicator": "Meat",
+      "value": 126.3,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-10",
+      "indicator": "Meat",
+      "value": 124.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-11",
+      "indicator": "Meat",
+      "value": 124.8,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2025-12",
+      "indicator": "Oils",
+      "value": 165.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-01",
+      "indicator": "Oils",
+      "value": 168.6,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-02",
+      "indicator": "Oils",
+      "value": 174.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-03",
+      "indicator": "Oils",
+      "value": 183.1,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-04",
+      "indicator": "Oils",
+      "value": 193.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-05",
+      "indicator": "Oils",
+      "value": 185.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-06",
+      "indicator": "Oils",
+      "value": 192.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-07",
+      "indicator": "Oils",
+      "value": 195.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-08",
+      "indicator": "Oils",
+      "value": 196.9,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-09",
+      "indicator": "Oils",
+      "value": 198.6,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-10",
+      "indicator": "Oils",
+      "value": 199.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-11",
+      "indicator": "Oils",
+      "value": 198.3,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2025-12",
+      "indicator": "Sugar",
+      "value": 90.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-01",
+      "indicator": "Sugar",
+      "value": 89.8,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-02",
+      "indicator": "Sugar",
+      "value": 86.2,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-03",
+      "indicator": "Sugar",
+      "value": 92.8,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-04",
+      "indicator": "Sugar",
+      "value": 88.5,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-05",
+      "indicator": "Sugar",
+      "value": 95.1,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-06",
+      "indicator": "Sugar",
+      "value": 90.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-07",
+      "indicator": "Sugar",
+      "value": 95.0,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-08",
+      "indicator": "Sugar",
+      "value": 107.4,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-09",
+      "indicator": "Sugar",
+      "value": 113.7,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-10",
+      "indicator": "Sugar",
+      "value": 121.3,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    },
+    {
+      "period": "2026-11",
+      "indicator": "Sugar",
+      "value": 109.5,
+      "unit": "index_2014_2016_100",
+      "geography": "World",
+      "status": "FAO_official_monthly_index",
+      "source_file": "fao_food_price_indices_monthly.csv",
+      "notes": "International commodity price shock benchmark; not Morocco retail price or TTA CPI."
+    }
+  ],
+  "provenance": {
+    "ippi": "HCP, indice des prix à la production industrielle, national, sept.–oct. 2026; compilé depuis processed/acquisition_2026-12-08/hcp_ippi_industry_branch_2026_09_10.csv",
+    "businessSurvey": "HCP, enquête de conjoncture des entreprises, bilan T3 et prévisions T4 2026; parts d'opinion, pas indices de production.",
+    "tangerMed": "Tanger Med Port Authority, communiqué financier T3 2026; activité du complexe portuaire, pas valeur ajoutée régionale.",
+    "anp": "Groupe ANP, indicateurs portuaires T3 2026; périmètre national ANP, Tanger Med présenté séparément.",
+    "fao": "FAO Food Price Index, indice mondial; contexte de choc externe, pas prix alimentaires observés en TTA."
+  }
+}

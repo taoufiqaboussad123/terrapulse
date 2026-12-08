@@ -1,0 +1,6 @@
+{
+  "name": "Observatoire TTA",
+  "description": "Observatoire mensuel de l'activité économique réelle de la région Tanger-Tétouan-Al Hoceïma à partir de données satellitaires, climatiques et maritimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

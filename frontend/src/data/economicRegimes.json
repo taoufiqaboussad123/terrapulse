@@ -1,0 +1,1041 @@
+{
+  "generatedAt": "2026-12-08",
+  "status": "prototype_single_signal",
+  "model": "Gaussian HMM à 3 états; estimation Baum–Welch, 12 initialisations déterministes; décodage probabiliste forward–backward.",
+  "signal": {
+    "name": "Croissance annuelle des escales PortWatch",
+    "unit": "% log sur 12 mois",
+    "source": "FMI PortWatch, mouvements de navires estimés à partir de l’AIS, port1265",
+    "firstMonth": "2020-01",
+    "lastMonth": "2026-10",
+    "latestCompleteMonth": "2026-10",
+    "completeMonths": 94,
+    "observationsUsed": 82,
+    "latestDaysObserved": 31,
+    "latestDaysExpected": 31
+  },
+  "states": [
+    {
+      "id": 0,
+      "label": "Signal en baisse",
+      "meanYoYGrowthPct": -7.61,
+      "stdYoYGrowthPct": 10.24
+    },
+    {
+      "id": 1,
+      "label": "Signal en hausse modérée",
+      "meanYoYGrowthPct": 9.17,
+      "stdYoYGrowthPct": 7.88
+    },
+    {
+      "id": 2,
+      "label": "Signal en hausse forte",
+      "meanYoYGrowthPct": 38.11,
+      "stdYoYGrowthPct": 17.15
+    }
+  ],
+  "transitionMatrix": [
+    {
+      "fromState": 0,
+      "transitions": [
+        {
+          "toState": 0,
+          "probability": 0.8559,
+          "ci90Low": 0.7148,
+          "ci90High": 0.9432
+        },
+        {
+          "toState": 1,
+          "probability": 0.1063,
+          "ci90Low": 0.0325,
+          "ci90High": 0.2313
+        },
+        {
+          "toState": 2,
+          "probability": 0.0379,
+          "ci90Low": 0.0024,
+          "ci90High": 0.1182
+        }
+      ]
+    },
+    {
+      "fromState": 1,
+      "transitions": [
+        {
+          "toState": 0,
+          "probability": 0.0717,
+          "ci90Low": 0.0256,
+          "ci90High": 0.142
+        },
+        {
+          "toState": 1,
+          "probability": 0.8973,
+          "ci90Low": 0.8156,
+          "ci90High": 0.9537
+        },
+        {
+          "toState": 2,
+          "probability": 0.031,
+          "ci90Low": 0.0045,
+          "ci90High": 0.0799
+        }
+      ]
+    },
+    {
+      "fromState": 2,
+      "transitions": [
+        {
+          "toState": 0,
+          "probability": 0.07,
+          "ci90Low": 0.005,
+          "ci90High": 0.2279
+        },
+        {
+          "toState": 1,
+          "probability": 0.1775,
+          "ci90Low": 0.0565,
+          "ci90High": 0.4065
+        },
+        {
+          "toState": 2,
+          "probability": 0.7525,
+          "ci90Low": 0.4969,
+          "ci90High": 0.8928
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "month": "2020-01",
+      "portCalls": 322,
+      "yoyLogGrowthPct": 58.16,
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "month": "2020-02",
+      "portCalls": 304,
+      "yoyLogGrowthPct": 60.5,
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "month": "2020-03",
+      "portCalls": 324,
+      "yoyLogGrowthPct": 63.32,
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "month": "2020-04",
+      "portCalls": 287,
+      "yoyLogGrowthPct": 43.91,
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "month": "2020-05",
+      "portCalls": 255,
+      "yoyLogGrowthPct": 18.0,
+      "state": 2,
+      "probabilities": [
+        0.001,
+        0.0966,
+        0.9025
+      ]
+    },
+    {
+      "month": "2020-06",
+      "portCalls": 279,
+      "yoyLogGrowthPct": 16.32,
+      "state": 2,
+      "probabilities": [
+        0.0017,
+        0.1043,
+        0.894
+      ]
+    },
+    {
+      "month": "2020-07",
+      "portCalls": 303,
+      "yoyLogGrowthPct": 36.19,
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.001,
+        0.999
+      ]
+    },
+    {
+      "month": "2020-08",
+      "portCalls": 317,
+      "yoyLogGrowthPct": 36.07,
+      "state": 2,
+      "probabilities": [
+        0.0,
+        0.0022,
+        0.9978
+      ]
+    },
+    {
+      "month": "2020-09",
+      "portCalls": 310,
+      "yoyLogGrowthPct": 23.94,
+      "state": 2,
+      "probabilities": [
+        0.0005,
+        0.2544,
+        0.745
+      ]
+    },
+    {
+      "month": "2020-10",
+      "portCalls": 327,
+      "yoyLogGrowthPct": 20.65,
+      "state": 1,
+      "probabilities": [
+        0.0013,
+        0.6503,
+        0.3485
+      ]
+    },
+    {
+      "month": "2020-11",
+      "portCalls": 353,
+      "yoyLogGrowthPct": 16.6,
+      "state": 1,
+      "probabilities": [
+        0.0038,
+        0.912,
+        0.0842
+      ]
+    },
+    {
+      "month": "2020-12",
+      "portCalls": 317,
+      "yoyLogGrowthPct": 4.52,
+      "state": 1,
+      "probabilities": [
+        0.0234,
+        0.9702,
+        0.0064
+      ]
+    },
+    {
+      "month": "2021-01",
+      "portCalls": 318,
+      "yoyLogGrowthPct": -1.25,
+      "state": 1,
+      "probabilities": [
+        0.0464,
+        0.9525,
+        0.0011
+      ]
+    },
+    {
+      "month": "2021-02",
+      "portCalls": 313,
+      "yoyLogGrowthPct": 2.92,
+      "state": 1,
+      "probabilities": [
+        0.0343,
+        0.9642,
+        0.0015
+      ]
+    },
+    {
+      "month": "2021-03",
+      "portCalls": 345,
+      "yoyLogGrowthPct": 6.28,
+      "state": 1,
+      "probabilities": [
+        0.0212,
+        0.9663,
+        0.0126
+      ]
+    },
+    {
+      "month": "2021-04",
+      "portCalls": 347,
+      "yoyLogGrowthPct": 18.98,
+      "state": 1,
+      "probabilities": [
+        0.0036,
+        0.844,
+        0.1524
+      ]
+    },
+    {
+      "month": "2021-05",
+      "portCalls": 355,
+      "yoyLogGrowthPct": 33.09,
+      "state": 1,
+      "probabilities": [
+        0.0002,
+        0.5625,
+        0.4373
+      ]
+    },
+    {
+      "month": "2021-06",
+      "portCalls": 342,
+      "yoyLogGrowthPct": 20.36,
+      "state": 1,
+      "probabilities": [
+        0.0015,
+        0.8161,
+        0.1824
+      ]
+    },
+    {
+      "month": "2021-07",
+      "portCalls": 330,
+      "yoyLogGrowthPct": 8.54,
+      "state": 1,
+      "probabilities": [
+        0.0113,
+        0.9714,
+        0.0172
+      ]
+    },
+    {
+      "month": "2021-08",
+      "portCalls": 337,
+      "yoyLogGrowthPct": 6.12,
+      "state": 1,
+      "probabilities": [
+        0.0304,
+        0.9674,
+        0.0022
+      ]
+    },
+    {
+      "month": "2021-09",
+      "portCalls": 315,
+      "yoyLogGrowthPct": 1.6,
+      "state": 1,
+      "probabilities": [
+        0.0843,
+        0.9148,
+        0.0009
+      ]
+    },
+    {
+      "month": "2021-10",
+      "portCalls": 360,
+      "yoyLogGrowthPct": 9.61,
+      "state": 1,
+      "probabilities": [
+        0.1407,
+        0.857,
+        0.0023
+      ]
+    },
+    {
+      "month": "2021-11",
+      "portCalls": 306,
+      "yoyLogGrowthPct": -14.29,
+      "state": 0,
+      "probabilities": [
+        0.5086,
+        0.4899,
+        0.0015
+      ]
+    },
+    {
+      "month": "2021-12",
+      "portCalls": 330,
+      "yoyLogGrowthPct": 4.02,
+      "state": 1,
+      "probabilities": [
+        0.1788,
+        0.8184,
+        0.0028
+      ]
+    },
+    {
+      "month": "2022-01",
+      "portCalls": 374,
+      "yoyLogGrowthPct": 16.22,
+      "state": 1,
+      "probabilities": [
+        0.0166,
+        0.9772,
+        0.0062
+      ]
+    },
+    {
+      "month": "2022-02",
+      "portCalls": 334,
+      "yoyLogGrowthPct": 6.49,
+      "state": 1,
+      "probabilities": [
+        0.0078,
+        0.9909,
+        0.0013
+      ]
+    },
+    {
+      "month": "2022-03",
+      "portCalls": 392,
+      "yoyLogGrowthPct": 12.77,
+      "state": 1,
+      "probabilities": [
+        0.0027,
+        0.9958,
+        0.0015
+      ]
+    },
+    {
+      "month": "2022-04",
+      "portCalls": 364,
+      "yoyLogGrowthPct": 4.78,
+      "state": 1,
+      "probabilities": [
+        0.0054,
+        0.9938,
+        0.0008
+      ]
+    },
+    {
+      "month": "2022-05",
+      "portCalls": 410,
+      "yoyLogGrowthPct": 14.4,
+      "state": 1,
+      "probabilities": [
+        0.0015,
+        0.9961,
+        0.0024
+      ]
+    },
+    {
+      "month": "2022-06",
+      "portCalls": 406,
+      "yoyLogGrowthPct": 17.15,
+      "state": 1,
+      "probabilities": [
+        0.0008,
+        0.995,
+        0.0042
+      ]
+    },
+    {
+      "month": "2022-07",
+      "portCalls": 391,
+      "yoyLogGrowthPct": 16.96,
+      "state": 1,
+      "probabilities": [
+        0.0008,
+        0.9949,
+        0.0042
+      ]
+    },
+    {
+      "month": "2022-08",
+      "portCalls": 383,
+      "yoyLogGrowthPct": 12.8,
+      "state": 1,
+      "probabilities": [
+        0.0014,
+        0.9953,
+        0.0033
+      ]
+    },
+    {
+      "month": "2022-09",
+      "portCalls": 387,
+      "yoyLogGrowthPct": 20.59,
+      "state": 1,
+      "probabilities": [
+        0.0006,
+        0.9893,
+        0.0101
+      ]
+    },
+    {
+      "month": "2022-10",
+      "portCalls": 411,
+      "yoyLogGrowthPct": 13.25,
+      "state": 1,
+      "probabilities": [
+        0.0014,
+        0.9902,
+        0.0084
+      ]
+    },
+    {
+      "month": "2022-11",
+      "portCalls": 387,
+      "yoyLogGrowthPct": 23.48,
+      "state": 1,
+      "probabilities": [
+        0.0005,
+        0.9704,
+        0.0292
+      ]
+    },
+    {
+      "month": "2022-12",
+      "portCalls": 412,
+      "yoyLogGrowthPct": 22.19,
+      "state": 1,
+      "probabilities": [
+        0.0006,
+        0.9758,
+        0.0236
+      ]
+    },
+    {
+      "month": "2023-01",
+      "portCalls": 399,
+      "yoyLogGrowthPct": 6.47,
+      "state": 1,
+      "probabilities": [
+        0.0045,
+        0.993,
+        0.0024
+      ]
+    },
+    {
+      "month": "2023-02",
+      "portCalls": 368,
+      "yoyLogGrowthPct": 9.69,
+      "state": 1,
+      "probabilities": [
+        0.0045,
+        0.9943,
+        0.0011
+      ]
+    },
+    {
+      "month": "2023-03",
+      "portCalls": 404,
+      "yoyLogGrowthPct": 3.02,
+      "state": 1,
+      "probabilities": [
+        0.0115,
+        0.9878,
+        0.0007
+      ]
+    },
+    {
+      "month": "2023-04",
+      "portCalls": 392,
+      "yoyLogGrowthPct": 7.41,
+      "state": 1,
+      "probabilities": [
+        0.0107,
+        0.9884,
+        0.0008
+      ]
+    },
+    {
+      "month": "2023-05",
+      "portCalls": 412,
+      "yoyLogGrowthPct": 0.49,
+      "state": 1,
+      "probabilities": [
+        0.0213,
+        0.9781,
+        0.0006
+      ]
+    },
+    {
+      "month": "2023-06",
+      "portCalls": 424,
+      "yoyLogGrowthPct": 4.34,
+      "state": 1,
+      "probabilities": [
+        0.0129,
+        0.9864,
+        0.0007
+      ]
+    },
+    {
+      "month": "2023-07",
+      "portCalls": 432,
+      "yoyLogGrowthPct": 9.97,
+      "state": 1,
+      "probabilities": [
+        0.0046,
+        0.9943,
+        0.0011
+      ]
+    },
+    {
+      "month": "2023-08",
+      "portCalls": 426,
+      "yoyLogGrowthPct": 10.64,
+      "state": 1,
+      "probabilities": [
+        0.0045,
+        0.9943,
+        0.0012
+      ]
+    },
+    {
+      "month": "2023-09",
+      "portCalls": 413,
+      "yoyLogGrowthPct": 6.5,
+      "state": 1,
+      "probabilities": [
+        0.0149,
+        0.9842,
+        0.0008
+      ]
+    },
+    {
+      "month": "2023-10",
+      "portCalls": 441,
+      "yoyLogGrowthPct": 7.05,
+      "state": 1,
+      "probabilities": [
+        0.0431,
+        0.9559,
+        0.001
+      ]
+    },
+    {
+      "month": "2023-11",
+      "portCalls": 394,
+      "yoyLogGrowthPct": 1.79,
+      "state": 1,
+      "probabilities": [
+        0.1476,
+        0.8515,
+        0.0009
+      ]
+    },
+    {
+      "month": "2023-12",
+      "portCalls": 411,
+      "yoyLogGrowthPct": -0.24,
+      "state": 1,
+      "probabilities": [
+        0.2779,
+        0.7213,
+        0.0008
+      ]
+    },
+    {
+      "month": "2024-01",
+      "portCalls": 399,
+      "yoyLogGrowthPct": 0.0,
+      "state": 1,
+      "probabilities": [
+        0.3781,
+        0.6211,
+        0.0008
+      ]
+    },
+    {
+      "month": "2024-02",
+      "portCalls": 391,
+      "yoyLogGrowthPct": 6.06,
+      "state": 1,
+      "probabilities": [
+        0.4609,
+        0.5376,
+        0.0015
+      ]
+    },
+    {
+      "month": "2024-03",
+      "portCalls": 380,
+      "yoyLogGrowthPct": -6.12,
+      "state": 0,
+      "probabilities": [
+        0.7787,
+        0.2208,
+        0.0005
+      ]
+    },
+    {
+      "month": "2024-04",
+      "portCalls": 392,
+      "yoyLogGrowthPct": 0.0,
+      "state": 0,
+      "probabilities": [
+        0.8277,
+        0.1718,
+        0.0005
+      ]
+    },
+    {
+      "month": "2024-05",
+      "portCalls": 420,
+      "yoyLogGrowthPct": 1.92,
+      "state": 0,
+      "probabilities": [
+        0.8815,
+        0.1179,
+        0.0006
+      ]
+    },
+    {
+      "month": "2024-06",
+      "portCalls": 393,
+      "yoyLogGrowthPct": -7.59,
+      "state": 0,
+      "probabilities": [
+        0.9834,
+        0.0165,
+        0.0001
+      ]
+    },
+    {
+      "month": "2024-07",
+      "portCalls": 382,
+      "yoyLogGrowthPct": -12.3,
+      "state": 0,
+      "probabilities": [
+        0.9989,
+        0.0011,
+        0.0
+      ]
+    },
+    {
+      "month": "2024-08",
+      "portCalls": 393,
+      "yoyLogGrowthPct": -8.06,
+      "state": 0,
+      "probabilities": [
+        0.9985,
+        0.0014,
+        0.0001
+      ]
+    },
+    {
+      "month": "2024-09",
+      "portCalls": 369,
+      "yoyLogGrowthPct": -11.27,
+      "state": 0,
+      "probabilities": [
+        0.9992,
+        0.0008,
+        0.0
+      ]
+    },
+    {
+      "month": "2024-10",
+      "portCalls": 410,
+      "yoyLogGrowthPct": -7.29,
+      "state": 0,
+      "probabilities": [
+        0.9965,
+        0.0034,
+        0.0001
+      ]
+    },
+    {
+      "month": "2024-11",
+      "portCalls": 398,
+      "yoyLogGrowthPct": 1.01,
+      "state": 0,
+      "probabilities": [
+        0.9867,
+        0.0129,
+        0.0003
+      ]
+    },
+    {
+      "month": "2024-12",
+      "portCalls": 333,
+      "yoyLogGrowthPct": -21.05,
+      "state": 0,
+      "probabilities": [
+        0.9999,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "month": "2025-01",
+      "portCalls": 310,
+      "yoyLogGrowthPct": -25.24,
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "month": "2025-02",
+      "portCalls": 269,
+      "yoyLogGrowthPct": -37.4,
+      "state": 0,
+      "probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "month": "2025-03",
+      "portCalls": 376,
+      "yoyLogGrowthPct": -1.06,
+      "state": 0,
+      "probabilities": [
+        0.8166,
+        0.1822,
+        0.0012
+      ]
+    },
+    {
+      "month": "2025-04",
+      "portCalls": 406,
+      "yoyLogGrowthPct": 3.51,
+      "state": 0,
+      "probabilities": [
+        0.5719,
+        0.4262,
+        0.0018
+      ]
+    },
+    {
+      "month": "2025-05",
+      "portCalls": 408,
+      "yoyLogGrowthPct": -2.9,
+      "state": 1,
+      "probabilities": [
+        0.4589,
+        0.5399,
+        0.0012
+      ]
+    },
+    {
+      "month": "2025-06",
+      "portCalls": 412,
+      "yoyLogGrowthPct": 4.72,
+      "state": 1,
+      "probabilities": [
+        0.1836,
+        0.8143,
+        0.0021
+      ]
+    },
+    {
+      "month": "2025-07",
+      "portCalls": 403,
+      "yoyLogGrowthPct": 5.35,
+      "state": 1,
+      "probabilities": [
+        0.0703,
+        0.9283,
+        0.0014
+      ]
+    },
+    {
+      "month": "2025-08",
+      "portCalls": 417,
+      "yoyLogGrowthPct": 5.93,
+      "state": 1,
+      "probabilities": [
+        0.0286,
+        0.9703,
+        0.0011
+      ]
+    },
+    {
+      "month": "2025-09",
+      "portCalls": 421,
+      "yoyLogGrowthPct": 13.18,
+      "state": 1,
+      "probabilities": [
+        0.0151,
+        0.9829,
+        0.0019
+      ]
+    },
+    {
+      "month": "2025-10",
+      "portCalls": 396,
+      "yoyLogGrowthPct": -3.47,
+      "state": 1,
+      "probabilities": [
+        0.0528,
+        0.9464,
+        0.0008
+      ]
+    },
+    {
+      "month": "2025-11",
+      "portCalls": 407,
+      "yoyLogGrowthPct": 2.24,
+      "state": 1,
+      "probabilities": [
+        0.0299,
+        0.9691,
+        0.001
+      ]
+    },
+    {
+      "month": "2025-12",
+      "portCalls": 395,
+      "yoyLogGrowthPct": 17.07,
+      "state": 1,
+      "probabilities": [
+        0.0034,
+        0.9923,
+        0.0043
+      ]
+    },
+    {
+      "month": "2026-01",
+      "portCalls": 343,
+      "yoyLogGrowthPct": 10.12,
+      "state": 1,
+      "probabilities": [
+        0.0047,
+        0.9916,
+        0.0036
+      ]
+    },
+    {
+      "month": "2026-02",
+      "portCalls": 335,
+      "yoyLogGrowthPct": 21.94,
+      "state": 1,
+      "probabilities": [
+        0.0139,
+        0.9665,
+        0.0195
+      ]
+    },
+    {
+      "month": "2026-03",
+      "portCalls": 396,
+      "yoyLogGrowthPct": 5.18,
+      "state": 1,
+      "probabilities": [
+        0.2891,
+        0.7069,
+        0.004
+      ]
+    },
+    {
+      "month": "2026-04",
+      "portCalls": 338,
+      "yoyLogGrowthPct": -18.33,
+      "state": 0,
+      "probabilities": [
+        0.9899,
+        0.01,
+        0.0002
+      ]
+    },
+    {
+      "month": "2026-05",
+      "portCalls": 410,
+      "yoyLogGrowthPct": 0.49,
+      "state": 0,
+      "probabilities": [
+        0.9771,
+        0.0226,
+        0.0003
+      ]
+    },
+    {
+      "month": "2026-06",
+      "portCalls": 401,
+      "yoyLogGrowthPct": -2.71,
+      "state": 0,
+      "probabilities": [
+        0.9842,
+        0.0157,
+        0.0002
+      ]
+    },
+    {
+      "month": "2026-07",
+      "portCalls": 386,
+      "yoyLogGrowthPct": -4.31,
+      "state": 0,
+      "probabilities": [
+        0.9919,
+        0.008,
+        0.0001
+      ]
+    },
+    {
+      "month": "2026-08",
+      "portCalls": 385,
+      "yoyLogGrowthPct": -7.98,
+      "state": 0,
+      "probabilities": [
+        0.9975,
+        0.0024,
+        0.0001
+      ]
+    },
+    {
+      "month": "2026-09",
+      "portCalls": 363,
+      "yoyLogGrowthPct": -14.82,
+      "state": 0,
+      "probabilities": [
+        0.9984,
+        0.0016,
+        0.0001
+      ]
+    },
+    {
+      "month": "2026-10",
+      "portCalls": 389,
+      "yoyLogGrowthPct": -1.78,
+      "state": 0,
+      "probabilities": [
+        0.9295,
+        0.0685,
+        0.0019
+      ]
+    }
+  ],
+  "current": {
+    "month": "2026-10",
+    "state": 0,
+    "label": "Signal en baisse",
+    "probabilities": [
+      0.9295,
+      0.0685,
+      0.0019
+    ],
+    "observedYoYGrowthPct": -1.78
+  },
+  "officialCalibration": {
+    "status": "not_calibrated",
+    "hcpGdpLastYear": 2024,
+    "reason": "Le PIB régional HCP est annuel jusqu’en 2024 et comporte trop peu de variations réelles pour valider des régimes mensuels. Space2Stats contient déjà des lumières mensuelles 2012–2025, mais le crosswalk géographique et le filtre qualité restent à auditer; les séries directement traitées VIIRS et NO2 ne couvrent qu’environ un mois."
+  },
+  "limitations": [
+    "Ces états décrivent uniquement un signal mensuel d’escales portuaires, pas l’activité économique totale, le PIB, une récession ou une crise.",
+    "Les escales AIS sont des estimations PortWatch et peuvent varier avec les classifications et la couverture AIS.",
+    "Les probabilités conditionnelles du HMM ne sont pas des probabilités de crise et ne constituent pas une prévision de crise.",
+    "Les intervalles à 90 % des transitions résument l’incertitude de comptage conditionnelle au modèle; ils ne couvrent pas l’incertitude de spécification.",
+    "Aucune TVTP ni simulation causale des chocs n’est estimée à ce stade; les coefficients nécessitent des séries alignées et une validation hors échantillon."
+  ],
+  "nextStage": [
+    "Auditer le crosswalk et les mois retenus de Space2Stats 2012–2025; acquérir les composites NASA VNP46A3 si sa qualité spatiale n’est pas validable, puis aligner les lumières avec PortWatch, IPC HCP, tourisme et signaux industrie/commerce.",
+    "Calibrer un facteur latent sur plusieurs années de comptes régionaux HCP, puis comparer HMM, facteur dynamique à changement de régime et modèles de référence.",
+    "Évaluer par origine glissante, couverture des intervalles, stabilité des régimes et détection rétrospective des retournements; ne publier un nowcast qu’après validation.",
+    "Estimer TVTP, modèle spatial ou transfert bayésien entre pays seulement après harmonisation, justification des pays comparateurs et tests de sensibilité."
+  ]
+}

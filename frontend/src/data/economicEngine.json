@@ -1,0 +1,1160 @@
+{
+  "generatedAt": "2026-12-08",
+  "model": "Ragged-edge DFM un facteur AR(1), Kalman à observations manquantes, estimation ML; émissions gaussiennes diagonales.",
+  "status": "experimental_proxy_factor_not_gdp_ragged_edge",
+  "referenceIndex": {
+    "base": 100,
+    "definition": "moyenne historique du facteur filtré = 100; écart-type = 10 points",
+    "notOfficialGdp": true
+  },
+  "sample": {
+    "first": "2020-01",
+    "last": "2026-10",
+    "months": 82,
+    "featureCount": 3,
+    "features": [
+      {
+        "key": "portwatch_calls_yoy_log_pct",
+        "label": "Escales PortWatch"
+      },
+      {
+        "key": "portwatch_tonnes_yoy_log_pct",
+        "label": "Tonnage AIS estimé"
+      },
+      {
+        "key": "blackmarble_radiance_yoy_log_pct",
+        "label": "Radiance Black Marble QA0"
+      }
+    ],
+    "coverage": [
+      {
+        "key": "portwatch_calls_yoy_log_pct",
+        "label": "Escales PortWatch",
+        "observations": 82,
+        "firstMonth": "2020-01",
+        "lastMonth": "2026-10"
+      },
+      {
+        "key": "portwatch_tonnes_yoy_log_pct",
+        "label": "Tonnage AIS estimé",
+        "observations": 82,
+        "firstMonth": "2020-01",
+        "lastMonth": "2026-10"
+      },
+      {
+        "key": "blackmarble_radiance_yoy_log_pct",
+        "label": "Radiance Black Marble QA0",
+        "observations": 70,
+        "firstMonth": "2020-01",
+        "lastMonth": "2025-12"
+      }
+    ]
+  },
+  "fit": {
+    "converged": true,
+    "logLikelihood": -279.948,
+    "phi": 0.7483,
+    "stateInnovationVariance": 0.33447,
+    "measurementVariances": [
+      0.00674,
+      0.7485,
+      0.9713
+    ],
+    "loadingsStandardized": [
+      1.0,
+      0.5035,
+      -0.1657
+    ],
+    "pcaExplainedVarianceForInitialization": 0.5369
+  },
+  "current": {
+    "month": "2026-10",
+    "index": 94.08,
+    "standardErrorIndex": 0.818,
+    "observedSignalCount": 2,
+    "availableSignals": [
+      "portwatch_calls_yoy_log_pct",
+      "portwatch_tonnes_yoy_log_pct"
+    ],
+    "status": "mise à jour au dernier signal disponible; filtre de Kalman ragged-edge"
+  },
+  "forecast": [
+    {
+      "month": "2026-11",
+      "index": 94.08,
+      "lo80": 86.57,
+      "hi80": 101.59,
+      "lo95": 82.6,
+      "hi95": 105.56
+    },
+    {
+      "month": "2026-12",
+      "index": 95.57,
+      "lo80": 86.22,
+      "hi80": 104.91,
+      "lo95": 81.28,
+      "hi95": 109.86
+    },
+    {
+      "month": "2027-01",
+      "index": 96.68,
+      "lo80": 86.45,
+      "hi80": 106.91,
+      "lo95": 81.04,
+      "hi95": 112.33
+    }
+  ],
+  "backtest": {
+    "method": "Rolling-origin, un pas, prévision des émissions standardisées; estimation réajustée à chaque origine.",
+    "n": 66,
+    "maeIndexPoints": {
+      "AR1_dynamic_factor": 0.884,
+      "random_walk": 0.697
+    },
+    "rmseIndexPoints": {
+      "AR1_dynamic_factor": 1.505,
+      "random_walk": 1.117
+    },
+    "factorProxyOnly": true,
+    "raggedEdgeEmissions": {
+      "method": "Rolling-origin 1-step-ahead forecast of observed standardized emissions; re-fit only on data available at each origin.",
+      "dynamicFactor": {
+        "n": 66,
+        "maeStandardized": 0.884,
+        "rmseStandardized": 1.505
+      },
+      "lastObservation": {
+        "n": 66,
+        "maeStandardized": 0.697,
+        "rmseStandardized": 1.117
+      },
+      "byFeature": [
+        {
+          "key": "portwatch_calls_yoy_log_pct",
+          "label": "Escales PortWatch",
+          "dynamicFactor": {
+            "n": 24,
+            "maeStandardized": 0.426,
+            "rmseStandardized": 0.548
+          },
+          "lastObservation": {
+            "n": 24,
+            "maeStandardized": 0.42,
+            "rmseStandardized": 0.512
+          }
+        },
+        {
+          "key": "portwatch_tonnes_yoy_log_pct",
+          "label": "Tonnage AIS estimé",
+          "dynamicFactor": {
+            "n": 24,
+            "maeStandardized": 0.868,
+            "rmseStandardized": 1.181
+          },
+          "lastObservation": {
+            "n": 24,
+            "maeStandardized": 0.551,
+            "rmseStandardized": 0.707
+          }
+        },
+        {
+          "key": "blackmarble_radiance_yoy_log_pct",
+          "label": "Radiance Black Marble QA0",
+          "dynamicFactor": {
+            "n": 18,
+            "maeStandardized": 1.513,
+            "rmseStandardized": 2.457
+          },
+          "lastObservation": {
+            "n": 18,
+            "maeStandardized": 1.26,
+            "rmseStandardized": 1.886
+          }
+        }
+      ],
+      "interpretation": "Signal-emission diagnostics only; not a validation against regional GDP, unemployment or CPI."
+    }
+  },
+  "changePoints": [],
+  "history": [
+    {
+      "month": "2020-01",
+      "index": 129.9,
+      "filteredFactor": 2.9687,
+      "standardErrorIndex": 0.823,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-02",
+      "index": 131.36,
+      "filteredFactor": 3.1134,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-03",
+      "index": 133.06,
+      "filteredFactor": 3.2822,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-04",
+      "index": 121.68,
+      "filteredFactor": 2.1522,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-05",
+      "index": 106.2,
+      "filteredFactor": 0.6164,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-06",
+      "index": 105.0,
+      "filteredFactor": 0.4966,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-07",
+      "index": 116.65,
+      "filteredFactor": 1.6532,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-08",
+      "index": 116.74,
+      "filteredFactor": 1.6628,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-09",
+      "index": 109.59,
+      "filteredFactor": 0.9529,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-10",
+      "index": 107.66,
+      "filteredFactor": 0.7612,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-11",
+      "index": 105.26,
+      "filteredFactor": 0.5223,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2020-12",
+      "index": 98.1,
+      "filteredFactor": -0.1877,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-01",
+      "index": 94.66,
+      "filteredFactor": -0.5292,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-02",
+      "index": 97.05,
+      "filteredFactor": -0.2923,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-03",
+      "index": 99.06,
+      "filteredFactor": -0.0927,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-04",
+      "index": 106.52,
+      "filteredFactor": 0.6474,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-05",
+      "index": 114.93,
+      "filteredFactor": 1.4831,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-06",
+      "index": 107.57,
+      "filteredFactor": 0.7523,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2021-07",
+      "index": 100.53,
+      "filteredFactor": 0.0533,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-08",
+      "index": 98.99,
+      "filteredFactor": -0.1002,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-09",
+      "index": 96.31,
+      "filteredFactor": -0.3654,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-10",
+      "index": 101.0,
+      "filteredFactor": 0.0995,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-11",
+      "index": 86.98,
+      "filteredFactor": -1.2921,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2021-12",
+      "index": 97.55,
+      "filteredFactor": -0.2425,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-01",
+      "index": 104.81,
+      "filteredFactor": 0.4784,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-02",
+      "index": 99.2,
+      "filteredFactor": -0.0788,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-03",
+      "index": 102.81,
+      "filteredFactor": 0.2796,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-04",
+      "index": 98.16,
+      "filteredFactor": -0.1817,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-05",
+      "index": 103.76,
+      "filteredFactor": 0.3742,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-06",
+      "index": 105.47,
+      "filteredFactor": 0.5438,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2022-07",
+      "index": 105.36,
+      "filteredFactor": 0.5322,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-08",
+      "index": 102.92,
+      "filteredFactor": 0.2903,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-09",
+      "index": 107.47,
+      "filteredFactor": 0.7416,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-10",
+      "index": 103.2,
+      "filteredFactor": 0.3177,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-11",
+      "index": 109.18,
+      "filteredFactor": 0.9119,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2022-12",
+      "index": 108.52,
+      "filteredFactor": 0.8462,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-01",
+      "index": 99.27,
+      "filteredFactor": -0.0722,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-02",
+      "index": 101.04,
+      "filteredFactor": 0.1035,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-03",
+      "index": 97.15,
+      "filteredFactor": -0.2824,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-04",
+      "index": 99.66,
+      "filteredFactor": -0.0331,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-05",
+      "index": 95.64,
+      "filteredFactor": -0.4327,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-06",
+      "index": 97.83,
+      "filteredFactor": -0.2144,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-07",
+      "index": 101.18,
+      "filteredFactor": 0.1173,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-08",
+      "index": 101.6,
+      "filteredFactor": 0.1598,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-09",
+      "index": 99.19,
+      "filteredFactor": -0.0794,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-10",
+      "index": 99.54,
+      "filteredFactor": -0.0447,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-11",
+      "index": 96.44,
+      "filteredFactor": -0.3532,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2023-12",
+      "index": 95.2,
+      "filteredFactor": -0.4757,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-01",
+      "index": 95.32,
+      "filteredFactor": -0.4637,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-02",
+      "index": 98.9,
+      "filteredFactor": -0.1089,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-03",
+      "index": 91.74,
+      "filteredFactor": -0.8192,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-04",
+      "index": 95.27,
+      "filteredFactor": -0.4687,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-05",
+      "index": 96.45,
+      "filteredFactor": -0.3516,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-06",
+      "index": 90.89,
+      "filteredFactor": -0.9042,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-07",
+      "index": 88.05,
+      "filteredFactor": -1.1858,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-08",
+      "index": 90.49,
+      "filteredFactor": -0.9432,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-09",
+      "index": 88.64,
+      "filteredFactor": -1.1275,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-10",
+      "index": 90.95,
+      "filteredFactor": -0.8975,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-11",
+      "index": 95.88,
+      "filteredFactor": -0.4086,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2024-12",
+      "index": 82.92,
+      "filteredFactor": -1.6946,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-01",
+      "index": 80.29,
+      "filteredFactor": -1.9564,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-02",
+      "index": 73.09,
+      "filteredFactor": -2.6711,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-03",
+      "index": 94.4,
+      "filteredFactor": -0.5558,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-04",
+      "index": 97.33,
+      "filteredFactor": -0.264,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-05",
+      "index": 93.6,
+      "filteredFactor": -0.6349,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-06",
+      "index": 97.98,
+      "filteredFactor": -0.1998,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-07",
+      "index": 98.46,
+      "filteredFactor": -0.1521,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-08",
+      "index": 98.85,
+      "filteredFactor": -0.1139,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-09",
+      "index": 103.11,
+      "filteredFactor": 0.3096,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-10",
+      "index": 93.28,
+      "filteredFactor": -0.666,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-11",
+      "index": 96.51,
+      "filteredFactor": -0.3459,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2025-12",
+      "index": 105.32,
+      "filteredFactor": 0.5291,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct",
+        "blackmarble_radiance_yoy_log_pct"
+      ],
+      "observedSignalCount": 3
+    },
+    {
+      "month": "2026-01",
+      "index": 101.29,
+      "filteredFactor": 0.1284,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-02",
+      "index": 108.2,
+      "filteredFactor": 0.8148,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-03",
+      "index": 98.43,
+      "filteredFactor": -0.1552,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-04",
+      "index": 84.48,
+      "filteredFactor": -1.5398,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-05",
+      "index": 95.4,
+      "filteredFactor": -0.4558,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-06",
+      "index": 93.69,
+      "filteredFactor": -0.6257,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-07",
+      "index": 92.72,
+      "filteredFactor": -0.7221,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-08",
+      "index": 90.54,
+      "filteredFactor": -0.9381,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-09",
+      "index": 86.48,
+      "filteredFactor": -1.3414,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    },
+    {
+      "month": "2026-10",
+      "index": 94.08,
+      "filteredFactor": -0.5873,
+      "standardErrorIndex": 0.818,
+      "observedSignals": [
+        "portwatch_calls_yoy_log_pct",
+        "portwatch_tonnes_yoy_log_pct"
+      ],
+      "observedSignalCount": 2
+    }
+  ],
+  "limits": [
+    "Indice synthétique de PortWatch et de Black Marble; ne représente pas le PIB.",
+    "Au dernier mois, seules les émissions effectivement disponibles contribuent; les sources manquantes ne sont pas imputées.",
+    "Escales et tonnage PortWatch partagent la même source maritime et ne sont pas deux confirmations indépendantes.",
+    "Backtest sur les émissions proxy seulement; pas de calibration HCP du PIB régional ni de validation des prévisions de chômage/inflation.",
+    "Les intervalles sont conditionnels au modèle estimé et n’intègrent pas l’incertitude de spécification."
+  ]
+}

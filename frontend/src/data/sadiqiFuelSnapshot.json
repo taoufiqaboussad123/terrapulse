@@ -1,0 +1,217 @@
+{
+  "provider": "Sadiqi Station",
+  "sourceUrl": "https://sadiqistation.com/historique",
+  "capturedOn": "2026-12-07",
+  "sourceSha256": "9eda3fd37ad5d3ecf5d8ea8223fd5ed6f6bd611b6dbe426a44399b58809ba7ef",
+  "geography": "Maroc",
+  "unit": "DH/L",
+  "revisions": [
+    {
+      "effectiveDate": "2026-12-01",
+      "diesel": [
+        15.2,
+        15.5
+      ],
+      "petrol": [
+        14.1,
+        14.2
+      ],
+      "url": "https://sadiqistation.com/historique/2026-12-01"
+    },
+    {
+      "effectiveDate": "2026-11-16",
+      "diesel": [
+        16.2,
+        16.95
+      ],
+      "petrol": [
+        14.59,
+        15.69
+      ],
+      "url": "https://sadiqistation.com/historique/2026-11-16"
+    },
+    {
+      "effectiveDate": "2026-11-01",
+      "diesel": [
+        16.3,
+        16.98
+      ],
+      "petrol": [
+        15.03,
+        15.69
+      ],
+      "url": "https://sadiqistation.com/historique/2026-11-01"
+    },
+    {
+      "effectiveDate": "2026-10-16",
+      "diesel": [
+        15.61,
+        15.98
+      ],
+      "petrol": [
+        15.33,
+        15.33
+      ],
+      "url": "https://sadiqistation.com/historique/2026-10-16"
+    },
+    {
+      "effectiveDate": "2026-10-01",
+      "diesel": null,
+      "petrol": null,
+      "url": "https://sadiqistation.com/historique/2026-10-01"
+    },
+    {
+      "effectiveDate": "2026-09-16",
+      "diesel": [
+        15.35,
+        15.35
+      ],
+      "petrol": [
+        15.2,
+        15.2
+      ],
+      "url": "https://sadiqistation.com/historique/2026-09-16"
+    },
+    {
+      "effectiveDate": "2026-09-01",
+      "diesel": [
+        14.96,
+        14.99
+      ],
+      "petrol": [
+        14.94,
+        14.94
+      ],
+      "url": "https://sadiqistation.com/historique/2026-09-01"
+    },
+    {
+      "effectiveDate": "2026-08-16",
+      "diesel": [
+        14.95,
+        14.95
+      ],
+      "petrol": [
+        14.94,
+        14.94
+      ],
+      "url": "https://sadiqistation.com/historique/2026-08-16"
+    },
+    {
+      "effectiveDate": "2026-08-03",
+      "diesel": [
+        14.3,
+        14.3
+      ],
+      "petrol": null,
+      "url": "https://sadiqistation.com/historique/2026-08-03"
+    },
+    {
+      "effectiveDate": "2026-07-16",
+      "diesel": null,
+      "petrol": null,
+      "url": "https://sadiqistation.com/historique/2026-07-16"
+    },
+    {
+      "effectiveDate": "2026-07-01",
+      "diesel": [
+        12.61,
+        12.61
+      ],
+      "petrol": [
+        13.84,
+        13.85
+      ],
+      "url": "https://sadiqistation.com/historique/2026-07-01"
+    },
+    {
+      "effectiveDate": "2026-06-16",
+      "diesel": [
+        13.57,
+        13.57
+      ],
+      "petrol": [
+        14.3,
+        14.3
+      ],
+      "url": "https://sadiqistation.com/historique/2026-06-16"
+    },
+    {
+      "effectiveDate": "2026-06-01",
+      "diesel": [
+        13.97,
+        13.97
+      ],
+      "petrol": [
+        14.9,
+        14.9
+      ],
+      "url": "https://sadiqistation.com/historique/2026-06-01"
+    },
+    {
+      "effectiveDate": "2026-05-01",
+      "diesel": [
+        14.5,
+        14.5
+      ],
+      "petrol": [
+        14.4,
+        14.4
+      ],
+      "url": "https://sadiqistation.com/historique/2026-05-01"
+    },
+    {
+      "effectiveDate": "2026-04-16",
+      "diesel": [
+        15.5,
+        15.5
+      ],
+      "petrol": null,
+      "url": "https://sadiqistation.com/historique/2026-04-16"
+    },
+    {
+      "effectiveDate": "2026-04-01",
+      "diesel": [
+        14.5,
+        14.5
+      ],
+      "petrol": [
+        15.5,
+        15.5
+      ],
+      "url": "https://sadiqistation.com/historique/2026-04-01"
+    },
+    {
+      "effectiveDate": "2026-03-16",
+      "diesel": [
+        12.8,
+        12.8
+      ],
+      "petrol": [
+        13.93,
+        13.93
+      ],
+      "url": "https://sadiqistation.com/historique/2026-03-16"
+    },
+    {
+      "effectiveDate": "2026-03-01",
+      "diesel": [
+        10.8,
+        10.8
+      ],
+      "petrol": [
+        12.49,
+        12.49
+      ],
+      "url": "https://sadiqistation.com/historique/2026-03-01"
+    },
+    {
+      "effectiveDate": "2025-12-30",
+      "diesel": [
+        9.95,
+        10.07
+      ],
+      "petrol": null,
+      "url": "https://sadiqistation.com/historique/2025-12-30"
+    }
+  ]
+}
